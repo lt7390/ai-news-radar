@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T02:45:20.288073Z",
+  "generated_at": "2026-12-02T05:02:29.049856Z",
   "merge_strategy": "url_or_title_similarity_v0_6",
-  "total_events": 9,
+  "total_events": 10,
   "events": [
     {
       "story_id": "story_c21ca170d749",
@@ -64,6 +64,13 @@
       "item_id": "6c3b455f6d344918fd36e4838976a4848b072bfc",
       "merged_into": "story_d9bd3ac8246a",
       "reason": "canonical_url",
+      "similarity": 1.0
+    },
+    {
+      "story_id": "story_ed02a749e75a",
+      "item_id": "64b6f5e43b3e5022ebc1133d75a09380a45eb7fe",
+      "merged_into": "story_ed02a749e75a",
+      "reason": "title_similarity",
       "similarity": 1.0
     }
   ]
