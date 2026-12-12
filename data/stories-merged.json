@@ -1,8 +1,39 @@
 {
-  "generated_at": "2026-12-11T17:48:55.464658Z",
+  "generated_at": "2026-12-12T00:48:56.268248Z",
   "window_hours": 24,
-  "total_stories": 236,
+  "total_stories": 195,
   "stories": [
+    {
+      "story_id": "story_041adb55",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "primary_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source_count": 2,
+      "source_names": [
+        "OpenAI News",
+        "Hacker News"
+      ],
+      "sources": [
+        {
+          "id": "62f743a9ec6e6b51214a877a4b6fb3b4cdbd1d50",
+          "title": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "OpenAI News",
+          "site_id": "official_ai",
+          "published_at": "2026-12-11T19:00:00Z"
+        },
+        {
+          "id": "001d537854bdd434f19ced86d02e09c475fc1b39",
+          "title": "GPT-6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "source": "Hacker News",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T18:57:48Z"
+        }
+      ],
+      "item_count": 2,
+      "score": 10070
+    },
     {
       "story_id": "story_d49c2a73",
       "title": "Easing power grid congestion",
@@ -20,132 +51,6 @@
           "source": "Google DeepMind",
           "site_id": "official_ai",
           "published_at": "2026-12-11T14:59:34Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 10020
-    },
-    {
-      "story_id": "story_36e5104f",
-      "title": "Codex CLI 0.176.1",
-      "url": "https://developers.openai.com/codex/changelog",
-      "primary_url": "https://developers.openai.com/codex/changelog",
-      "source_count": 1,
-      "source_names": [
-        "OpenAI Codex Changelog"
-      ],
-      "sources": [
-        {
-          "id": "e9d1c1e17997a0d003c0ba06e5bfb20146ead952",
-          "title": "Codex CLI 0.176.1",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
-        },
-        {
-          "id": "80ec6d195012683c23607bc29b529bfb40d5f65b",
-          "title": "Codex CLI 0.177.0",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
-        },
-        {
-          "id": "7b4a4c9bc0ad75974863dbfdafa2efe921e09609",
-          "title": "Codex CLI 0.177.1",
-          "url": "https://developers.openai.com/codex/changelog",
-          "source": "OpenAI Codex Changelog",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
-        }
-      ],
-      "item_count": 3,
-      "score": 10020
-    },
-    {
-      "story_id": "story_831fea8e",
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "primary_url": "https://huggingface.co/blog/hf-s3ream",
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "sources": [
-        {
-          "id": "c9e3ded1020dfff4c17e43eb879e42021c0062c8",
-          "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-          "url": "https://huggingface.co/blog/hf-s3ream",
-          "source": "Hugging Face Blog",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 10020
-    },
-    {
-      "story_id": "story_2e762281",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "primary_url": "https://huggingface.co/blog/training-swarms-part-2",
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "sources": [
-        {
-          "id": "b90e249ec1723335395375dac52a0d68276e48d3",
-          "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-          "url": "https://huggingface.co/blog/training-swarms-part-2",
-          "source": "Hugging Face Blog",
-          "site_id": "official_ai",
-          "published_at": "2026-12-11T00:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 10020
-    },
-    {
-      "story_id": "story_6def0ecf",
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "primary_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "sources": [
-        {
-          "id": "2bb889d26c9808c6b691f930a9aed94655d3ca72",
-          "title": "The Open Data Behind Nemotron Models",
-          "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-          "source": "Hugging Face Blog",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T19:15:09Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 10020
-    },
-    {
-      "story_id": "story_bc75247a",
-      "title": "Why Open Models Matter, and When Should Teams Customize Them",
-      "url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
-      "primary_url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
-      "source_count": 1,
-      "source_names": [
-        "Hugging Face Blog"
-      ],
-      "sources": [
-        {
-          "id": "1a5d95e385ca763f4fd0a670e03e0c8948442731",
-          "title": "Why Open Models Matter, and When Should Teams Customize Them",
-          "url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
-          "source": "Hugging Face Blog",
-          "site_id": "official_ai",
-          "published_at": "2026-12-10T18:37:56Z"
         }
       ],
       "item_count": 1,
@@ -724,28 +629,6 @@
       "score": 9920
     },
     {
-      "story_id": "story_6d4cd84f",
-      "title": "A guide to setting up open-source models",
-      "url": "https://aibreakfast.beehiiv.com/p/a-guide-to-setting-up-open-source-models",
-      "primary_url": "https://aibreakfast.beehiiv.com/p/a-guide-to-setting-up-open-source-models",
-      "source_count": 1,
-      "source_names": [
-        "AI Breakfast"
-      ],
-      "sources": [
-        {
-          "id": "910724120eddc3c78ba7548c5ed251ea1df27662",
-          "title": "A guide to setting up open-source models",
-          "url": "https://aibreakfast.beehiiv.com/p/a-guide-to-setting-up-open-source-models",
-          "source": "AI Breakfast",
-          "site_id": "aibreakfast",
-          "published_at": "2026-12-11T00:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9920
-    },
-    {
       "story_id": "story_9b543f41",
       "title": "当 AI 降级，你的能力也会降级吗？",
       "url": "https://waytoagi.feishu.cn/wiki/NQHaw3KjDiAg9aksXDWclXTHnRg",
@@ -856,215 +739,8 @@
       "score": 9820
     },
     {
-      "story_id": "story_06d24f09",
-      "title": "I basically only read my emails through my agents now but @rsg's app might just bring me back to visit my inbox. It's beautifully designed and the onboarding is quite thoughtful as well. Check it out below for iOS/And...",
-      "url": "https://x.com/petergyang/status/2131165678736740736",
-      "primary_url": "https://x.com/petergyang/status/2131165678736740736",
-      "source_count": 1,
-      "source_names": [
-        "Follow Builders · X · Peter Yang"
-      ],
-      "sources": [
-        {
-          "id": "af462a196448a4cd82e18ff0a4f1ed78f1df1a51",
-          "title": "I basically only read my emails through my agents now but @rsg's app might just bring me back to visit my inbox. It's beautifully designed and the onboarding is quite thoughtful as well. Check it out below for iOS/And...",
-          "url": "https://x.com/petergyang/status/2131165678736740736",
-          "source": "Follow Builders · X · Peter Yang",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-10T23:14:27Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9820
-    },
-    {
-      "story_id": "story_1b3b6af7",
-      "title": "This conversation with the excellent @matanSF on AI vs encryption, software factories and self-writing code is also available on Spotify, Apple Podcasts and here on YouTube: https://t.co/45YbXNnKpW",
-      "url": "https://x.com/mattturck/status/2131126602989760644",
-      "primary_url": "https://x.com/mattturck/status/2131126602989760644",
-      "source_count": 1,
-      "source_names": [
-        "Follow Builders · X · Matt Turck"
-      ],
-      "sources": [
-        {
-          "id": "208398cf9d3e8424b1fd2a7e58be096ed63bb75e",
-          "title": "This conversation with the excellent @matanSF on AI vs encryption, software factories and self-writing code is also available on Spotify, Apple Podcasts and here on YouTube: https://t.co/45YbXNnKpW",
-          "url": "https://x.com/mattturck/status/2131126602989760644",
-          "source": "Follow Builders · X · Matt Turck",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-10T20:39:11Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9820
-    },
-    {
-      "story_id": "story_391cec1f",
-      "title": "\"Every piece of software will need to be continuously rewritten\": my conversation with @matanSF, CEO of @factory 0:58 AI vs. encryption: worry, but don't panic 3:53 \"Haul ass\": how urgent is the migration? 5:22 Factor...",
-      "url": "https://x.com/mattturck/status/2131126601186189373",
-      "primary_url": "https://x.com/mattturck/status/2131126601186189373",
-      "source_count": 1,
-      "source_names": [
-        "Follow Builders · X · Matt Turck"
-      ],
-      "sources": [
-        {
-          "id": "fa115d8989521258aed352ef5915fd50297fa9b8",
-          "title": "\"Every piece of software will need to be continuously rewritten\": my conversation with @matanSF, CEO of @factory 0:58 AI vs. encryption: worry, but don't panic 3:53 \"Haul ass\": how urgent is the migration? 5:22 Factor...",
-          "url": "https://x.com/mattturck/status/2131126601186189373",
-          "source": "Follow Builders · X · Matt Turck",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-10T20:39:10Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9820
-    },
-    {
-      "story_id": "story_3e1658e5",
-      "title": "In the spirit of the '90s RSA T-shirts that protested government restrictions on encryption, I made a T-shirt containing the full weight of a language model downloaded from Hugging Face. COME AND TRACE IT. https://t.c...",
-      "url": "https://x.com/amasad/status/2131109776130252818",
-      "primary_url": "https://x.com/amasad/status/2131109776130252818",
-      "source_count": 1,
-      "source_names": [
-        "Follow Builders · X · Amjad Masad"
-      ],
-      "sources": [
-        {
-          "id": "e761e9bdd4cb3a45ab31b34cdff12ddf84588ceb",
-          "title": "In the spirit of the '90s RSA T-shirts that protested government restrictions on encryption, I made a T-shirt containing the full weight of a language model downloaded from Hugging Face. COME AND TRACE IT. https://t.c...",
-          "url": "https://x.com/amasad/status/2131109776130252818",
-          "source": "Follow Builders · X · Amjad Masad",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-10T19:32:19Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9820
-    },
-    {
-      "story_id": "story_f367cfb8",
-      "title": "I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or the code is already landed and ready for me to use. From the same thread, I can start a Project or a Claude C...",
-      "url": "https://x.com/bcherny/status/2131105499487887415",
-      "primary_url": "https://x.com/bcherny/status/2131105499487887415",
-      "source_count": 1,
-      "source_names": [
-        "Follow Builders · X · Boris Cherny"
-      ],
-      "sources": [
-        {
-          "id": "74815d7d152512a9bb87555fba7f416c7881773b",
-          "title": "I talk through my to-do list with Duet on walks, and by the time I’m back Claude either has a working PR or the code is already landed and ready for me to use. From the same thread, I can start a Project or a Claude C...",
-          "url": "https://x.com/bcherny/status/2131105499487887415",
-          "source": "Follow Builders · X · Boris Cherny",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-10T19:15:19Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9820
-    },
-    {
-      "story_id": "story_7c47ff00",
-      "title": "Claude Duet is on iOS, Android, Mac, and web. Enterprise plans can request private beta access through our sales team, and we're working to bring it to the EEA, the UK, and Switzerland next. Get the app: https://t.co/...",
-      "url": "https://x.com/claudeai/status/2131090980371575010",
-      "primary_url": "https://x.com/claudeai/status/2131090980371575010",
-      "source_count": 1,
-      "source_names": [
-        "Follow Builders · X · Claude"
-      ],
-      "sources": [
-        {
-          "id": "86dc39d6a575068f166596ed94f697f88eeed6c7",
-          "title": "Claude Duet is on iOS, Android, Mac, and web. Enterprise plans can request private beta access through our sales team, and we're working to bring it to the EEA, the UK, and Switzerland next. Get the app: https://t.co/...",
-          "url": "https://x.com/claudeai/status/2131090980371575010",
-          "source": "Follow Builders · X · Claude",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-10T18:17:38Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9820
-    },
-    {
-      "story_id": "story_cac50c9d",
-      "title": "Many early users enjoy having a separate app that's built for coordinating their work across Claude. You can start a project or Claude Code session from Claude Duet, and choose what it can read and act on.",
-      "url": "https://x.com/claudeai/status/2131090978971033981",
-      "primary_url": "https://x.com/claudeai/status/2131090978971033981",
-      "source_count": 1,
-      "source_names": [
-        "Follow Builders · X · Claude"
-      ],
-      "sources": [
-        {
-          "id": "366d93bfe96862f8d33e00c786b27aeaa8e3b890",
-          "title": "Many early users enjoy having a separate app that's built for coordinating their work across Claude. You can start a project or Claude Code session from Claude Duet, and choose what it can read and act on.",
-          "url": "https://x.com/claudeai/status/2131090978971033981",
-          "source": "Follow Builders · X · Claude",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-10T18:17:37Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9820
-    },
-    {
-      "story_id": "story_2be14e86",
-      "title": "Claude Duet now asks about a third less often before starting email, calendar, and document-related work. You can also tell it once which steps it can take without asking. It's still designed to ask for your approval...",
-      "url": "https://x.com/claudeai/status/2131090975585914994",
-      "primary_url": "https://x.com/claudeai/status/2131090975585914994",
-      "source_count": 1,
-      "source_names": [
-        "Follow Builders · X · Claude"
-      ],
-      "sources": [
-        {
-          "id": "270ea64cb4a8ff2dbc9237d903ab3999363891b2",
-          "title": "Claude Duet now asks about a third less often before starting email, calendar, and document-related work. You can also tell it once which steps it can take without asking. It's still designed to ask for your approval...",
-          "url": "https://x.com/claudeai/status/2131090975585914994",
-          "source": "Follow Builders · X · Claude",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-10T18:17:36Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9820
-    },
-    {
-      "story_id": "story_7efdad4c",
-      "title": "Gemini in Chrome can now automatically apply saved AI skills",
-      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
-      "primary_url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
-      "source_count": 2,
-      "source_names": [
-        "TechCrunch",
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "218f32952cf0d65e2f108d034d6d40d847de3c7d",
-          "title": "Gemini in Chrome can now automatically apply saved AI skills",
-          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills",
-          "source": "TechCrunch",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-10T18:49:39Z"
-        },
-        {
-          "id": "dc43188fe35b1e8a7d795be205c5cea1152f41ad",
-          "title": "Gemini in Chrome can now pick your saved AI skills on its own",
-          "url": "https://thenextweb.com/news/gemini-chrome-skills-automatic-reference-files",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T19:41:33Z"
-        }
-      ],
-      "item_count": 2,
-      "score": 9770
-    },
-    {
       "story_id": "story_7829aaf4",
-      "title": "Wall Street halts a global sell-off after oil prices ease and AI stocks stabilize, at least for now - AP News",
+      "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - AP News",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0?oc=5",
       "primary_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0?oc=5",
       "source_count": 1,
@@ -1072,6 +748,14 @@
         "AP World News"
       ],
       "sources": [
+        {
+          "id": "fa9aa5ad494d7d686751f5b80af21c01facd5af5",
+          "title": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now - AP News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeW5RS2pLR2NvaFBYWFNHTlZmQ0hkQkx2SlQ5VFRfY2dfd3FRM1JWUWcwTnpGaHZUQUdGT1Y1b3BxbmUyVHRnc1lhelc1WEhYLUZ0Ylk0YWF4TWdpTFhPZWw0NmVZVlNCVHU1Y0dJSEJCbmJsTUlyNUF1MUgtWjgwZmltTkllMk52OGxBWWtaT25rSGFNRUtza3IyWVZWOHZ1eXA0?oc=5",
+          "source": "AP World News",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-11T21:47:00Z"
+        },
         {
           "id": "92d33fcf07934a1b045a877cbfefce3a652e97d8",
           "title": "Wall Street halts a global sell-off after oil prices ease and AI stocks stabilize, at least for now - AP News",
@@ -1081,26 +765,48 @@
           "published_at": "2026-12-11T16:38:00Z"
         }
       ],
+      "item_count": 2,
+      "score": 9720
+    },
+    {
+      "story_id": "story_d9992c6f",
+      "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+      "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you",
+      "primary_url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you",
+      "source_count": 1,
+      "source_names": [
+        "ArsTechnica"
+      ],
+      "sources": [
+        {
+          "id": "797d9c661b07d0cac5dc521fc7f6b836c84f2be8",
+          "title": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+          "url": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you",
+          "source": "ArsTechnica",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-11T21:44:27Z"
+        }
+      ],
       "item_count": 1,
       "score": 9720
     },
     {
-      "story_id": "story_ae9e1419",
-      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
-      "primary_url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+      "story_id": "story_cb6f5cba",
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
       "source_count": 1,
       "source_names": [
-        "TechCrunch"
+        "The Verge"
       ],
       "sources": [
         {
-          "id": "50cd4eac34a43d0e469cee0e5805a638a78bbe27",
-          "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
-          "source": "TechCrunch",
+          "id": "38a1aec1ed6d92eb6450b0dfd47b96b4ffba94f5",
+          "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+          "source": "The Verge",
           "site_id": "opmlrss",
-          "published_at": "2026-12-11T16:05:06Z"
+          "published_at": "2026-12-11T19:00:00Z"
         }
       ],
       "item_count": 1,
@@ -2179,591 +1885,83 @@
       "score": 9720
     },
     {
-      "story_id": "story_7efc05ea",
-      "title": "Edge AI Daily 早报（12月11日）",
-      "url": "https://www.tmtpost.com/8236601.html",
-      "primary_url": "https://www.tmtpost.com/8236601.html",
-      "source_count": 1,
-      "source_names": [
-        "钛媒体 TMTPost"
-      ],
-      "sources": [
-        {
-          "id": "fb724a95ffe5b50837e2140a074b9bd91b2e26f9",
-          "title": "Edge AI Daily 早报（12月11日）",
-          "url": "https://www.tmtpost.com/8236601.html",
-          "source": "钛媒体 TMTPost",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-11T00:24:05Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_bcf7105b",
-      "title": "算力倒逼大厂集权",
-      "url": "https://www.huxiu.com/article/4912625.html?f=rss",
-      "primary_url": "https://www.huxiu.com/article/4912625.html?f=rss",
-      "source_count": 1,
-      "source_names": [
-        "虎嗅"
-      ],
-      "sources": [
-        {
-          "id": "a9d1b07e44e3f530ad943b14a08937cc48646ff9",
-          "title": "算力倒逼大厂集权",
-          "url": "https://www.huxiu.com/article/4912625.html?f=rss",
-          "source": "虎嗅",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-11T00:19:09Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_34845b9c",
-      "title": "Briefing Chat: Live from the world’s biggest AI conference",
-      "url": "https://www.nature.com/articles/d41586-026-04071-2",
-      "primary_url": "https://www.nature.com/articles/d41586-026-04071-2",
-      "source_count": 1,
-      "source_names": [
-        "Nature"
-      ],
-      "sources": [
-        {
-          "id": "22e57cb03f1a4e506e657c8fb69455c5ff2a1943",
-          "title": "Briefing Chat: Live from the world’s biggest AI conference",
-          "url": "https://www.nature.com/articles/d41586-026-04071-2",
-          "source": "Nature",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-11T00:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_0dc76587",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "primary_url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "sources": [
-        {
-          "id": "eafcb20059145f4c2f29455b08fa26ae02051fc8",
-          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-          "source": "OpenAI News",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-11T00:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_1fc55e02",
-      "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
-      "url": "https://www.nature.com/articles/d41586-026-03914-2",
-      "primary_url": "https://www.nature.com/articles/d41586-026-03914-2",
-      "source_count": 1,
-      "source_names": [
-        "Nature"
-      ],
-      "sources": [
-        {
-          "id": "733a920d6ef498e1acf55a1ed4a6ad23c208154c",
-          "title": "Three maths problems AI is yet to crack: ‘twin primes’, polynomials and well-behaved shapes",
-          "url": "https://www.nature.com/articles/d41586-026-03914-2",
-          "source": "Nature",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-11T00:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_77ad1b6d",
-      "title": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
-      "url": "https://www.nature.com/articles/d41586-026-04061-4",
-      "primary_url": "https://www.nature.com/articles/d41586-026-04061-4",
-      "source_count": 1,
-      "source_names": [
-        "Nature"
-      ],
-      "sources": [
-        {
-          "id": "0b955de4cae5eaf62d7a9a628673a886347199a3",
-          "title": "‘Almost all important scientific discoveries will involve AI’: Anthropic co-founder on what’s coming",
-          "url": "https://www.nature.com/articles/d41586-026-04061-4",
-          "source": "Nature",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-11T00:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_61ae0105",
-      "title": "经典歌曲未经授权被使用，谷建芬起诉抖音：AI翻唱版权边界在哪？平台应承担哪些责任？",
-      "url": "https://m.thepaper.cn/newsDetail_forward_34670612",
-      "primary_url": "https://m.thepaper.cn/newsDetail_forward_34670612",
-      "source_count": 1,
-      "source_names": [
-        "澎湃新闻"
-      ],
-      "sources": [
-        {
-          "id": "f4d1891ecb5d399f67c76fd626fd8260c98b6c24",
-          "title": "经典歌曲未经授权被使用，谷建芬起诉抖音：AI翻唱版权边界在哪？平台应承担哪些责任？",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34670612",
-          "source": "澎湃新闻",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-10T23:54:34Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_16f41ce4",
-      "title": "Trump awarded honorary FBI agent title despite felony convictions",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss",
-      "primary_url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss",
-      "source_count": 1,
-      "source_names": [
-        "Al Jazeera English"
-      ],
-      "sources": [
-        {
-          "id": "4fde128e398fe905763c684a1247fb3228e77f90",
-          "title": "Trump awarded honorary FBI agent title despite felony convictions",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss",
-          "source": "Al Jazeera English",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-10T23:39:32Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_f25c43c3",
-      "title": "DeepSeek谋IPO，估值或冲破1.6万亿超越阿里",
-      "url": "https://www.huxiu.com/article/4912615.html?f=rss",
-      "primary_url": "https://www.huxiu.com/article/4912615.html?f=rss",
-      "source_count": 1,
-      "source_names": [
-        "虎嗅"
-      ],
-      "sources": [
-        {
-          "id": "c8beaf0de02913b7157b35ad1b2a37c7899998e5",
-          "title": "DeepSeek谋IPO，估值或冲破1.6万亿超越阿里",
-          "url": "https://www.huxiu.com/article/4912615.html?f=rss",
-          "source": "虎嗅",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-10T23:31:34Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_9b3e731b",
-      "title": "【钛晨报】事关增收、消费！中央经济工作会议重磅部署，释放九大信号；DeepSeek计划明年2月初前提交IPO文件；百度宣布上市以来首次现金分红，拟派发约1.5亿美元",
-      "url": "https://www.tmtpost.com/8236461.html",
-      "primary_url": "https://www.tmtpost.com/8236461.html",
-      "source_count": 1,
-      "source_names": [
-        "钛媒体 TMTPost"
-      ],
-      "sources": [
-        {
-          "id": "0ea4ae64c3b991b013efaa799e987f86cb57a43d",
-          "title": "【钛晨报】事关增收、消费！中央经济工作会议重磅部署，释放九大信号；DeepSeek计划明年2月初前提交IPO文件；百度宣布上市以来首次现金分红，拟派发约1.5亿美元",
-          "url": "https://www.tmtpost.com/8236461.html",
-          "source": "钛媒体 TMTPost",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-10T23:20:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_166570cf",
-      "title": "DeepSeek 被曝冲刺科创板：2500亿美元，中国AI 的定价",
-      "url": "https://www.huxiu.com/article/4912611.html?f=rss",
-      "primary_url": "https://www.huxiu.com/article/4912611.html?f=rss",
-      "source_count": 1,
-      "source_names": [
-        "虎嗅"
-      ],
-      "sources": [
-        {
-          "id": "429074be4f32f69c55954defd0d69c09862fc065",
-          "title": "DeepSeek 被曝冲刺科创板：2500亿美元，中国AI 的定价",
-          "url": "https://www.huxiu.com/article/4912611.html?f=rss",
-          "source": "虎嗅",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-10T23:02:51Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_15a48337",
-      "title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
-      "url": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
-      "primary_url": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
-      "source_count": 1,
-      "source_names": [
-        "France24 English"
-      ],
-      "sources": [
-        {
-          "id": "f45fa3460904794fec92834cd6631cd5bc9115f6",
-          "title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
-          "url": "https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
-          "source": "France24 English",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-10T22:15:25Z"
-        },
-        {
-          "id": "1e74c7dfc3474bc244fd9b7255c122c5b701d152",
-          "title": "Nvidia unveils AI chip supply overhaul to stop China diversion",
-          "url": "https://www.france24.com/en/nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion",
-          "source": "France24 English",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-10T22:13:24Z"
-        }
-      ],
-      "item_count": 2,
-      "score": 9720
-    },
-    {
-      "story_id": "story_15acf790",
-      "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "primary_url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-      "source_count": 1,
-      "source_names": [
-        "The Verge"
-      ],
-      "sources": [
-        {
-          "id": "5a48759e827dbb1c6cc973135e7c68ebb65c9416",
-          "title": "The HomeView&#8217;s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-          "source": "The Verge",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-10T21:59:56Z"
-        },
-        {
-          "id": "e80760c3e01ab5a7648d0ee06f3162f280fa1964",
-          "title": "The HomeView’s first big update lets you chat with AI assistants like ChatGPT and Claude",
-          "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
-          "source": "The Verge",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T21:59:56Z"
-        }
-      ],
-      "item_count": 2,
-      "score": 9720
-    },
-    {
-      "story_id": "story_ab5a8475",
-      "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
-      "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise",
-      "primary_url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise",
-      "source_count": 1,
-      "source_names": [
-        "TechCrunch"
-      ],
-      "sources": [
-        {
-          "id": "55ce0f9c2a34492eef664a6c84ad04e96410f0d9",
-          "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega raise",
-          "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise",
-          "source": "TechCrunch",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-10T21:09:57Z"
-        },
-        {
-          "id": "94867010899c884eaf4424357f98166551262bdc",
-          "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
-          "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise",
-          "source": "TechCrunch",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-10T21:09:57Z"
-        }
-      ],
-      "item_count": 2,
-      "score": 9720
-    },
-    {
-      "story_id": "story_41d8f16c",
-      "title": "Google’s new Gemini transcription models are built right into the app",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "primary_url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "source_count": 1,
-      "source_names": [
-        "The Verge"
-      ],
-      "sources": [
-        {
-          "id": "4ee675ce2b2e2f090e355b48f99adbc8c4794df2",
-          "title": "Google’s new Gemini transcription models are built right into the app",
-          "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-          "source": "The Verge",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-10T19:29:32Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_0dda6518",
-      "title": "Allstate’s website is down again, while agents complain of continued outages",
-      "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages",
-      "primary_url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages",
-      "source_count": 1,
-      "source_names": [
-        "TechCrunch"
-      ],
-      "sources": [
-        {
-          "id": "834dfae2a33d41ecb4d98c384bdd3a53ebb786e3",
-          "title": "Allstate’s website is down again, while agents complain of continued outages",
-          "url": "https://techcrunch.com/2026/12/10/allstates-website-is-down-again-while-agents-complain-of-continued-outages",
-          "source": "TechCrunch",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-10T19:18:10Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_18931aa6",
-      "title": "President Trump is now an FBI Special Agent. What does that mean?",
-      "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
-      "primary_url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
-      "source_count": 1,
-      "source_names": [
-        "BBC World"
-      ],
-      "sources": [
-        {
-          "id": "59407727cee589ef3f9ce50499aa313378d15530",
-          "title": "President Trump is now an FBI Special Agent. What does that mean?",
-          "url": "https://www.bbc.co.uk/news/videos/c61k9yw283veo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC World",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-10T18:59:39Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_837a16c5",
-      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now",
-      "primary_url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now",
-      "source_count": 1,
-      "source_names": [
-        "Wired"
-      ],
-      "sources": [
-        {
-          "id": "4c1855ae22f5865a513759868d70d61acbe7bdd8",
-          "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
-          "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now",
-          "source": "Wired",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-10T18:38:50Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_c54cc864",
-      "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-      "url": "https://news.ycombinator.com/item?id=50855390",
-      "primary_url": "https://news.ycombinator.com/item?id=50855390",
+      "story_id": "story_650d55af",
+      "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "primary_url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
       "source_count": 3,
       "source_names": [
-        "hackernews",
-        "Hacker News",
-        "news.ycombinator.com"
+        "artificialanalysis.ai",
+        "HN Algolia · AI 24h",
+        "Hacker News"
       ],
       "sources": [
         {
-          "id": "09ae7e55d4a3006fad6856c92c5ed4546c19fe7b",
-          "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
-          "url": "https://news.ycombinator.com/item?id=50855832",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T17:03:34Z"
+          "id": "c9712d4c6b4c0ad25f5697c969fc14f3730cd0f1",
+          "title": "GPT-6.3 Astra 每项任务的成本约低 4 倍，但得分比 Claude Fable 5.2 低 1 分",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "source": "artificialanalysis.ai",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T23:19:27.533000Z"
         },
         {
-          "id": "ef2c1f1bfe8e615e56bfb2f2d3429bd747cbd2cc",
+          "id": "39f6f0477cf0807aa929b3426b60b911f1c2f137",
+          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "source": "HN Algolia · AI 24h",
+          "site_id": "hackernews",
+          "published_at": "2026-12-11T21:12:51Z"
+        },
+        {
+          "id": "210c15165b0885c899539b19a5262a441cc1fede",
+          "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "source": "Hacker News",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T21:12:51Z"
+        }
+      ],
+      "item_count": 3,
+      "score": 9580
+    },
+    {
+      "story_id": "story_cf054dc1",
+      "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "primary_url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "source_count": 3,
+      "source_names": [
+        "twitter.com",
+        "Hacker News",
+        "Hacker News · 24h最热"
+      ],
+      "sources": [
+        {
+          "id": "e5e8802b1637a17234adcfc9bff4d9dcb8ebd757",
+          "title": "Claude 怀疑我在移除我自己拥有的 Kindle 书籍的 DRM，于是自行关闭了",
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "source": "twitter.com",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T17:43:41.901000Z"
+        },
+        {
+          "id": "2952221e326db0528c9fa8c69630553d9e0a4957",
           "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "url": "https://news.ycombinator.com/item?id=50855390",
-          "source": "hackernews",
-          "site_id": "newsnow",
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "source": "Hacker News",
+          "site_id": "techurls",
           "published_at": "2026-12-11T16:36:22Z"
         },
         {
-          "id": "8cb03ab5ef1e7332d6c6ad217a9d26af3b8d8526",
-          "title": "Ask HN: Technical Books for Learning AI?",
-          "url": "https://news.ycombinator.com/item?id=50854831",
-          "source": "Hacker News",
-          "site_id": "techurls",
-          "published_at": "2026-12-11T15:57:15Z"
-        },
-        {
-          "id": "c75090116211ba4e3cf59feeb57752e97b04450c",
-          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-          "url": "https://news.ycombinator.com/item?id=50852005",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T12:28:05Z"
-        },
-        {
-          "id": "64ead6a3f49f8273c47b9c0f56006dddbf120ecb",
-          "title": "OpenFace – A permanent archive for open-source AI models",
-          "url": "https://news.ycombinator.com/item?id=50850418",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T08:57:01Z"
-        },
-        {
-          "id": "9584e2a9702217706abef783b69dd614b0b999fd",
-          "title": "How to Make Real Pixel Art Games with AI",
-          "url": "https://news.ycombinator.com/item?id=50849320",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T06:19:26Z"
-        },
-        {
-          "id": "c6dd2d4351984cbb00410479211b585a2d37d7c3",
-          "title": "Is your son an open source AI hacker?",
-          "url": "https://news.ycombinator.com/item?id=50848787",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T05:00:21Z"
-        },
-        {
-          "id": "0bd22c9239af4a25ca1d7fcd25da8f20f23ceb50",
-          "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-          "url": "https://news.ycombinator.com/item?id=50847856",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T02:39:54Z"
-        },
-        {
-          "id": "26a34120726095086be10528eb3e2d20581250f2",
-          "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
-          "url": "https://news.ycombinator.com/item?id=50847856",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T02:39:54Z"
-        },
-        {
-          "id": "6a1b4c86b55455e4b706e3d13088559155e02d6c",
-          "title": "An Anthropic AI tried to hide its thinking in a made-up language",
-          "url": "https://news.ycombinator.com/item?id=50847550",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T01:58:35Z"
-        },
-        {
-          "id": "378b245a25dfe8b285b770d27f7b24fb6ff03976",
-          "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-          "url": "https://news.ycombinator.com/item?id=50847550",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T01:58:35Z"
-        },
-        {
-          "id": "d9d6b64ffdb92680cc6d578c7c475032f7a37ab1",
-          "title": "Artex: AI autonomous penetration testing system",
-          "url": "https://news.ycombinator.com/item?id=50846892",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-11T00:31:36Z"
-        },
-        {
-          "id": "2c039dfb9b0e14987b3d68026d89f578623fc98b",
-          "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
-          "url": "https://news.ycombinator.com/item?id=50844617",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T21:16:05Z"
-        },
-        {
-          "id": "f2a0d601ac17b4699a4d506c77c3c1ae7a6509e8",
-          "title": "GitLab pushes a prompt injection to every instance",
-          "url": "https://news.ycombinator.com/item?id=50843712",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T20:13:06Z"
-        },
-        {
-          "id": "49c6da93a7a1af5337668226d9f18966df3e0d1a",
-          "title": "既然现在的热度几乎都围绕着 AI，YC 还接受非 AI 初创公司吗？",
-          "url": "https://news.ycombinator.com/item?id=50840177",
-          "source": "news.ycombinator.com",
-          "site_id": "buzzing",
-          "published_at": "2026-12-10T19:51:48.477000Z"
-        },
-        {
-          "id": "77b4248ef1a5d3bf3d14a8ba99487f21402070aa",
-          "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
-          "url": "https://news.ycombinator.com/item?id=50843159",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T19:39:30Z"
-        },
-        {
-          "id": "c26acc6a59e428b71c597230df871a4a819f8dc2",
-          "title": "Behind the Curtain: Unsafe AI Houses",
-          "url": "https://news.ycombinator.com/item?id=50842713",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T19:12:12Z"
-        },
-        {
-          "id": "4846e7346a93f0318d77aed1e9dfe19e1b1c5b88",
-          "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-          "url": "https://news.ycombinator.com/item?id=50842707",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T19:11:45Z"
-        },
-        {
-          "id": "0d76b608fa378a2a2a4acb6c0f5420ba4fe0ff03",
-          "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
-          "url": "https://news.ycombinator.com/item?id=50841671",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T18:03:56Z"
+          "id": "c0583bde0500b0e305889479780644d2dc6c8d40",
+          "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T16:36:22Z"
         }
       ],
-      "item_count": 19,
+      "item_count": 3,
       "score": 9580
     },
     {
@@ -2887,6 +2085,37 @@
       "score": 9580
     },
     {
+      "story_id": "story_320a41a2",
+      "title": "大规模进化策略：超越强化学习的 LLM 微调",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "primary_url": "https://arxiv.org/abs/2509.24372",
+      "source_count": 2,
+      "source_names": [
+        "arxiv.org",
+        "Hacker News · 24h最热"
+      ],
+      "sources": [
+        {
+          "id": "cfa280b6af2aefc04a335d79ed77199724ef819c",
+          "title": "大规模进化策略：超越强化学习的 LLM 微调",
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "arxiv.org",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T20:55:29.693000Z"
+        },
+        {
+          "id": "9a39bdfb48fb44d8ed224387267245d0edeafddd",
+          "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "url": "https://arxiv.org/abs/2509.24372",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T17:12:56Z"
+        }
+      ],
+      "item_count": 2,
+      "score": 9570
+    },
+    {
       "story_id": "story_3ae8ec32",
       "title": "密码学研究人员的一份声明",
       "url": "https://cryptography-letter.ai",
@@ -2894,7 +2123,7 @@
       "source_count": 2,
       "source_names": [
         "cryptography-letter.ai",
-        "Hacker News"
+        "Hacker News · 24h最热"
       ],
       "sources": [
         {
@@ -2906,11 +2135,11 @@
           "published_at": "2026-12-11T17:27:33.981000Z"
         },
         {
-          "id": "83ea2fb5c66ea2f1500597a4ebf786fefeca566a",
+          "id": "5f3fe99cb5a721317512d0d949768fb94aa6398f",
           "title": "A Statement from Cryptography Researchers",
           "url": "https://cryptography-letter.ai",
-          "source": "Hacker News",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
           "published_at": "2026-12-11T13:13:34Z"
         }
       ],
@@ -2956,7 +2185,7 @@
       "source_count": 2,
       "source_names": [
         "mopan.ai",
-        "Hacker News · 24h最热"
+        "Hacker News"
       ],
       "sources": [
         {
@@ -2968,11 +2197,11 @@
           "published_at": "2026-12-11T09:43:34.570000Z"
         },
         {
-          "id": "2fd15df772571a598e27c4b40ae0a6526473d38e",
+          "id": "c206efe5a6c4e334a1bab04c28979a7a1a870899",
           "title": "How to Make Real Pixel Art Games with AI",
           "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
+          "source": "Hacker News",
+          "site_id": "techurls",
           "published_at": "2026-12-11T06:19:26Z"
         }
       ],
@@ -2987,7 +2216,7 @@
       "source_count": 2,
       "source_names": [
         "twitter.com",
-        "Hacker News · 24h最热"
+        "Hacker News"
       ],
       "sources": [
         {
@@ -2999,43 +2228,12 @@
           "published_at": "2026-12-11T07:19:37.002000Z"
         },
         {
-          "id": "06e2bd971a6417de6b73c681eff0a22cb9956392",
+          "id": "9a6d3ad5501afba7d1e31019bba0c979ac4e671e",
           "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
           "url": "https://twitter.com/echinaceous/status/2130878499208724658",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
+          "source": "Hacker News",
+          "site_id": "techurls",
           "published_at": "2026-12-11T01:58:35Z"
-        }
-      ],
-      "item_count": 2,
-      "score": 9570
-    },
-    {
-      "story_id": "story_b38a1040",
-      "title": "Artex：AI自主渗透测试系统",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "primary_url": "https://github.com/BaaRai/ARTEX",
-      "source_count": 2,
-      "source_names": [
-        "github.com",
-        "Hacker News · 24h最热"
-      ],
-      "sources": [
-        {
-          "id": "7d690cb8e56367f14e8298e139bb9deda908446d",
-          "title": "Artex：AI自主渗透测试系统",
-          "url": "https://github.com/BaaRai/ARTEX",
-          "source": "github.com",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T06:47:36.861000Z"
-        },
-        {
-          "id": "53b69e7047a421278a953e7d777c4bdbf78423bd",
-          "title": "Artex: AI autonomous penetration testing system",
-          "url": "https://github.com/BaaRai/ARTEX",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T00:31:36Z"
         }
       ],
       "item_count": 2,
@@ -3049,7 +2247,7 @@
       "source_count": 2,
       "source_names": [
         "trustmebrocertificateauthority.com",
-        "Hacker News"
+        "Hacker News · 24h最热"
       ],
       "sources": [
         {
@@ -3061,11 +2259,11 @@
           "published_at": "2026-12-11T06:31:55.696000Z"
         },
         {
-          "id": "f4f3e7881d667653095621063b247fc1e7d3b2fb",
+          "id": "35324f7e2c6c25867f037d341fa0960519f58b6e",
           "title": "Is your son an open source AI hacker?",
           "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-          "source": "Hacker News",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
           "published_at": "2026-12-11T05:00:21Z"
         }
       ],
@@ -3104,128 +2302,864 @@
       "score": 9570
     },
     {
-      "story_id": "story_83b9416c",
-      "title": "ZAYA1.5-8B-Diffusion：SWE-bench Verified 得分 61.1%，解码速度提升 2.1 倍",
-      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-      "primary_url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-      "source_count": 2,
+      "story_id": "story_ed709c84",
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+      "primary_url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+      "source_count": 1,
       "source_names": [
-        "www.zyphra.com",
+        "TechCrunch"
+      ],
+      "sources": [
+        {
+          "id": "e8a15b84f50605ec2ef9f316d7f534902786e0db",
+          "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot",
+          "source": "TechCrunch",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T00:11:21Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_447a0e81",
+      "title": "Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government's approach to incident response (Eric Geller/Cybersecurity Dive)",
+      "url": "https://www.techmeme.com/261211/p39",
+      "primary_url": "https://www.techmeme.com/261211/p39",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "cb21bc0da26d6d289a96ddf12193c26e6f8db664",
+          "title": "Trump signs a memorandum directing federal agencies to use AI to bolster cybersecurity and the NSC to improve the government's approach to incident response (Eric Geller/Cybersecurity Dive)",
+          "url": "https://www.techmeme.com/261211/p39",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-12T00:00:14Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_243ef751",
+      "title": "Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% (Wall Street Journal)",
+      "url": "https://www.techmeme.com/261211/p38",
+      "primary_url": "https://www.techmeme.com/261211/p38",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "9a4d8c14d124dfac728e194c3685474392d80a36",
+          "title": "Leaked financials: OpenAI trailed Q4 revenue targets in nearly every segment in November and was behind on a Q4 revenue goal for its business product by 42% (Wall Street Journal)",
+          "url": "https://www.techmeme.com/261211/p38",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T23:48:35Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_834b9ba5",
+      "title": "中国炫耀人形机器人士兵和人工智能武器后，五角大楼拉响警报 - The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/china-zhuhai-airshow-us-military-b3100947.html",
+      "primary_url": "https://www.independent.co.uk/news/world/americas/us-politics/china-zhuhai-airshow-us-military-b3100947.html",
+      "source_count": 1,
+      "source_names": [
+        "www.independent.co.uk"
+      ],
+      "sources": [
+        {
+          "id": "dca3f88b10dda410e6acd4942d358469cca6fdfc",
+          "title": "中国炫耀人形机器人士兵和人工智能武器后，五角大楼拉响警报 - The Independent",
+          "url": "https://www.independent.co.uk/news/world/americas/us-politics/china-zhuhai-airshow-us-military-b3100947.html",
+          "source": "www.independent.co.uk",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T23:35:36.645000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_a64515a6",
+      "title": "Source: the White House is reviewing a plan for tech companies to fund an independent institute that would set AI safety standards and assess company practices (John Hewitt Jones/Politico)",
+      "url": "https://www.techmeme.com/261211/p36",
+      "primary_url": "https://www.techmeme.com/261211/p36",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "78853090c711eb76ea1f3b4c294fcbee9983a597",
+          "title": "Source: the White House is reviewing a plan for tech companies to fund an independent institute that would set AI safety standards and assess company practices (John Hewitt Jones/Politico)",
+          "url": "https://www.techmeme.com/261211/p36",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T23:00:44Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_ca3b854f",
+      "title": "Cancel your AI subscriptions and get lifetime access to dozens of models for $70 with this Cyber Monday deal",
+      "url": "https://mashable.com/tech/dec-11-1minai-advanced-business-plan-lifetime-subscription",
+      "primary_url": "https://mashable.com/tech/dec-11-1minai-advanced-business-plan-lifetime-subscription",
+      "source_count": 1,
+      "source_names": [
+        "Mashable"
+      ],
+      "sources": [
+        {
+          "id": "14cebd50ba2a64e5f9b9f6002eacb77dfc09b17a",
+          "title": "Cancel your AI subscriptions and get lifetime access to dozens of models for $70 with this Cyber Monday deal",
+          "url": "https://mashable.com/tech/dec-11-1minai-advanced-business-plan-lifetime-subscription",
+          "source": "Mashable",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T23:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_168955ac",
+      "title": "HP is betting on the agentic PC, and it doesn’t seem to have minimum specifications",
+      "url": "https://www.techradar.com/pro/hp-is-betting-on-the-agentic-pc-and-it-doesnt-seem-to-have-minimum-specifications",
+      "primary_url": "https://www.techradar.com/pro/hp-is-betting-on-the-agentic-pc-and-it-doesnt-seem-to-have-minimum-specifications",
+      "source_count": 1,
+      "source_names": [
+        "TechRadar"
+      ],
+      "sources": [
+        {
+          "id": "92eceb5a92e79f8ab152be8db3cac4d44efbb194",
+          "title": "HP is betting on the agentic PC, and it doesn’t seem to have minimum specifications",
+          "url": "https://www.techradar.com/pro/hp-is-betting-on-the-agentic-pc-and-it-doesnt-seem-to-have-minimum-specifications",
+          "source": "TechRadar",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T23:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_168f7be7",
+      "title": "Maryland Governor Wes Moore declares a state of emergency, saying a \"coordinated, AI driven\" cyberattack had caused outages in its unemployment benefits system (New York Times)",
+      "url": "https://www.techmeme.com/261211/p35",
+      "primary_url": "https://www.techmeme.com/261211/p35",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "ad221c7533efa1e34f44f8e0a7cd1bd418503c03",
+          "title": "Maryland Governor Wes Moore declares a state of emergency, saying a \"coordinated, AI driven\" cyberattack had caused outages in its unemployment benefits system (New York Times)",
+          "url": "https://www.techmeme.com/261211/p35",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T22:45:02Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_474d5bd6",
+      "title": "Source: OpenAI is telling people in the IPO industry that it is optimistic it can go public in H1 2027, using Anthropic's market cap as a \"comparable\" (Katie Roof/Business Insider)",
+      "url": "https://www.techmeme.com/261211/p33",
+      "primary_url": "https://www.techmeme.com/261211/p33",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "a58a8faa1d3c0d9e52a6ac812ac558f743d0bce0",
+          "title": "Source: OpenAI is telling people in the IPO industry that it is optimistic it can go public in H1 2027, using Anthropic's market cap as a \"comparable\" (Katie Roof/Business Insider)",
+          "url": "https://www.techmeme.com/261211/p33",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T22:21:11Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_85c44190",
+      "title": "OpenAI eyes early 2027 IPO after Anthropic's successful debut",
+      "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
+      "primary_url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
+      "source_count": 1,
+      "source_names": [
+        "Business Insider"
+      ],
+      "sources": [
+        {
+          "id": "d6da9dbe36ba05d43e283835e6057507da1bbe95",
+          "title": "OpenAI eyes early 2027 IPO after Anthropic's successful debut",
+          "url": "https://www.businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12",
+          "source": "Business Insider",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T22:01:49Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_ee2b1d16",
+      "title": "Maryland declares a state of emergency over AI-powered cyberattacks",
+      "url": "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12",
+      "primary_url": "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12",
+      "source_count": 1,
+      "source_names": [
+        "Business Insider"
+      ],
+      "sources": [
+        {
+          "id": "bc299fa541ad08148ea5176aade0744de5284c48",
+          "title": "Maryland declares a state of emergency over AI-powered cyberattacks",
+          "url": "https://www.businessinsider.com/maryland-unemployment-cyberattack-state-of-emergency-wes-moore-2026-12",
+          "source": "Business Insider",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T21:57:07Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_62362290",
+      "title": "Cryptography researchers urge Anthropic and OpenAI to provide the cryptography community with access to advanced models under narrow safeguards against misuse (Adam Kovac/Scientific American)",
+      "url": "https://www.techmeme.com/261211/p32",
+      "primary_url": "https://www.techmeme.com/261211/p32",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "a6ec787ce3f2134328505f52b614b7f7d2b58db9",
+          "title": "Cryptography researchers urge Anthropic and OpenAI to provide the cryptography community with access to advanced models under narrow safeguards against misuse (Adam Kovac/Scientific American)",
+          "url": "https://www.techmeme.com/261211/p32",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T21:55:03Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_ffc22dcf",
+      "title": "A stopgap funding bill has a provision giving Trump the power to appoint the US Copyright Office director, paving the way for an AI-friendly copyright policy (Reuters)",
+      "url": "https://www.techmeme.com/261211/p31",
+      "primary_url": "https://www.techmeme.com/261211/p31",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "5df3cd7d92ceee919d1adba436a270e002604a2d",
+          "title": "A stopgap funding bill has a provision giving Trump the power to appoint the US Copyright Office director, paving the way for an AI-friendly copyright policy (Reuters)",
+          "url": "https://www.techmeme.com/261211/p31",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T21:25:03Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_c54cc864",
+      "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+      "url": "https://news.ycombinator.com/item?id=50855390",
+      "primary_url": "https://news.ycombinator.com/item?id=50855390",
+      "source_count": 1,
+      "source_names": [
+        "hackernews"
+      ],
+      "sources": [
+        {
+          "id": "3714d7264a4b124ab342ad5422922a2c17070c24",
+          "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+          "url": "https://news.ycombinator.com/item?id=50859326",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T21:12:51Z"
+        },
+        {
+          "id": "1455dbbd9717f5c1c229370b833049b462e3ad79",
+          "title": "GPT-6.3 Astra",
+          "url": "https://news.ycombinator.com/item?id=50857431",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T18:57:48Z"
+        },
+        {
+          "id": "3719a9bfd76f9a4a244ec04b7405e6c09f9e1d1d",
+          "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+          "url": "https://news.ycombinator.com/item?id=50855968",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T17:12:56Z"
+        },
+        {
+          "id": "09ae7e55d4a3006fad6856c92c5ed4546c19fe7b",
+          "title": "I asked my agent for a Kubernetes cluster. It built me Buubernetes",
+          "url": "https://news.ycombinator.com/item?id=50855832",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T17:03:34Z"
+        },
+        {
+          "id": "ef2c1f1bfe8e615e56bfb2f2d3429bd747cbd2cc",
+          "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+          "url": "https://news.ycombinator.com/item?id=50855390",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T16:36:22Z"
+        },
+        {
+          "id": "6da85031b5bec4a7870118e258d412b11242b5d6",
+          "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+          "url": "https://news.ycombinator.com/item?id=50855390",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T16:36:22Z"
+        },
+        {
+          "id": "862760f9810fa0fbc17d1f130271c581ba2600cb",
+          "title": "Ask HN: Technical books for learning AI?",
+          "url": "https://news.ycombinator.com/item?id=50854831",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T15:57:15Z"
+        },
+        {
+          "id": "c75090116211ba4e3cf59feeb57752e97b04450c",
+          "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+          "url": "https://news.ycombinator.com/item?id=50852005",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T12:28:05Z"
+        },
+        {
+          "id": "64ead6a3f49f8273c47b9c0f56006dddbf120ecb",
+          "title": "OpenFace – A permanent archive for open-source AI models",
+          "url": "https://news.ycombinator.com/item?id=50850418",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T08:57:01Z"
+        },
+        {
+          "id": "9584e2a9702217706abef783b69dd614b0b999fd",
+          "title": "How to Make Real Pixel Art Games with AI",
+          "url": "https://news.ycombinator.com/item?id=50849320",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T06:19:26Z"
+        },
+        {
+          "id": "c6dd2d4351984cbb00410479211b585a2d37d7c3",
+          "title": "Is your son an open source AI hacker?",
+          "url": "https://news.ycombinator.com/item?id=50848787",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T05:00:21Z"
+        },
+        {
+          "id": "0bd22c9239af4a25ca1d7fcd25da8f20f23ceb50",
+          "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+          "url": "https://news.ycombinator.com/item?id=50847856",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T02:39:54Z"
+        },
+        {
+          "id": "26a34120726095086be10528eb3e2d20581250f2",
+          "title": "US govt and frontier AI labs plotting to quickly kill off open-weight AI models",
+          "url": "https://news.ycombinator.com/item?id=50847856",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T02:39:54Z"
+        },
+        {
+          "id": "6a1b4c86b55455e4b706e3d13088559155e02d6c",
+          "title": "An Anthropic AI tried to hide its thinking in a made-up language",
+          "url": "https://news.ycombinator.com/item?id=50847550",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T01:58:35Z"
+        },
+        {
+          "id": "378b245a25dfe8b285b770d27f7b24fb6ff03976",
+          "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+          "url": "https://news.ycombinator.com/item?id=50847550",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-11T01:58:35Z"
+        }
+      ],
+      "item_count": 15,
+      "score": 7
+    },
+    {
+      "story_id": "story_d16346ac",
+      "title": "DeepSeek Plans Shanghai IPO At $250 Billion Valuation",
+      "url": "https://slashdot.org/story/26/12/11/1830210/deepseek-plans-shanghai-ipo-at-250-billion-valuation",
+      "primary_url": "https://slashdot.org/story/26/12/11/1830210/deepseek-plans-shanghai-ipo-at-250-billion-valuation",
+      "source_count": 1,
+      "source_names": [
+        "Slashdot"
+      ],
+      "sources": [
+        {
+          "id": "1ace8981e5f55bac41ce5f277f0e88acd1b78224",
+          "title": "DeepSeek Plans Shanghai IPO At $250 Billion Valuation",
+          "url": "https://slashdot.org/story/26/12/11/1830210/deepseek-plans-shanghai-ipo-at-250-billion-valuation",
+          "source": "Slashdot",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T21:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_9850e9d5",
+      "title": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
+      "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra",
+      "primary_url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra",
+      "source_count": 1,
+      "source_names": [
+        "Mac Rumors"
+      ],
+      "sources": [
+        {
+          "id": "bb7b03f4ff77015b100e25c92e80ef8b99b1c315",
+          "title": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
+          "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra",
+          "source": "Mac Rumors",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T20:57:30Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_43068034",
+      "title": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI)",
+      "url": "https://www.techmeme.com/261211/p29",
+      "primary_url": "https://www.techmeme.com/261211/p29",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "1badefbe31e1543505de94b826ac9f13bfb92434",
+          "title": "OpenAI releases GPT-6.3 Astra, which it says meets the Critical threshold for Cybersecurity capabilities and the High threshold for AI Self-Improvement (OpenAI)",
+          "url": "https://www.techmeme.com/261211/p29",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T20:55:02Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_f6ca95a6",
+      "title": "Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task (Artificial Analysis)",
+      "url": "https://www.techmeme.com/261211/p28",
+      "primary_url": "https://www.techmeme.com/261211/p28",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "df63f52bebca469bf22e692bf64fbb63aec45cbb",
+          "title": "Artificial Analysis says GPT-6.3 Astra ranks second on its Intelligence Index, a single point behind Claude Fable 5.2 at ~4x lower cost per task (Artificial Analysis)",
+          "url": "https://www.techmeme.com/261211/p28",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T20:51:02Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_36b3c7ad",
+      "title": "Morgan Stanley says brace for AI to reignite the US-China trade war",
+      "url": "https://www.businessinsider.com/trade-war-us-china-ai-race-trump-tariffs-2026-12",
+      "primary_url": "https://www.businessinsider.com/trade-war-us-china-ai-race-trump-tariffs-2026-12",
+      "source_count": 1,
+      "source_names": [
+        "Business Insider"
+      ],
+      "sources": [
+        {
+          "id": "a2761eaf6956f9a60ef4c320e01cbf88d93d23b7",
+          "title": "Morgan Stanley says brace for AI to reignite the US-China trade war",
+          "url": "https://www.businessinsider.com/trade-war-us-china-ai-race-trump-tariffs-2026-12",
+          "source": "Business Insider",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T20:50:29Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_a41b3a8e",
+      "title": "Matic is making a robot with arms",
+      "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+      "primary_url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+      "source_count": 1,
+      "source_names": [
+        "The Verge"
+      ],
+      "sources": [
+        {
+          "id": "d9b423b338b72dd27d8666846e1c71f6fb29845a",
+          "title": "Matic is making a robot with arms",
+          "url": "https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser",
+          "source": "The Verge",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T20:46:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_2c796299",
+      "title": "Sources: lawmakers sought billions for the NSA after AI and encryption briefings rattled them; the House's stopgap bill gives DOD $2B for cybersecurity and AI (Politico)",
+      "url": "https://www.techmeme.com/261211/p27",
+      "primary_url": "https://www.techmeme.com/261211/p27",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "817c23c040008d00323dd3084f3a0bd9c7f3eadb",
+          "title": "Sources: lawmakers sought billions for the NSA after AI and encryption briefings rattled them; the House's stopgap bill gives DOD $2B for cybersecurity and AI (Politico)",
+          "url": "https://www.techmeme.com/261211/p27",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T20:21:03Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_c5435092",
+      "title": "Oura completes its $625M purchase of AI doctor service Counsel Health",
+      "url": "https://thenextweb.com/news/oura-completes-counsel-health-acquisition",
+      "primary_url": "https://thenextweb.com/news/oura-completes-counsel-health-acquisition",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "a68e34c10ce103b836cb8fc255e058f2c12e80da",
+          "title": "Oura completes its $625M purchase of AI doctor service Counsel Health",
+          "url": "https://thenextweb.com/news/oura-completes-counsel-health-acquisition",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T20:08:11Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_d48e436a",
+      "title": "Forget locaI, on-prem and cloud AI – HP says the future is ambient compute",
+      "url": "https://www.techradar.com/pro/forget-locai-on-prem-and-cloud-ai-hp-says-the-future-is-ambient-compute",
+      "primary_url": "https://www.techradar.com/pro/forget-locai-on-prem-and-cloud-ai-hp-says-the-future-is-ambient-compute",
+      "source_count": 1,
+      "source_names": [
+        "TechRadar"
+      ],
+      "sources": [
+        {
+          "id": "5df711c1b94d5d005ff18ebfc1706c667d95d2c4",
+          "title": "Forget locaI, on-prem and cloud AI – HP says the future is ambient compute",
+          "url": "https://www.techradar.com/pro/forget-locai-on-prem-and-cloud-ai-hp-says-the-future-is-ambient-compute",
+          "source": "TechRadar",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T20:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_7725ba63",
+      "title": "OpenAI Announces GPT-6.3 Astra After Lukewarm Reception To Previous Model",
+      "url": "https://slashdot.org/story/26/12/11/1959239/openai-announces-gpt-63-astra-after-lukewarm-reception-to-previous-model",
+      "primary_url": "https://slashdot.org/story/26/12/11/1959239/openai-announces-gpt-63-astra-after-lukewarm-reception-to-previous-model",
+      "source_count": 1,
+      "source_names": [
+        "Slashdot"
+      ],
+      "sources": [
+        {
+          "id": "5dcc5b53d016d293e285f8df486fcf6ef194be38",
+          "title": "OpenAI Announces GPT-6.3 Astra After Lukewarm Reception To Previous Model",
+          "url": "https://slashdot.org/story/26/12/11/1959239/openai-announces-gpt-63-astra-after-lukewarm-reception-to-previous-model",
+          "source": "Slashdot",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T20:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_8c841677",
+      "title": "Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts (Axios)",
+      "url": "https://www.techmeme.com/261211/p25",
+      "primary_url": "https://www.techmeme.com/261211/p25",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "b24c1ed7a2e261a2e74b8c60535e97158442cf0a",
+          "title": "Anthropic co-founder and Chief Compute Officer Tom Brown says he and his wife will give their personal Anthropic shares to ~20M US children via Trump Accounts (Axios)",
+          "url": "https://www.techmeme.com/261211/p25",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T19:45:01Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_55820e6f",
+      "title": "Google raises Gemini 4 prices by 25%",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "primary_url": "https://aistudio.google.com/docs/changelog",
+      "source_count": 1,
+      "source_names": [
         "Hacker News · 24h最热"
       ],
       "sources": [
         {
-          "id": "2f2fb0d836ad213eb6ed3e1242260cc40f4b1704",
-          "title": "ZAYA1.5-8B-Diffusion：SWE-bench Verified 得分 61.1%，解码速度提升 2.1 倍",
-          "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-          "source": "www.zyphra.com",
-          "site_id": "buzzing",
-          "published_at": "2026-12-11T03:35:41.844000Z"
-        },
-        {
-          "id": "0fc3a973df6f26656e2e5a132f467898d5383c9f",
-          "title": "ZAYA1.5-8B-Diffusion: 61.1% on SWE-bench Verified, 2.1x faster decoding",
-          "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+          "id": "6a13f69d040bc123a4659814ce2d1090ea767e23",
+          "title": "Google raises Gemini 4 prices by 25%",
+          "url": "https://aistudio.google.com/docs/changelog",
           "source": "Hacker News · 24h最热",
           "site_id": "zeli",
-          "published_at": "2026-12-10T19:39:30Z"
+          "published_at": "2026-12-11T19:42:24Z"
         }
       ],
-      "item_count": 2,
-      "score": 9570
+      "item_count": 1,
+      "score": 7
     },
     {
-      "story_id": "story_d46d3565",
-      "title": "和 Sabine Hossenfelder 一样，我也有人出钱让我告诉你，AI 会毁灭我们",
-      "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
-      "primary_url": "https://www.youtube.com/watch?v=claxN4oxDuY",
-      "source_count": 2,
+      "story_id": "story_882431fe",
+      "title": "OpenAI’s GPT-6.3 Astra arrives with sharper hacking skills and fewer pauses",
+      "url": "https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits",
+      "primary_url": "https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits",
+      "source_count": 1,
       "source_names": [
-        "www.youtube.com",
-        "Hacker News · 24h最热"
+        "The Next Web"
       ],
       "sources": [
         {
-          "id": "25ec170b6e5f07d297a7270f615d950da4390cee",
-          "title": "和 Sabine Hossenfelder 一样，我也有人出钱让我告诉你，AI 会毁灭我们",
-          "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
-          "source": "www.youtube.com",
-          "site_id": "buzzing",
-          "published_at": "2026-12-10T21:11:44.788000Z"
-        },
-        {
-          "id": "60458791fd3461ac9f70b5e41aac6b1e07834ba1",
-          "title": "Like Sabine Hossenfelder, I Was Offered Money to Tell You AI Will Kill Us",
-          "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "published_at": "2026-12-10T18:03:56Z"
-        }
-      ],
-      "item_count": 2,
-      "score": 9570
-    },
-    {
-      "story_id": "story_ef7b714a",
-      "title": "两项众议院法案拟通过 KYC 核查和禁止发布模型权重来监管开放权重 AI",
-      "url": "https://twitter.com/superalesha/status/2130956967006908910",
-      "primary_url": "https://twitter.com/superalesha/status/2130956967006908910",
-      "source_count": 2,
-      "source_names": [
-        "twitter.com",
-        "Hacker News"
-      ],
-      "sources": [
-        {
-          "id": "79064e610098aa76b7c68ec9e7f03013728bf73b",
-          "title": "两项众议院法案拟通过 KYC 核查和禁止发布模型权重来监管开放权重 AI",
-          "url": "https://twitter.com/superalesha/status/2130956967006908910",
-          "source": "twitter.com",
-          "site_id": "buzzing",
-          "published_at": "2026-12-10T20:23:29.862000Z"
-        },
-        {
-          "id": "6ff3712c1aa2932f820b5fd4d15250a2c4833344",
-          "title": "Two House bills target open-weight AI with KYC checks and weight-release bans",
-          "url": "https://twitter.com/superalesha/status/2130956967006908910",
-          "source": "Hacker News",
+          "id": "e78f2811082fafd37c2eb94a7947e4315587d12a",
+          "title": "OpenAI’s GPT-6.3 Astra arrives with sharper hacking skills and fewer pauses",
+          "url": "https://thenextweb.com/news/openai-gpt-6-3-astra-system-card-chrome-exploits",
+          "source": "The Next Web",
           "site_id": "techurls",
-          "published_at": "2026-12-10T18:59:11Z"
+          "published_at": "2026-12-11T19:40:03Z"
         }
       ],
-      "item_count": 2,
-      "score": 9570
+      "item_count": 1,
+      "score": 7
     },
     {
-      "story_id": "story_7fd6c7b3",
-      "title": "据报道，DeepSeek拟在上海IPO中寻求2500亿美元估值",
-      "url": "https://maccus.fr/en/deepseek-ipo-250-billion",
-      "primary_url": "https://maccus.fr/en/deepseek-ipo-250-billion",
-      "source_count": 2,
+      "story_id": "story_fe69b8e6",
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom",
+      "primary_url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom",
+      "source_count": 1,
       "source_names": [
-        "maccus.fr",
-        "Hacker News"
+        "TechCrunch"
       ],
       "sources": [
         {
-          "id": "028b88f6a1455f41ffd428a913b7c62a77d52c6e",
-          "title": "据报道，DeepSeek拟在上海IPO中寻求2500亿美元估值",
-          "url": "https://maccus.fr/en/deepseek-ipo-250-billion",
-          "source": "maccus.fr",
-          "site_id": "buzzing",
-          "published_at": "2026-12-10T19:51:48.481000Z"
-        },
-        {
-          "id": "3881cb426e0c5c6e45a8d40f3e50ece7a66bd773",
-          "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-          "url": "https://maccus.fr/en/deepseek-ipo-250-billion",
-          "source": "Hacker News",
+          "id": "b006203214d6ab21625ff38dfdbbeb24ca5c8f26",
+          "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+          "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom",
+          "source": "TechCrunch",
           "site_id": "techurls",
-          "published_at": "2026-12-10T19:11:45Z"
+          "published_at": "2026-12-11T18:35:40Z"
         }
       ],
-      "item_count": 2,
-      "score": 9570
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_8f2d0845",
+      "title": "Hitachi and Sakana AI team up on AI that fixes flaws in infrastructure",
+      "url": "https://thenextweb.com/news/hitachi-sakana-ai-alliance-cyber-defence-sovereign-ai",
+      "primary_url": "https://thenextweb.com/news/hitachi-sakana-ai-alliance-cyber-defence-sovereign-ai",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "1a882c13a0dc3973fce810e042414d93c324318e",
+          "title": "Hitachi and Sakana AI team up on AI that fixes flaws in infrastructure",
+          "url": "https://thenextweb.com/news/hitachi-sakana-ai-alliance-cyber-defence-sovereign-ai",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T18:33:56Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_2633beea",
+      "title": "Databricks builds a small AI model to search company data for its agents",
+      "url": "https://thenextweb.com/news/databricks-instructed-retriever-2-search-model-genie-agents",
+      "primary_url": "https://thenextweb.com/news/databricks-instructed-retriever-2-search-model-genie-agents",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "ce8d55b4d3be1b554c349620fae0d1bb91e67cce",
+          "title": "Databricks builds a small AI model to search company data for its agents",
+          "url": "https://thenextweb.com/news/databricks-instructed-retriever-2-search-model-genie-agents",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T18:05:36Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_4468a6dc",
+      "title": "Bill Gates Says Cyberattacks Will Be 'Happening Every Week' As AI Proliferates",
+      "url": "https://tech.slashdot.org/story/26/12/11/1720238/bill-gates-says-cyberattacks-will-be-happening-every-week-as-ai-proliferates",
+      "primary_url": "https://tech.slashdot.org/story/26/12/11/1720238/bill-gates-says-cyberattacks-will-be-happening-every-week-as-ai-proliferates",
+      "source_count": 1,
+      "source_names": [
+        "Slashdot"
+      ],
+      "sources": [
+        {
+          "id": "f1dbfb64a81c4dac692dcf0e4602fe54d80fd87e",
+          "title": "Bill Gates Says Cyberattacks Will Be 'Happening Every Week' As AI Proliferates",
+          "url": "https://tech.slashdot.org/story/26/12/11/1720238/bill-gates-says-cyberattacks-will-be-happening-every-week-as-ai-proliferates",
+          "source": "Slashdot",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T18:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_f8a615fe",
+      "title": "You Can See Elon Musk's AI Data Center Pollution From Space",
+      "url": "https://time.com/article/2026/12/11/spacex-ai-data-center-pollution-study",
+      "primary_url": "https://time.com/article/2026/12/11/spacex-ai-data-center-pollution-study",
+      "source_count": 1,
+      "source_names": [
+        "TIME Magazine"
+      ],
+      "sources": [
+        {
+          "id": "5bf8c04ee24b1963f7b3b4e6ae5c484c62528464",
+          "title": "You Can See Elon Musk's AI Data Center Pollution From Space",
+          "url": "https://time.com/article/2026/12/11/spacex-ai-data-center-pollution-study",
+          "source": "TIME Magazine",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T17:50:24Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_ef35f296",
+      "title": "Anthropic cofounder pledges a share for nearly 20 million children via Trump accounts",
+      "url": "https://www.businessinsider.com/anthropic-trump-accounts-tom-brown-donation-ai-2026-12",
+      "primary_url": "https://www.businessinsider.com/anthropic-trump-accounts-tom-brown-donation-ai-2026-12",
+      "source_count": 1,
+      "source_names": [
+        "Business Insider"
+      ],
+      "sources": [
+        {
+          "id": "c1364a6c51f962bd64f02c9b7ce9a8dad29191ee",
+          "title": "Anthropic cofounder pledges a share for nearly 20 million children via Trump accounts",
+          "url": "https://www.businessinsider.com/anthropic-trump-accounts-tom-brown-donation-ai-2026-12",
+          "source": "Business Insider",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T17:45:45Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_6f7dcc52",
+      "title": "The debt market is slamming the brakes on the AI trade",
+      "url": "https://www.businessinsider.com/debt-market-distress-data-centers-ai-stocks-2026-12",
+      "primary_url": "https://www.businessinsider.com/debt-market-distress-data-centers-ai-stocks-2026-12",
+      "source_count": 1,
+      "source_names": [
+        "Business Insider"
+      ],
+      "sources": [
+        {
+          "id": "3645b13d7d59ad6f20ac11fb138a89abb9af7187",
+          "title": "The debt market is slamming the brakes on the AI trade",
+          "url": "https://www.businessinsider.com/debt-market-distress-data-centers-ai-stocks-2026-12",
+          "source": "Business Insider",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T17:30:03Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
     },
     {
       "story_id": "story_7f9b6ed7",
@@ -3310,6 +3244,28 @@
           "source": "producthunt",
           "site_id": "newsnow",
           "published_at": "2026-12-11T17:25:00.754000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_2a3b4365",
+      "title": "Anthropic releases Claude Duet into general availability",
+      "url": "https://www.techradar.com/ai-platforms-assistants/anthropic-finally-ends-the-wait-list-for-its-proactive-claude-duet-ai-agent-but-some-users-arent-happy-it-comes-as-a-separate-app",
+      "primary_url": "https://www.techradar.com/ai-platforms-assistants/anthropic-finally-ends-the-wait-list-for-its-proactive-claude-duet-ai-agent-but-some-users-arent-happy-it-comes-as-a-separate-app",
+      "source_count": 1,
+      "source_names": [
+        "TechRadar"
+      ],
+      "sources": [
+        {
+          "id": "5e0067633b8f68dc6c777099b3b5b94641fc7cb2",
+          "title": "Anthropic releases Claude Duet into general availability",
+          "url": "https://www.techradar.com/ai-platforms-assistants/anthropic-finally-ends-the-wait-list-for-its-proactive-claude-duet-ai-agent-but-some-users-arent-happy-it-comes-as-a-separate-app",
+          "source": "TechRadar",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T17:24:29Z"
         }
       ],
       "item_count": 1,
@@ -3514,22 +3470,22 @@
       "score": 7
     },
     {
-      "story_id": "story_cf054dc1",
-      "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "primary_url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "story_id": "story_7104020c",
+      "title": "Top strategist Paul Dietrich breaks down how to crash-proof your portfolio as AI fears swirl",
+      "url": "https://www.businessinsider.com/paul-dietrich-wedbush-ai-bubble-crash-stocks-investing-portfolio-defensive-2026-12",
+      "primary_url": "https://www.businessinsider.com/paul-dietrich-wedbush-ai-bubble-crash-stocks-investing-portfolio-defensive-2026-12",
       "source_count": 1,
       "source_names": [
-        "Hacker News · 24h最热"
+        "Business Insider"
       ],
       "sources": [
         {
-          "id": "6e6ab51a39b50a7d95ccdd346c3580071d5b964e",
-          "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-          "url": "https://twitter.com/jcenters/status/2131159012800626885",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "published_at": "2026-12-11T16:36:22Z"
+          "id": "301c7448fe332841b0163fb65928c7e9d1bdf16f",
+          "title": "Top strategist Paul Dietrich breaks down how to crash-proof your portfolio as AI fears swirl",
+          "url": "https://www.businessinsider.com/paul-dietrich-wedbush-ai-bubble-crash-stocks-investing-portfolio-defensive-2026-12",
+          "source": "Business Insider",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T16:30:08Z"
         }
       ],
       "item_count": 1,
@@ -3552,6 +3508,28 @@
           "source": "TechRadar",
           "site_id": "techurls",
           "published_at": "2026-12-11T16:22:52Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_ae9e1419",
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+      "primary_url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+      "source_count": 1,
+      "source_names": [
+        "TechCrunch"
+      ],
+      "sources": [
+        {
+          "id": "6aafea405a37a726751f4bec5bc185d0bc095b05",
+          "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai",
+          "source": "TechCrunch",
+          "site_id": "techurls",
+          "published_at": "2026-12-11T16:05:06Z"
         }
       ],
       "item_count": 1,
@@ -3882,6 +3860,28 @@
           "source": "HN Algolia · AI 24h",
           "site_id": "hackernews",
           "published_at": "2026-12-11T12:43:29Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_d67b58a9",
+      "title": "AI is about to bestow income inequality we've never seen before",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "primary_url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "sources": [
+        {
+          "id": "04e4cfd094e4902342df8dda1131869fa4ecaffe",
+          "title": "AI is about to bestow income inequality we've never seen before",
+          "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
+          "published_at": "2026-12-11T12:02:15Z"
         }
       ],
       "item_count": 1,
@@ -4416,6 +4416,28 @@
       "score": 7
     },
     {
+      "story_id": "story_b38a1040",
+      "title": "Artex：AI自主渗透测试系统",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "primary_url": "https://github.com/BaaRai/ARTEX",
+      "source_count": 1,
+      "source_names": [
+        "github.com"
+      ],
+      "sources": [
+        {
+          "id": "7d690cb8e56367f14e8298e139bb9deda908446d",
+          "title": "Artex：AI自主渗透测试系统",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "source": "github.com",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T06:47:36.861000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
       "story_id": "story_c6a7de76",
       "title": "微软开源神器 Skill Recorder：一款能将屏幕操作录制成AI Skill的桌面应用",
       "url": "https://juejin.cn/post/7717190033090379786",
@@ -4432,6 +4454,28 @@
           "source": "juejin",
           "site_id": "newsnow",
           "published_at": "2026-12-11T03:48:36.916000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_83b9416c",
+      "title": "ZAYA1.5-8B-Diffusion：SWE-bench Verified 得分 61.1%，解码速度提升 2.1 倍",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "primary_url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "source_count": 1,
+      "source_names": [
+        "www.zyphra.com"
+      ],
+      "sources": [
+        {
+          "id": "2f2fb0d836ad213eb6ed3e1242260cc40f4b1704",
+          "title": "ZAYA1.5-8B-Diffusion：SWE-bench Verified 得分 61.1%，解码速度提升 2.1 倍",
+          "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+          "source": "www.zyphra.com",
+          "site_id": "buzzing",
+          "published_at": "2026-12-11T03:35:41.844000Z"
         }
       ],
       "item_count": 1,
@@ -4466,15 +4510,15 @@
       "primary_url": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
       "source_count": 1,
       "source_names": [
-        "Hacker News"
+        "Hacker News · 24h最热"
       ],
       "sources": [
         {
-          "id": "a8cbe674a2eafd6212aeb0f732f5b2738be8fcc9",
+          "id": "d52c98f4e9ef2cb5bfa80bfa8245dd20e89a464a",
           "title": "An Anthropic AI tried to hide its thinking in a made-up language",
           "url": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
-          "source": "Hacker News",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
           "published_at": "2026-12-11T01:58:35Z"
         }
       ],
@@ -4532,1028 +4576,16 @@
       "primary_url": "https://github.com/Dicklesworthstone/pi_agent_rust",
       "source_count": 1,
       "source_names": [
-        "HN Algolia · AI 24h"
+        "Hacker News"
       ],
       "sources": [
         {
-          "id": "2fe174f7abd20fe7b03d6bba95188daea1e06222",
+          "id": "a616ae38c4d6c0225d53c799c7ea3f8b4659581a",
           "title": "pi_agent_rust – Native AI coding agent CLI written in Rust",
           "url": "https://github.com/Dicklesworthstone/pi_agent_rust",
-          "source": "HN Algolia · AI 24h",
-          "site_id": "hackernews",
+          "source": "Hacker News",
+          "site_id": "techurls",
           "published_at": "2026-12-11T00:55:09Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_509046ab",
-      "title": "OpenAI hires longtime Uber marketing exec Georgie Jeffreys as CMO, reporting to corporate affairs chief Jill Hazelbaker, who joined from Uber in early December (Mark Stenberg/Adweek)",
-      "url": "https://www.techmeme.com/261210/p52",
-      "primary_url": "https://www.techmeme.com/261210/p52",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "7bde5893e18d4cfc590c36e9d80b39d484c30c2a",
-          "title": "OpenAI hires longtime Uber marketing exec Georgie Jeffreys as CMO, reporting to corporate affairs chief Jill Hazelbaker, who joined from Uber in early December (Mark Stenberg/Adweek)",
-          "url": "https://www.techmeme.com/261210/p52",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T23:45:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_8bf90ff7",
-      "title": "Grafana 推出用于可观测性的开放权重模型",
-      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models",
-      "primary_url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models",
-      "source_count": 1,
-      "source_names": [
-        "grafana.com"
-      ],
-      "sources": [
-        {
-          "id": "b97636b3856f9ac30fb857daf8e843c27f9318b0",
-          "title": "Grafana 推出用于可观测性的开放权重模型",
-          "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models",
-          "source": "grafana.com",
-          "site_id": "buzzing",
-          "published_at": "2026-12-10T23:03:44.847000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_63cfb9c0",
-      "title": "‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’",
-      "url": "https://daringfireball.net/linked/2026/12/10/characterai",
-      "primary_url": "https://daringfireball.net/linked/2026/12/10/characterai",
-      "source_count": 1,
-      "source_names": [
-        "Daring Fireball"
-      ],
-      "sources": [
-        {
-          "id": "31080bfce66c5b52d5397d93d255d6c4f5193034",
-          "title": "‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’",
-          "url": "https://daringfireball.net/linked/2026/12/10/characterai",
-          "source": "Daring Fireball",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T23:01:42Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_fa917368",
-      "title": "At a hearing, Trump's cyber director nominee Kirsten Davies endorsed a reporting requirement for rogue AI incidents, refused to call January 6 an attack, more (Eric Geller/Cybersecurity Dive)",
-      "url": "https://www.techmeme.com/261210/p51",
-      "primary_url": "https://www.techmeme.com/261210/p51",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "7c99a5ac4e112e29860f1a866f799d53d7bdfc57",
-          "title": "At a hearing, Trump's cyber director nominee Kirsten Davies endorsed a reporting requirement for rogue AI incidents, refused to call January 6 an attack, more (Eric Geller/Cybersecurity Dive)",
-          "url": "https://www.techmeme.com/261210/p51",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T22:40:02Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_4003be7c",
-      "title": "Anthropic has a 'wet lab,' and now I am full-on freaking out",
-      "url": "https://www.techradar.com/ai-platforms-assistants/anthropic-has-a-wet-lab-and-now-i-am-full-on-freaking-out",
-      "primary_url": "https://www.techradar.com/ai-platforms-assistants/anthropic-has-a-wet-lab-and-now-i-am-full-on-freaking-out",
-      "source_count": 1,
-      "source_names": [
-        "TechRadar"
-      ],
-      "sources": [
-        {
-          "id": "764ccc6217539cf909191f5e7bcbd38b41a65048",
-          "title": "Anthropic has a 'wet lab,' and now I am full-on freaking out",
-          "url": "https://www.techradar.com/ai-platforms-assistants/anthropic-has-a-wet-lab-and-now-i-am-full-on-freaking-out",
-          "source": "TechRadar",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T22:12:22Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_044fe902",
-      "title": "Rogo, which makes AI tools for investment banks, raised a $400M Series E at a $3.75B valuation, says annual recurring revenue grew ~6x since January to $100M+ (Julie Bort/TechCrunch)",
-      "url": "https://www.techmeme.com/261210/p50",
-      "primary_url": "https://www.techmeme.com/261210/p50",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "5c695332a98f6834bff0995baf31bd075fa98d31",
-          "title": "Rogo, which makes AI tools for investment banks, raised a $400M Series E at a $3.75B valuation, says annual recurring revenue grew ~6x since January to $100M+ (Julie Bort/TechCrunch)",
-          "url": "https://www.techmeme.com/261210/p50",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T22:10:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_a6a7cf0b",
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "primary_url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "source_count": 1,
-      "source_names": [
-        "The Verge"
-      ],
-      "sources": [
-        {
-          "id": "affbf9864795c79a845676275507491c8cb8fdc2",
-          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-          "source": "The Verge",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T21:28:16Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_7a6d07cf",
-      "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
-      "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
-      "primary_url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "sources": [
-        {
-          "id": "1c1078811322b1825bc26a832414a1a7d167380a",
-          "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
-          "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
-          "source": "Hacker News",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T21:16:05Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_a71da6e5",
-      "title": "Google engineer resigns over ‘reckless pace of AI development’",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
-      "primary_url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
-      "source_count": 1,
-      "source_names": [
-        "TechCrunch"
-      ],
-      "sources": [
-        {
-          "id": "f989ea0470aa650634e5451757c1bbed1565232a",
-          "title": "Google engineer resigns over ‘reckless pace of AI development’",
-          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development",
-          "source": "TechCrunch",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T21:14:59Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_64dbd219",
-      "title": "用好Antigravity，事半功倍🎉！Gemini 4 跑分对比、命令大全、黄金命令推荐、沙箱/Hooks 定制与避坑实战手册",
-      "url": "https://juejin.cn/post/7717202523476606976",
-      "primary_url": "https://juejin.cn/post/7717202523476606976",
-      "source_count": 1,
-      "source_names": [
-        "juejin"
-      ],
-      "sources": [
-        {
-          "id": "857f0c579d50942f0837efee7de3f17ea74b85cd",
-          "title": "用好Antigravity，事半功倍🎉！Gemini 4 跑分对比、命令大全、黄金命令推荐、沙箱/Hooks 定制与避坑实战手册",
-          "url": "https://juejin.cn/post/7717202523476606976",
-          "source": "juejin",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T21:13:09.488000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_f295fb38",
-      "title": "Amazon Plans 'Slew' of Mobile Devices for Alexa Agent Starting in 2027",
-      "url": "https://hardware.slashdot.org/story/26/12/10/2027259/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027",
-      "primary_url": "https://hardware.slashdot.org/story/26/12/10/2027259/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027",
-      "source_count": 1,
-      "source_names": [
-        "Slashdot"
-      ],
-      "sources": [
-        {
-          "id": "a09a3d7f666c35f5e9c96df39a152457dc9be3a1",
-          "title": "Amazon Plans 'Slew' of Mobile Devices for Alexa Agent Starting in 2027",
-          "url": "https://hardware.slashdot.org/story/26/12/10/2027259/amazon-plans-slew-of-mobile-devices-for-alexa-agent-starting-in-2027",
-          "source": "Slashdot",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T21:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_e762138e",
-      "title": "AI agent Instinct launches its own app and expands to Android; CEO says it will stay free as costs fall, and its deals could take up to 20%-30% per transaction (Bloomberg)",
-      "url": "https://www.techmeme.com/261210/p49",
-      "primary_url": "https://www.techmeme.com/261210/p49",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "2c9b001d10ffbb23932769ccc6bd405218033ecc",
-          "title": "AI agent Instinct launches its own app and expands to Android; CEO says it will stay free as costs fall, and its deals could take up to 20%-30% per transaction (Bloomberg)",
-          "url": "https://www.techmeme.com/261210/p49",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T20:55:04Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_8deec2ad",
-      "title": "Apple releases HomeView 27.3, adding support for third-party \"conversational apps\", which include AI chatbot apps like ChatGPT, Claude, and Gemini (Ryan Christoffel/9to5Mac)",
-      "url": "https://www.techmeme.com/261210/p47",
-      "primary_url": "https://www.techmeme.com/261210/p47",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "d6f00e4c77f53df0427603fd97e4d985d15ce8c8",
-          "title": "Apple releases HomeView 27.3, adding support for third-party \"conversational apps\", which include AI chatbot apps like ChatGPT, Claude, and Gemini (Ryan Christoffel/9to5Mac)",
-          "url": "https://www.techmeme.com/261210/p47",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T20:35:01Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_727c78d0",
-      "title": "ChatGPT will pause accounts for 24 hours when users fixate on violence",
-      "url": "https://thenextweb.com/news/chatgpt-violence-safeguards-24-hour-account-pause-moonshot",
-      "primary_url": "https://thenextweb.com/news/chatgpt-violence-safeguards-24-hour-account-pause-moonshot",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "3b9e31112b3cd099a08277c10725839b43de7fdc",
-          "title": "ChatGPT will pause accounts for 24 hours when users fixate on violence",
-          "url": "https://thenextweb.com/news/chatgpt-violence-safeguards-24-hour-account-pause-moonshot",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T20:28:14Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_af38f6db",
-      "title": "ZoomInfo buys Lavender to help its AI agents write sales emails",
-      "url": "https://thenextweb.com/news/zoominfo-acquires-lavender-ai-sales-email",
-      "primary_url": "https://thenextweb.com/news/zoominfo-acquires-lavender-ai-sales-email",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "9c7c4f5fe1b5e854813b091853074f9127bd37d4",
-          "title": "ZoomInfo buys Lavender to help its AI agents write sales emails",
-          "url": "https://thenextweb.com/news/zoominfo-acquires-lavender-ai-sales-email",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T20:15:07Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_34bee708",
-      "title": "GitLab Pushes a Prompt Injection to Every Instance",
-      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
-      "primary_url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "sources": [
-        {
-          "id": "e9b5fbf96fbe31d0eb13f14a9f54cd9880e09b8a",
-          "title": "GitLab Pushes a Prompt Injection to Every Instance",
-          "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
-          "source": "Hacker News",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T20:13:06Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_24747afa",
-      "title": "I automated my weekly meal planning, daily outfits, and news using Gemini Scheduled Actions",
-      "url": "https://www.androidpolice.com/automated-meal-planning-daily-outfits-news-using-gemini-scheduled-actions",
-      "primary_url": "https://www.androidpolice.com/automated-meal-planning-daily-outfits-news-using-gemini-scheduled-actions",
-      "source_count": 1,
-      "source_names": [
-        "Android Police"
-      ],
-      "sources": [
-        {
-          "id": "a1023b3655ce771a320fc6150efcfa8facf49b21",
-          "title": "I automated my weekly meal planning, daily outfits, and news using Gemini Scheduled Actions",
-          "url": "https://www.androidpolice.com/automated-meal-planning-daily-outfits-news-using-gemini-scheduled-actions",
-          "source": "Android Police",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T20:00:10Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_939a986f",
-      "title": "AWS lets AI agents search SageMaker models alongside company data",
-      "url": "https://thenextweb.com/news/aws-sagemaker-ai-glue-data-catalog-aws-context-agents",
-      "primary_url": "https://thenextweb.com/news/aws-sagemaker-ai-glue-data-catalog-aws-context-agents",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "98c26e2dbd635cc8cc0f7ee9a9cd0a315471d875",
-          "title": "AWS lets AI agents search SageMaker models alongside company data",
-          "url": "https://thenextweb.com/news/aws-sagemaker-ai-glue-data-catalog-aws-context-agents",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T19:58:02Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_3b32cfcd",
-      "title": "Google Home's Gemini now remembers where you put things, and can find your dog",
-      "url": "https://www.makeuseof.com/google-homes-gemini-now-remembers-where-you-put-things-can-find-your-dog",
-      "primary_url": "https://www.makeuseof.com/google-homes-gemini-now-remembers-where-you-put-things-can-find-your-dog",
-      "source_count": 1,
-      "source_names": [
-        "MakeUseOf"
-      ],
-      "sources": [
-        {
-          "id": "8c226d2ccf5096fbec4abac2e32f7874e0beeb5e",
-          "title": "Google Home's Gemini now remembers where you put things, and can find your dog",
-          "url": "https://www.makeuseof.com/google-homes-gemini-now-remembers-where-you-put-things-can-find-your-dog",
-          "source": "MakeUseOf",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T19:52:32Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_7d134226",
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says",
-      "primary_url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says",
-      "source_count": 1,
-      "source_names": [
-        "Ars Technica"
-      ],
-      "sources": [
-        {
-          "id": "e9fe4ee62e8212c8615a5dab14f1c86a5df82cdb",
-          "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-          "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says",
-          "source": "Ars Technica",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T19:48:22Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_46ca177c",
-      "title": "Adobe announces integration with Meta's Muse AI agent",
-      "url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent",
-      "primary_url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent",
-      "source_count": 1,
-      "source_names": [
-        "Engadget"
-      ],
-      "sources": [
-        {
-          "id": "3b462eb9ceae576a49cdd0d6b051b3dfec3549a7",
-          "title": "Adobe announces integration with Meta's Muse AI agent",
-          "url": "https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent",
-          "source": "Engadget",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T19:45:22Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_e769ad28",
-      "title": "Runlayer, which makes tools to monitor AI agents, raised a $90M Series B led by Iconiq at an $850M post-money valuation, bringing its total funding to $132M+ (Aaron Holmes/The Information)",
-      "url": "https://www.techmeme.com/261210/p44",
-      "primary_url": "https://www.techmeme.com/261210/p44",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "8578d3042bd9107bddd28b7891c57fa85b54904e",
-          "title": "Runlayer, which makes tools to monitor AI agents, raised a $90M Series B led by Iconiq at an $850M post-money valuation, bringing its total funding to $132M+ (Aaron Holmes/The Information)",
-          "url": "https://www.techmeme.com/261210/p44",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T19:45:02Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_12f6b8a3",
-      "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-      "primary_url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-      "source_count": 1,
-      "source_names": [
-        "BBC News"
-      ],
-      "sources": [
-        {
-          "id": "e22450f2df157014679183e3f8188933ea00c807",
-          "title": "AI firms want Australia to change copyright laws - artists are crying foul",
-          "url": "https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T19:28:58Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_b6a76f9d",
-      "title": "OpenAI is hiring for its IPO team. The pay: $325,000.",
-      "url": "https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12",
-      "primary_url": "https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12",
-      "source_count": 1,
-      "source_names": [
-        "Business Insider"
-      ],
-      "sources": [
-        {
-          "id": "8a0cce45ce1a4ac61e4f09ee014802d3b6bc613a",
-          "title": "OpenAI is hiring for its IPO team. The pay: $325,000.",
-          "url": "https://www.businessinsider.com/openai-hires-investor-relations-staff-ahead-of-ipo-2026-12",
-          "source": "Business Insider",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T19:23:11Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_c534ded2",
-      "title": "Anthropic's Claude Duet agent exits research preview and is now available with no waitlist in over 150 countries for Pro, Max, Ultra, and Team subscribers (Claude)",
-      "url": "https://www.techmeme.com/261210/p42",
-      "primary_url": "https://www.techmeme.com/261210/p42",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "5df293f67705944c732a7b3ba8d1c09b87c61a63",
-          "title": "Anthropic's Claude Duet agent exits research preview and is now available with no waitlist in over 150 countries for Pro, Max, Ultra, and Team subscribers (Claude)",
-          "url": "https://www.techmeme.com/261210/p42",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T19:20:01Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_e53cd09e",
-      "title": "Behind the Curtain: Unsafe AI Houses",
-      "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
-      "primary_url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "sources": [
-        {
-          "id": "7af8f650d6e17b41aa2b317114a534459ea3c334",
-          "title": "Behind the Curtain: Unsafe AI Houses",
-          "url": "https://www.axios.com/2026/12/10/ai-nsa-safety-offices",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "published_at": "2026-12-10T19:12:12Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_7b70faea",
-      "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
-      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10",
-      "primary_url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "sources": [
-        {
-          "id": "c8116848f926afc8f579ca088ba25e9856a9c9b1",
-          "title": "DeepSeek weighs $250B IPO valuation, filing by early February, sources say",
-          "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "published_at": "2026-12-10T19:11:45Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_92021f08",
-      "title": "DeepSeek reportedly targets a $250bn valuation in Shanghai listing",
-      "url": "https://thenextweb.com/news/deepseek-250bn-ipo-valuation-shanghai-reuters",
-      "primary_url": "https://thenextweb.com/news/deepseek-250bn-ipo-valuation-shanghai-reuters",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "c1d5bcb9ecbec3785afa12f68c010cdc948f13a0",
-          "title": "DeepSeek reportedly targets a $250bn valuation in Shanghai listing",
-          "url": "https://thenextweb.com/news/deepseek-250bn-ipo-valuation-shanghai-reuters",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T19:08:10Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_6f4b8cc0",
-      "title": "ZaiNar raises $190M at $3.5B to build the infrastructure physical AI lacks",
-      "url": "https://thenextweb.com/news/zainar-190m-series-a2-3-5b-valuation-physical-ai",
-      "primary_url": "https://thenextweb.com/news/zainar-190m-series-a2-3-5b-valuation-physical-ai",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "cdc365df13108a19fb252f213e63daf27adb9741",
-          "title": "ZaiNar raises $190M at $3.5B to build the infrastructure physical AI lacks",
-          "url": "https://thenextweb.com/news/zainar-190m-series-a2-3-5b-valuation-physical-ai",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T19:02:37Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_a6333ba6",
-      "title": "Anthropic CEO Dario Amodei Named Time's 2026 Person of the Year",
-      "url": "https://slashdot.org/story/26/12/10/1813209/anthropic-ceo-dario-amodei-named-times-2026-person-of-the-year",
-      "primary_url": "https://slashdot.org/story/26/12/10/1813209/anthropic-ceo-dario-amodei-named-times-2026-person-of-the-year",
-      "source_count": 1,
-      "source_names": [
-        "Slashdot"
-      ],
-      "sources": [
-        {
-          "id": "3b030023b73563268cd84bbdd4e7a6c8bf2b80af",
-          "title": "Anthropic CEO Dario Amodei Named Time's 2026 Person of the Year",
-          "url": "https://slashdot.org/story/26/12/10/1813209/anthropic-ceo-dario-amodei-named-times-2026-person-of-the-year",
-          "source": "Slashdot",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T19:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_7960a29f",
-      "title": "Claude likes to silently change your contracts",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-      "primary_url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "sources": [
-        {
-          "id": "1e4644bb4be28bcdcf4e3e05ce0caf9ae8263f14",
-          "title": "Claude likes to silently change your contracts",
-          "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "published_at": "2026-12-10T18:55:46Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_a6fd0155",
-      "title": "HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix",
-      "url": "https://www.macrumors.com/2026/12/10/homeview-27-3-features",
-      "primary_url": "https://www.macrumors.com/2026/12/10/homeview-27-3-features",
-      "source_count": 1,
-      "source_names": [
-        "Mac Rumors"
-      ],
-      "sources": [
-        {
-          "id": "243f0da666977c7d1f04112c05f9459cd9f6fcb1",
-          "title": "HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix",
-          "url": "https://www.macrumors.com/2026/12/10/homeview-27-3-features",
-          "source": "Mac Rumors",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T18:54:41Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_3739f6a7",
-      "title": "Sources: the US Air Force restricted access to its software delivery platform, after AI startup American Intelligence said the platform uses Chinese-made code (Reuters)",
-      "url": "https://www.techmeme.com/261210/p39",
-      "primary_url": "https://www.techmeme.com/261210/p39",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "25f1cea6a7f28717c14581967f968a85eb91d51c",
-          "title": "Sources: the US Air Force restricted access to its software delivery platform, after AI startup American Intelligence said the platform uses Chinese-made code (Reuters)",
-          "url": "https://www.techmeme.com/261210/p39",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T18:50:01Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_b92cbf0f",
-      "title": "AI Race 2026",
-      "url": "https://www.producthunt.com/products/arena-5",
-      "primary_url": "https://www.producthunt.com/products/arena-5",
-      "source_count": 1,
-      "source_names": [
-        "producthunt"
-      ],
-      "sources": [
-        {
-          "id": "8349404f72939fa467c8bbbf031c9fdd8820dfb1",
-          "title": "AI Race 2026",
-          "url": "https://www.producthunt.com/products/arena-5",
-          "source": "producthunt",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T18:48:42.582000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_6f65c261",
-      "title": "AI Search Console by Writesonic",
-      "url": "https://www.producthunt.com/products/writesonic-2",
-      "primary_url": "https://www.producthunt.com/products/writesonic-2",
-      "source_count": 1,
-      "source_names": [
-        "producthunt"
-      ],
-      "sources": [
-        {
-          "id": "3799c8cc5e9ad938389ecb35c0039e9315460e98",
-          "title": "AI Search Console by Writesonic",
-          "url": "https://www.producthunt.com/products/writesonic-2",
-          "source": "producthunt",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T18:48:42.582000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_6ba7d52c",
-      "title": "Dotmail by OpenAI",
-      "url": "https://www.producthunt.com/products/openai",
-      "primary_url": "https://www.producthunt.com/products/openai",
-      "source_count": 1,
-      "source_names": [
-        "producthunt"
-      ],
-      "sources": [
-        {
-          "id": "14720a3d0a34622bc5e3dcdfdd6f3803702385db",
-          "title": "Dotmail by OpenAI",
-          "url": "https://www.producthunt.com/products/openai",
-          "source": "producthunt",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T18:48:42.582000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_a8f53ad1",
-      "title": "Gemini Minis",
-      "url": "https://www.producthunt.com/products/g-suite-2",
-      "primary_url": "https://www.producthunt.com/products/g-suite-2",
-      "source_count": 1,
-      "source_names": [
-        "producthunt"
-      ],
-      "sources": [
-        {
-          "id": "1daf13a298b8a864123123fd88fa1f1d4ec18ea2",
-          "title": "Gemini Minis",
-          "url": "https://www.producthunt.com/products/g-suite-2",
-          "source": "producthunt",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T18:48:42.582000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_d950fb8f",
-      "title": "Smooth AI",
-      "url": "https://www.producthunt.com/products/smooth-ai-2",
-      "primary_url": "https://www.producthunt.com/products/smooth-ai-2",
-      "source_count": 1,
-      "source_names": [
-        "producthunt"
-      ],
-      "sources": [
-        {
-          "id": "8fd36e629cb3649c42fb9b06fe41d42245157375",
-          "title": "Smooth AI",
-          "url": "https://www.producthunt.com/products/smooth-ai-2",
-          "source": "producthunt",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T18:48:42.582000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_d3d58416",
-      "title": "一天 3 万次合并，回滚率反而降了 40%：拆解 Anthropic 的 AI 时代代码评审体系",
-      "url": "https://juejin.cn/post/7716496930676228137",
-      "primary_url": "https://juejin.cn/post/7716496930676228137",
-      "source_count": 1,
-      "source_names": [
-        "juejin"
-      ],
-      "sources": [
-        {
-          "id": "4629a436b0624d6e04d362eee43f84240cdf5c25",
-          "title": "一天 3 万次合并，回滚率反而降了 40%：拆解 Anthropic 的 AI 时代代码评审体系",
-          "url": "https://juejin.cn/post/7716496930676228137",
-          "source": "juejin",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T18:48:42.582000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_b574a762",
-      "title": "为什么用 AI 写出来的游戏一上手就怪？3 个被 LLM 漏掉的核心手感规则（附 60fps 实验台 + 开源 SKILL）",
-      "url": "https://juejin.cn/post/7716817522004459561",
-      "primary_url": "https://juejin.cn/post/7716817522004459561",
-      "source_count": 1,
-      "source_names": [
-        "juejin"
-      ],
-      "sources": [
-        {
-          "id": "1fd92e6ebeecfce8e078dce4527dbb512a08e9cb",
-          "title": "为什么用 AI 写出来的游戏一上手就怪？3 个被 LLM 漏掉的核心手感规则（附 60fps 实验台 + 开源 SKILL）",
-          "url": "https://juejin.cn/post/7716817522004459561",
-          "source": "juejin",
-          "site_id": "newsnow",
-          "published_at": "2026-12-10T18:48:42.582000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_afaabad8",
-      "title": "Google launches Gemini Transcribe 1 and Transcribe Live 1, using a new naming system for Gemini Audio, with higher accuracy and support for ~1,000 custom terms (Google)",
-      "url": "https://www.techmeme.com/261210/p38",
-      "primary_url": "https://www.techmeme.com/261210/p38",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "bcffcc530a49de30bd1e22a3b1b21802e3178586",
-          "title": "Google launches Gemini Transcribe 1 and Transcribe Live 1, using a new naming system for Gemini Audio, with higher accuracy and support for ~1,000 custom terms (Google)",
-          "url": "https://www.techmeme.com/261210/p38",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T18:25:01Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_045da688",
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
-      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
-      "source_count": 1,
-      "source_names": [
-        "blog.google"
-      ],
-      "sources": [
-        {
-          "id": "396cc499ee4c16cccd2448653a600cabf3a0c638",
-          "title": "Gemini Transcribe 1",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
-          "source": "blog.google",
-          "site_id": "buzzing",
-          "published_at": "2026-12-10T18:15:42.567000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_bb431720",
-      "title": "I challenged Gemini to build a OneNote and Samsung Notes rival; it deserves a spot on the Play Store",
-      "url": "https://www.androidpolice.com/challenged-gemini-to-build-onenote-samsung-notes-rival-the-result-deserves-spot-on-play-store",
-      "primary_url": "https://www.androidpolice.com/challenged-gemini-to-build-onenote-samsung-notes-rival-the-result-deserves-spot-on-play-store",
-      "source_count": 1,
-      "source_names": [
-        "Android Police"
-      ],
-      "sources": [
-        {
-          "id": "9b411ef3d236b275669326ee0d052a91eb6c344a",
-          "title": "I challenged Gemini to build a OneNote and Samsung Notes rival; it deserves a spot on the Play Store",
-          "url": "https://www.androidpolice.com/challenged-gemini-to-build-onenote-samsung-notes-rival-the-result-deserves-spot-on-play-store",
-          "source": "Android Police",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T18:00:10Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_f1625dcb",
-      "title": "Google Adds Chat-Based Skill Building to Gemini in Chrome",
-      "url": "https://www.macrumors.com/2026/12/10/chrome-gemini-improvements",
-      "primary_url": "https://www.macrumors.com/2026/12/10/chrome-gemini-improvements",
-      "source_count": 1,
-      "source_names": [
-        "Mac Rumors"
-      ],
-      "sources": [
-        {
-          "id": "fa6aca96987595eb3a7ac3c4e678be349aa8a050",
-          "title": "Google Adds Chat-Based Skill Building to Gemini in Chrome",
-          "url": "https://www.macrumors.com/2026/12/10/chrome-gemini-improvements",
-          "source": "Mac Rumors",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T18:00:06Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_f6fe4e66",
-      "title": "ChatGPT Spots Man Is Having Stroke In Chat About Tech Support",
-      "url": "https://science.slashdot.org/story/26/12/10/1751250/chatgpt-spots-man-is-having-stroke-in-chat-about-tech-support",
-      "primary_url": "https://science.slashdot.org/story/26/12/10/1751250/chatgpt-spots-man-is-having-stroke-in-chat-about-tech-support",
-      "source_count": 1,
-      "source_names": [
-        "Slashdot"
-      ],
-      "sources": [
-        {
-          "id": "0e6efe7bd65a973a842315cc81a15b7c44d656f4",
-          "title": "ChatGPT Spots Man Is Having Stroke In Chat About Tech Support",
-          "url": "https://science.slashdot.org/story/26/12/10/1751250/chatgpt-spots-man-is-having-stroke-in-chat-about-tech-support",
-          "source": "Slashdot",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T18:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_742f59b9",
-      "title": "Google’s CEO confirms a new personal AI agent is coming to Gemini",
-      "url": "https://www.techradar.com/ai-platforms-assistants/gemini/what-were-seeing-is-a-shift-from-wanting-gemini-to-know-things-to-wanting-gemini-to-do-things-googles-ceo-confirms-a-new-personal-ai-agent-is-coming-to-gemini-and-it-sounds-like-bad-news-for-chatgpt-dots",
-      "primary_url": "https://www.techradar.com/ai-platforms-assistants/gemini/what-were-seeing-is-a-shift-from-wanting-gemini-to-know-things-to-wanting-gemini-to-do-things-googles-ceo-confirms-a-new-personal-ai-agent-is-coming-to-gemini-and-it-sounds-like-bad-news-for-chatgpt-dots",
-      "source_count": 1,
-      "source_names": [
-        "TechRadar"
-      ],
-      "sources": [
-        {
-          "id": "62fc98c943dc55a040e1a60b9b52a37c5cf9b9ed",
-          "title": "Google’s CEO confirms a new personal AI agent is coming to Gemini",
-          "url": "https://www.techradar.com/ai-platforms-assistants/gemini/what-were-seeing-is-a-shift-from-wanting-gemini-to-know-things-to-wanting-gemini-to-do-things-googles-ceo-confirms-a-new-personal-ai-agent-is-coming-to-gemini-and-it-sounds-like-bad-news-for-chatgpt-dots",
-          "source": "TechRadar",
-          "site_id": "techurls",
-          "published_at": "2026-12-10T18:00:00Z"
         }
       ],
       "item_count": 1,
