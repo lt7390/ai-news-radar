@@ -1,18 +1,8 @@
 {
-  "generated_at": "2026-12-15T05:49:00.833128Z",
+  "generated_at": "2026-12-15T12:48:57.452298Z",
   "category": "ai",
-  "total": 342,
+  "total": 352,
   "items": [
-    {
-      "title": "Preserving human understanding in the age of superintelligence",
-      "title_zh": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "source": "OpenAI News",
-      "_site": "Official AI Updates",
-      "tier": 0,
-      "ai": true,
-      "ts": "2026-12-14T12:00:00Z"
-    },
     {
       "title": "Meet Skydive",
       "title_zh": "Meet Skydive",
@@ -54,184 +44,104 @@
       "ts": "2026-12-14T21:49:44Z"
     },
     {
-      "title": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
-      "title_zh": "韩国推出“全民 AI”免费服务，免装 App 多渠道直达本土大模型",
-      "url": "https://www.aibase.com/news/32882",
-      "source": "AIbase",
-      "_site": "AIbase",
+      "title": "Issue 125 BestBlogs.dev Issue #125: RSI BestBlogs .dev · Newsletter Latest Hey there! Welcome to BestBlogs.dev Issue #125. A code review catches an edge case an AI agent missed. Will it make the same mistake on the next job? This week we're looking at RSI, or recursive self-improvement. We'll start with what engineering teams can already do, then ask how a model might learn from its own trials and use that experience to do better in the next round. This week we're testing public columns on BestBlogs.dev and Dujian. If you're part of the test, feel free to share the column you curate with friends. We'd also love to hear where editing, sharing, or reading could work better. We'll keep improving the experience as feedback comes in and expect to open public columns to everyone next week. Here are 10 highlights worth your attention this week. 🧪 What carries over to the next round? Richard Socher puts rewriting a prompt and proposing and testing changes to training at different points on the self-improvement spectrum. StepFun's Zhang Xiangyu offers an image reconstruction example. A model compares a render with the original, tries to fix the differences, and produces traces that can be used in training. That gives us something concrete to look for when the next model attempts a similar task. 📏 Who looks after the test set? In the Alibaba engineering account, sessions that edit code cannot edit the tests. If a developer spots a bad test case, an independent evaluator checks it. Anthropic's agent-team experiments also compare ways to coordinate work, including written instructions and individual quotas. Clear instructions helped with urgent fixes in one simulated review. Both pieces show how much the setup matters when you interpret a result. 📝 Save the review comments that keep coming up. Factory demonstrates a feature project that had been running for about two weeks, with shared plans, handoffs, and screen recordings for reviewers. The team turns recurring comments into skills and lint rules so the next run can catch similar problems earlier. LangChain's piece on persistent agents asks a related question. When a job spans several sessions, which parts of the goal, progress, and checklist should the next run pick up? 💬 Who picks up a request from yesterday's chat? Tencent's Super Agent analysis starts with the interface. Where can people see progress after handing off a task, and when should they step in? Datawhale's Wang Dapeng then shows what this looks like in Feishu after bringing DeepSeek Super-agent into his team. The setup filters chatter, creates tickets from actionable requests, and routes follow-ups back to the job already in progress. 🛠️ Agree on what done looks like. Anthropic's deployment engineers set acceptance criteria before building a prototype and run agents alongside the existing team before launch. Meituan gives a retail search agent business definitions up front, then checks dates and numbers. At Taobao, a livestream deposit-waiver feature touched rules for refunds, promotions, and payments. A simulation environment gave the team room to test, while people kept responsibility for review and fallback. 🔍 How quickly can you check a good suggestion? Meta's agents look for capacity savings across its ads inference fleet and assemble telemetry and load-test results to support a recommendation. Engineers review proposals and monitor rollouts. The team's agents now surface opportunities faster than people can validate the changes. That makes time spent checking a proposal part of the efficiency calculation. 🧮 Where does the cost of a task go? GitHub Copilot Fusion selects a model and reasoning level at each turn. Reading a file and changing a difficult piece of logic can take different routes. MiniMax Code's team compares agent harnesses using the same underlying model and grader to see how retaining or compressing context changes costs. Each test has its own setup. Read together, they can help you decide what to track the next time you try a coding tool. 🎛️ Change the part that needs changing. Nano Banana 3 can replace text in a poster, recolor a product, or isolate an object against a transparent background. Try several revisions and see how well it keeps the layout you started with. Google's two Gemini transcription models also have distinct jobs. On a noisy call, getting a name right quickly matters. In a long recording, word-level timestamps help you find the line you're looking for. 🌐 How does progress show up in people's lives? Ollama's co-founder describes the pivot from Kubernetes infrastructure to local inference and how the team turns customer calls into engineering tickets. Pew Research Center asked people how they see the technology more broadly. In its survey, 72% of U.S. adults said AI was moving too fast. The responses give product teams a window into what people are weighing, including education, the environment, and the effects they expect in their own lives. 🎓 What do you remember when the answer goes away? Stanford's Cynthia Bailey uses practice exams to show the difference between reading a solution, attempting the problem yourself, and writing a good question. Wang Peng at Tencent Research Institute looks at a high school math experiment and school practice to discuss how independent assessments and projects can work together. Take that question into your next unfamiliar task. How will you tell whether the last bit of feedback helped you learn? New to BestBlogs? Set your reading preferences during onboarding to claim a 14-day Pro trial if you're eligible. Each successful referral can earn you up to seven days of Pro, subject to the program's overall limit. Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-11 Read full newsletter",
+      "title_zh": "Issue 125 BestBlogs.dev Issue #125: RSI BestBlogs .dev · Newsletter Latest Hey there! Welcome to BestBlogs.dev Issue #125. A code review catches an edge case an AI agent missed. Will it make the same mistake on the next job? This week we're looking at RSI, or recursive self-improvement. We'll start with what engineering teams can already do, then ask how a model might learn from its own trials and use that experience to do better in the next round. This week we're testing public columns on BestBlogs.dev and Dujian. If you're part of the test, feel free to share the column you curate with friends. We'd also love to hear where editing, sharing, or reading could work better. We'll keep improving the experience as feedback comes in and expect to open public columns to everyone next week. Here are 10 highlights worth your attention this week. 🧪 What carries over to the next round? Richard Socher puts rewriting a prompt and proposing and testing changes to training at different points on the self-improvement spectrum. StepFun's Zhang Xiangyu offers an image reconstruction example. A model compares a render with the original, tries to fix the differences, and produces traces that can be used in training. That gives us something concrete to look for when the next model attempts a similar task. 📏 Who looks after the test set? In the Alibaba engineering account, sessions that edit code cannot edit the tests. If a developer spots a bad test case, an independent evaluator checks it. Anthropic's agent-team experiments also compare ways to coordinate work, including written instructions and individual quotas. Clear instructions helped with urgent fixes in one simulated review. Both pieces show how much the setup matters when you interpret a result. 📝 Save the review comments that keep coming up. Factory demonstrates a feature project that had been running for about two weeks, with shared plans, handoffs, and screen recordings for reviewers. The team turns recurring comments into skills and lint rules so the next run can catch similar problems earlier. LangChain's piece on persistent agents asks a related question. When a job spans several sessions, which parts of the goal, progress, and checklist should the next run pick up? 💬 Who picks up a request from yesterday's chat? Tencent's Super Agent analysis starts with the interface. Where can people see progress after handing off a task, and when should they step in? Datawhale's Wang Dapeng then shows what this looks like in Feishu after bringing DeepSeek Super-agent into his team. The setup filters chatter, creates tickets from actionable requests, and routes follow-ups back to the job already in progress. 🛠️ Agree on what done looks like. Anthropic's deployment engineers set acceptance criteria before building a prototype and run agents alongside the existing team before launch. Meituan gives a retail search agent business definitions up front, then checks dates and numbers. At Taobao, a livestream deposit-waiver feature touched rules for refunds, promotions, and payments. A simulation environment gave the team room to test, while people kept responsibility for review and fallback. 🔍 How quickly can you check a good suggestion? Meta's agents look for capacity savings across its ads inference fleet and assemble telemetry and load-test results to support a recommendation. Engineers review proposals and monitor rollouts. The team's agents now surface opportunities faster than people can validate the changes. That makes time spent checking a proposal part of the efficiency calculation. 🧮 Where does the cost of a task go? GitHub Copilot Fusion selects a model and reasoning level at each turn. Reading a file and changing a difficult piece of logic can take different routes. MiniMax Code's team compares agent harnesses using the same underlying model and grader to see how retaining or compressing context changes costs. Each test has its own setup. Read together, they can help you decide what to track the next time you try a coding tool. 🎛️ Change the part that needs changing. Nano Banana 3 can replace text in a poster, recolor a product, or isolate an object against a transparent background. Try several revisions and see how well it keeps the layout you started with. Google's two Gemini transcription models also have distinct jobs. On a noisy call, getting a name right quickly matters. In a long recording, word-level timestamps help you find the line you're looking for. 🌐 How does progress show up in people's lives? Ollama's co-founder describes the pivot from Kubernetes infrastructure to local inference and how the team turns customer calls into engineering tickets. Pew Research Center asked people how they see the technology more broadly. In its survey, 72% of U.S. adults said AI was moving too fast. The responses give product teams a window into what people are weighing, including education, the environment, and the effects they expect in their own lives. 🎓 What do you remember when the answer goes away? Stanford's Cynthia Bailey uses practice exams to show the difference between reading a solution, attempting the problem yourself, and writing a good question. Wang Peng at Tencent Research Institute looks at a high school math experiment and school practice to discuss how independent assessments and projects can work together. Take that question into your next unfamiliar task. How will you tell whether the last bit of feedback helped you learn? New to BestBlogs? Set your reading preferences during onboarding to claim a 14-day Pro trial if you're eligible. Each successful referral can earn you up to seven days of Pro, subject to the program's overall limit. Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-11 Read full newsletter",
+      "url": "https://www.bestblogs.dev/en/newsletter/issue125",
+      "source": "Weekly Newsletter",
+      "_site": "BestBlogs",
       "tier": 1,
       "ai": true,
-      "ts": "2026-12-14T07:45:20.803346Z"
+      "ts": null
     },
     {
-      "title": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-      "title_zh": "月之暗面 Kimi 拟推首款 Flash 模型，适配国产芯片转向降本增效",
-      "url": "https://www.aibase.com/news/32881",
-      "source": "AIbase",
-      "_site": "AIbase",
+      "title": "Issue 124 12-04 BestBlogs.dev Issue #124: Push Back BestBlogs .dev · Newsletter 12-04 Hi, welcome to BestBlogs.dev Issue #124. Sean Goedecke describes an AI handing you a big patch and insisting that every edit is essential. I'd like to point to one change and ask why it needs to be there. It's easier than ever to produce a competent-looking article or ten plausible suggestions. Taking a few minutes to find the one that doesn't hold up and say why is what I mean by “Push Back.” WeChat sign-in and WeChat Pay are starting to roll out on Dujian this week. Come try it at dujian.net and use its columns to keep up with something you genuinely care about. Pick a question you'd want to follow for a few months, such as how a team decides which changes to keep after AI writes the first draft. Here are ten highlights from the week. 📝 A list of ten suggestions can yield a few good ones. Sean Goedecke uses models to catch errors in his drafts and makes his own decisions about where the piece should go. To find an intermittent beep at home, Simon Willison had an agent connect microphones on several devices. Seeing that this might work and knowing how to check the result both took engineering judgment. 📋 Decide what to check before you hand it over. Tencent Research Institute and WorkBuddy planted five conflicts in an exercise to see whether the assistant would flag them. Kent C. Dodds logs where his coding agents get stuck and uses those notes to improve their instructions and tools. Try making a checklist before delegating one task you already know well. 🧮 Price the finished task. MiniMax M4 moves much of its cache to SSD during generation, freeing high-bandwidth memory for long context. Tencent Technology reports that StepFun's Step 5 cut the weighted average API cost per task by 36% against its preview in the reported evaluation. Compare models on one of your regular tasks and track quality, elapsed time and cost together. 🎙️ Change your mind mid-sentence. Qwen-Audio-3.1-Live uses a hotel example to show how a voice model can keep listening while it changes one background task and cancels another. Xiaomi-Lens-0 can mark the part of an image that its answer refers to. Both give users a concrete way to correct the system, whether they're changing a request or pointing out the wrong object. 🎚️ Leave room to fix one track. The door sound can play half a second early even when the narration sounds right. Seed Audio 1.5 can generate sound from a reference video, deliver voices, effects and ambience as separate tracks , and use timestamps to place them. Give an editor the output and ask how they would move just the door sound. 🔍 Find out where the time and money went. Qoder separated session history from the execution sandbox so that idle jobs take up fewer resources. Baidu extracts the sentences that matter to a query and returned about a fifth of the full page length in offline tests. One reduces idle sandbox time, and the other gives the model less to read. Check that the remaining material still contains the evidence your task needs. 🎥 Put the result where a reviewer can see it. Ramp attaches before-and-after recordings to some interface fixes. After talking to 16 companies , the Kimi team describes evaluating real support work such as ticket deduplication. In Kimi Code’s support evaluation, the average score out of 1 went from 0.52 with K2.6 to 0.73 with K3. With an interface fix, you can review the recording. With a support task, open the tickets and see what happened to them. 🚦 Be able to explain every block. Kuaishou separates cases where Conan offers a useful lead from those where engineers can act on its advice directly. Dewu caught a setting that looked like 100% coverage but reached only a small share of users, even though the usual tests passed. Put a case like that on your release-evidence checklist so the next reviewer knows where to look. 🧾 What happens after a strong launch? Juicebox distinguishes attention from customer retention. Manus co-founder Zhang Tao looks back at the cost of free use and the decision to drop a browser after seven months of work. Supabase's founders say around 70% of new database deployments on their platform now come from AI. Read the three cases together to ask separate questions about attention, payment and real usage . 📈 How far do the gains travel when a task gets faster? Alex Imas and Hannah Fry trace the steps from a faster task to adoption across firms and measurable economic gains. Feng Ji starts from the possibility that AI could take over much cognitive work and proposes a universal dividend . Ask how the gains travel between people and firms, and what institutions would help more people share in them. Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-04 Read →",
+      "title_zh": "Issue 124 12-04 BestBlogs.dev Issue #124: Push Back BestBlogs .dev · Newsletter 12-04 Hi, welcome to BestBlogs.dev Issue #124. Sean Goedecke describes an AI handing you a big patch and insisting that every edit is essential. I'd like to point to one change and ask why it needs to be there. It's easier than ever to produce a competent-looking article or ten plausible suggestions. Taking a few minutes to find the one that doesn't hold up and say why is what I mean by “Push Back.” WeChat sign-in and WeChat Pay are starting to roll out on Dujian this week. Come try it at dujian.net and use its columns to keep up with something you genuinely care about. Pick a question you'd want to follow for a few months, such as how a team decides which changes to keep after AI writes the first draft. Here are ten highlights from the week. 📝 A list of ten suggestions can yield a few good ones. Sean Goedecke uses models to catch errors in his drafts and makes his own decisions about where the piece should go. To find an intermittent beep at home, Simon Willison had an agent connect microphones on several devices. Seeing that this might work and knowing how to check the result both took engineering judgment. 📋 Decide what to check before you hand it over. Tencent Research Institute and WorkBuddy planted five conflicts in an exercise to see whether the assistant would flag them. Kent C. Dodds logs where his coding agents get stuck and uses those notes to improve their instructions and tools. Try making a checklist before delegating one task you already know well. 🧮 Price the finished task. MiniMax M4 moves much of its cache to SSD during generation, freeing high-bandwidth memory for long context. Tencent Technology reports that StepFun's Step 5 cut the weighted average API cost per task by 36% against its preview in the reported evaluation. Compare models on one of your regular tasks and track quality, elapsed time and cost together. 🎙️ Change your mind mid-sentence. Qwen-Audio-3.1-Live uses a hotel example to show how a voice model can keep listening while it changes one background task and cancels another. Xiaomi-Lens-0 can mark the part of an image that its answer refers to. Both give users a concrete way to correct the system, whether they're changing a request or pointing out the wrong object. 🎚️ Leave room to fix one track. The door sound can play half a second early even when the narration sounds right. Seed Audio 1.5 can generate sound from a reference video, deliver voices, effects and ambience as separate tracks , and use timestamps to place them. Give an editor the output and ask how they would move just the door sound. 🔍 Find out where the time and money went. Qoder separated session history from the execution sandbox so that idle jobs take up fewer resources. Baidu extracts the sentences that matter to a query and returned about a fifth of the full page length in offline tests. One reduces idle sandbox time, and the other gives the model less to read. Check that the remaining material still contains the evidence your task needs. 🎥 Put the result where a reviewer can see it. Ramp attaches before-and-after recordings to some interface fixes. After talking to 16 companies , the Kimi team describes evaluating real support work such as ticket deduplication. In Kimi Code’s support evaluation, the average score out of 1 went from 0.52 with K2.6 to 0.73 with K3. With an interface fix, you can review the recording. With a support task, open the tickets and see what happened to them. 🚦 Be able to explain every block. Kuaishou separates cases where Conan offers a useful lead from those where engineers can act on its advice directly. Dewu caught a setting that looked like 100% coverage but reached only a small share of users, even though the usual tests passed. Put a case like that on your release-evidence checklist so the next reviewer knows where to look. 🧾 What happens after a strong launch? Juicebox distinguishes attention from customer retention. Manus co-founder Zhang Tao looks back at the cost of free use and the decision to drop a browser after seven months of work. Supabase's founders say around 70% of new database deployments on their platform now come from AI. Read the three cases together to ask separate questions about attention, payment and real usage . 📈 How far do the gains travel when a task gets faster? Alex Imas and Hannah Fry trace the steps from a faster task to adoption across firms and measurable economic gains. Feng Ji starts from the possibility that AI could take over much cognitive work and proposes a universal dividend . Ask how the gains travel between people and firms, and what institutions would help more people share in them. Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-04 Read →",
+      "url": "https://www.bestblogs.dev/en/newsletter/issue124",
+      "source": "Weekly Newsletter",
+      "_site": "BestBlogs",
       "tier": 1,
       "ai": true,
-      "ts": "2026-12-14T07:45:20.803346Z"
+      "ts": null
     },
     {
-      "title": "豆包手机核心功能下线，M153和NaviX Ultra用户可申请补偿",
-      "title_zh": "豆包手机核心功能下线，M153和NaviX Ultra用户可申请补偿",
-      "url": "https://www.aibase.com/news/32880",
-      "source": "AIbase",
-      "_site": "AIbase",
+      "title": "Issue 123 11-27 BestBlogs.dev Issue #123: When Answers Come First BestBlogs .dev · Newsletter 11-27 Hey there! Welcome to BestBlogs.dev Issue #123. Levent Alpöge released a proof of the Riemann Hypothesis developed with Claude, in roughly 17 million lines of Lean. Independent checkers accepted the exported proof, and researchers have begun writing guides to the argument. The answer arrived first. This week, I’m interested in what it takes to understand it well enough to use it on the next problem. BestBlogs Pro members can start a private column on Dujian, our Chinese-language site at dujian.net. Give it a question you’d like to keep following, then read a sample issue. Try “How do mathematicians check and explain proofs developed with AI?” 🧮 Explain the proof so someone else can use it. Lean FRO and Mathlib checked that the formal statement matches Mathlib’s definition of the Riemann Hypothesis. A compact rewrite released on November 25 runs to about 76,000 lines and has passed independent checks. A reading guide traces the main steps in the original proof. As of November 27, the Clay Mathematics Institute still lists the problem as active. The next thing to watch is which ideas researchers can lift from the proof and use elsewhere. 🖱️ Try the same prototype and see where you disagree. Atlassian’s Sherif Mansour recalls an engineer spotting colored stars that customers used to track tasks and suggesting checkboxes in Confluence. Patrick Neeman recommends letting people try a prototype before writing up the decisions that held up. OpenAI’s Jason Liu brings it down to a practice you can use yourself. Try the thing you plan to ship, then name one change you could explain to a colleague. 🧱 Give the scene something to do. Xiaohongshu’s 3DCodeFactory ran generated code and checked the visuals, specifications, and interactions, keeping 5,045 multi-turn build traces . Simon Willison has seen models make games they can play and then revise. A reference image helps you compare appearances. A working scene surfaces details that never made it into the brief. 🔁 The model gets another pass. What should we measure? Z.ai’s GLM-5.4 runs 28 layers twice with shared weights so the second pass can refine the first. OpenAI chief scientist Jakub Pachocki proposes tracking progress with perplexity , a measure of uncertainty about the next token. His historical measurements draw mainly on held-out material from the company’s internal codebase. Comparing labs would take comparable test material. 🧪 Make the next experiment count. In conversation with Zhang Xiaojun, Shen Yikang explains that inference teams can measure throughput and latency, while pretraining teams use small experiments to guide much larger runs. Post-training brings several goals into play at once. Harry Shum’s IDEA Summit talk uses Rust and MoonBit to show why the time it takes to compile and check code matters. A faster check gives you more room to try another approach before you scale up. 🛠️ Run the old program again. Jarred Sumner kept Bun’s existing tests while building its ahead-of-time compiler, comparing just-in-time execution, ahead-of-time compilation, and execution with types removed. Anthropic’s Katelyn Lesse describes how the team used shadow traffic , copies of live requests, to compare the Python and Rust versions of its API. Both teams kept a reference that predated the new code, so they could see which behavior had changed. 📋 Leave a record of what the team decided. Taobao’s backend workflow checks requirements, the technical plan, and implementation quality, with review comments and acceptance evidence preserved. Three teams at GitHub Universe show how that can work in production. A GitHub engineer reviews Copilot’s changes, Marks & Spencer keeps approved workflows within their authorized repositories, and Provation uses run data to decide which jobs to keep automating. 📂 The file opens. When is the application ready? Claude Managed Agents separates its runtime from the sandbox so a checkpoint can restore the execution environment. Tencent EROX makes workspace files accessible and retrieves the rest on demand. In Tencent’s 50 GB workspace test, files were accessible in 320 milliseconds within a region and 2,049 milliseconds in an overseas cross-region test. Application readiness has its own timing. 🛒 The assistant picked something for you. What happens next? Talking with Wei Shijie, Wei Zhe explains why companies that earn from advertising, fulfillment, or retail margins see shopping assistants differently. Alibaba’s example gives the user a concrete point of control. The assistant can browse products, then shows what it plans to do and asks again before it submits an unpaid order. It’s worth asking which choice you’d want it to explain. 💰 How cheap can one round of screening get? Clay’s Jeff Barg estimates about $1,500 in inference to classify roughly 40 million companies against a fixed profile in one pass. The team would still have to decide which companies deserve a closer look. In issue 421 of his tech digest, Ruan Yifeng looks at another part of the economics. Estimates of paper gains on Anthropic employee equity show how joining dates and option strike prices shape who benefits as a company grows. Hope this issue sparks some new ideas. Stay curious, and see you next week! 11-27 Read →",
+      "title_zh": "Issue 123 11-27 BestBlogs.dev Issue #123: When Answers Come First BestBlogs .dev · Newsletter 11-27 Hey there! Welcome to BestBlogs.dev Issue #123. Levent Alpöge released a proof of the Riemann Hypothesis developed with Claude, in roughly 17 million lines of Lean. Independent checkers accepted the exported proof, and researchers have begun writing guides to the argument. The answer arrived first. This week, I’m interested in what it takes to understand it well enough to use it on the next problem. BestBlogs Pro members can start a private column on Dujian, our Chinese-language site at dujian.net. Give it a question you’d like to keep following, then read a sample issue. Try “How do mathematicians check and explain proofs developed with AI?” 🧮 Explain the proof so someone else can use it. Lean FRO and Mathlib checked that the formal statement matches Mathlib’s definition of the Riemann Hypothesis. A compact rewrite released on November 25 runs to about 76,000 lines and has passed independent checks. A reading guide traces the main steps in the original proof. As of November 27, the Clay Mathematics Institute still lists the problem as active. The next thing to watch is which ideas researchers can lift from the proof and use elsewhere. 🖱️ Try the same prototype and see where you disagree. Atlassian’s Sherif Mansour recalls an engineer spotting colored stars that customers used to track tasks and suggesting checkboxes in Confluence. Patrick Neeman recommends letting people try a prototype before writing up the decisions that held up. OpenAI’s Jason Liu brings it down to a practice you can use yourself. Try the thing you plan to ship, then name one change you could explain to a colleague. 🧱 Give the scene something to do. Xiaohongshu’s 3DCodeFactory ran generated code and checked the visuals, specifications, and interactions, keeping 5,045 multi-turn build traces . Simon Willison has seen models make games they can play and then revise. A reference image helps you compare appearances. A working scene surfaces details that never made it into the brief. 🔁 The model gets another pass. What should we measure? Z.ai’s GLM-5.4 runs 28 layers twice with shared weights so the second pass can refine the first. OpenAI chief scientist Jakub Pachocki proposes tracking progress with perplexity , a measure of uncertainty about the next token. His historical measurements draw mainly on held-out material from the company’s internal codebase. Comparing labs would take comparable test material. 🧪 Make the next experiment count. In conversation with Zhang Xiaojun, Shen Yikang explains that inference teams can measure throughput and latency, while pretraining teams use small experiments to guide much larger runs. Post-training brings several goals into play at once. Harry Shum’s IDEA Summit talk uses Rust and MoonBit to show why the time it takes to compile and check code matters. A faster check gives you more room to try another approach before you scale up. 🛠️ Run the old program again. Jarred Sumner kept Bun’s existing tests while building its ahead-of-time compiler, comparing just-in-time execution, ahead-of-time compilation, and execution with types removed. Anthropic’s Katelyn Lesse describes how the team used shadow traffic , copies of live requests, to compare the Python and Rust versions of its API. Both teams kept a reference that predated the new code, so they could see which behavior had changed. 📋 Leave a record of what the team decided. Taobao’s backend workflow checks requirements, the technical plan, and implementation quality, with review comments and acceptance evidence preserved. Three teams at GitHub Universe show how that can work in production. A GitHub engineer reviews Copilot’s changes, Marks & Spencer keeps approved workflows within their authorized repositories, and Provation uses run data to decide which jobs to keep automating. 📂 The file opens. When is the application ready? Claude Managed Agents separates its runtime from the sandbox so a checkpoint can restore the execution environment. Tencent EROX makes workspace files accessible and retrieves the rest on demand. In Tencent’s 50 GB workspace test, files were accessible in 320 milliseconds within a region and 2,049 milliseconds in an overseas cross-region test. Application readiness has its own timing. 🛒 The assistant picked something for you. What happens next? Talking with Wei Shijie, Wei Zhe explains why companies that earn from advertising, fulfillment, or retail margins see shopping assistants differently. Alibaba’s example gives the user a concrete point of control. The assistant can browse products, then shows what it plans to do and asks again before it submits an unpaid order. It’s worth asking which choice you’d want it to explain. 💰 How cheap can one round of screening get? Clay’s Jeff Barg estimates about $1,500 in inference to classify roughly 40 million companies against a fixed profile in one pass. The team would still have to decide which companies deserve a closer look. In issue 421 of his tech digest, Ruan Yifeng looks at another part of the economics. Estimates of paper gains on Anthropic employee equity show how joining dates and option strike prices shape who benefits as a company grows. Hope this issue sparks some new ideas. Stay curious, and see you next week! 11-27 Read →",
+      "url": "https://www.bestblogs.dev/en/newsletter/issue123",
+      "source": "Weekly Newsletter",
+      "_site": "BestBlogs",
       "tier": 1,
       "ai": true,
-      "ts": "2026-12-14T07:45:20.803346Z"
+      "ts": null
     },
     {
-      "title": "腾讯CodeBuddy正式更名WorkBuddy Code:5.0版本12月15日同步发布，长任务执行与人机协作升级",
-      "title_zh": "腾讯CodeBuddy正式更名WorkBuddy Code:5.0版本12月15日同步发布，长任务执行与人机协作升级",
-      "url": "https://www.aibase.com/news/32879",
-      "source": "AIbase",
-      "_site": "AIbase",
+      "title": "Issue 122 11-20 BestBlogs.dev Issue #122: How Models Divide the Work BestBlogs .dev · Newsletter 11-20 Hey there! Welcome to BestBlogs.dev Issue #122. OpenAI released GPT-6.2 Astra and Sol together this week, giving demanding professional work and everyday tasks different models. Zapier’s Wade Foster described another way to divide the work: ask an agent to build the workflow for a job you do every week, then let the workflow run. It left me with a question. If an agent has done the same job correctly three times, should it work it out again on the fourth? If you have a question like that, try starting a private column on Dujian. You might ask, “Which steps are engineering teams turning into automation, and when do they still need AI to make a judgment?” Write the question as you would say it, read a sample issue, and narrow it if it feels too broad. Come back in a few weeks and see how different teams have answered it. You can find Dujian at dujian.net. Here are 10 highlights worth your attention this week: 🧭 Choose a model with a job in mind. OpenAI positions GPT-6.2 Astra for multistep professional work and Sol for everyday coding and agent tasks. Google gives Gemini 4 Neon users four thinking levels to choose from. Try two settings on work you actually do and see what the extra time buys you. 💡 The savings depend on the task. The Qwen team reports a 58% drop in average cost per task versus its predecessor on Work360. Tencent’s Hy4 flash release looks at frequent office tasks, including documents and spreadsheets, on its own WorkIndex. Read the task descriptions before comparing the numbers. 🧰 Ask the agent to build the workflow. DeepSeek has opened up capabilities such as search, link reading, and file input, with some tools available separately. Zapier’s Wade Foster suggests using the agent to design a workflow when a task repeats and its rules are stable, then running it through ordinary automation. A weekly spreadsheet rollup is a good place to try it. 🔁 Make the next run inherit what the team learned. Google’s Antigravity guide places checks inside multistep jobs and keeps retries bounded. Tencent’s LoopForge shows how teams can carry shared context and recurring lessons into their engineering routines. Decide ahead of time which steps are safe to repeat and which should bring a person back in. 🔍 What evidence should come with “the tests passed”? Google DeepMind’s Melvin Johnson explains how hidden tests help train models and how the team checks their reports against what happened. The Claude Code team uses end-to-end, property, and differential tests to verify changes. Think of a bug your team once missed and ask whether your current checks would catch it now. 🛠️ Rehearse failure before launch. Claude Docs spent about two weeks running failure scenarios in staging. After launch, the service recorded 60 server errors across roughly two billion requests. Cognition offers another angle: give agents a reproducible environment so engineers can check whether a user journey actually works. 📈 Where does the time saved on code go? Satya Nadella points to defining intent, verifying changes, and watching production feedback. Meta offers a concrete case in ads ranking. Agents help carry promising techniques across more models, while offline metrics and online A/B tests still decide which changes ship. 🔐 Give agents tools and tell them whose definitions to trust. Taobao Instant Commerce gives people and agents access to the same versioned business definitions, including which timestamp counts for an order. Meta’s Muse team addresses trust in a consumer setting, testing and reviewing new capabilities before making them available. These decisions shape the experience long before a user sees the result. 🧾 A free trial can carry a real inference bill. ChatPRD founder Claire Vo explains why she shut off free trials and what that cost her as a source of new customers. Reading Anthropic’s IPO materials, Wang Qiang of Tencent Research Institute looks at the other end of the bill: usage-based revenue and compute commitments often arrive on different schedules. 🌱 How much of AI research can AI take on? Stanford’s AI100 discussion puts mass adoption in the longer context of data, compute, and energy. Mark Chen and John Schulman bring the question back to the lab: which experiments can agents already run, and which results still need a researcher’s judgment? It’s a question worth taking back to your own work. Hope this issue sparks some new ideas. Stay curious, and see you next week! 11-20 Read →",
+      "title_zh": "Issue 122 11-20 BestBlogs.dev Issue #122: How Models Divide the Work BestBlogs .dev · Newsletter 11-20 Hey there! Welcome to BestBlogs.dev Issue #122. OpenAI released GPT-6.2 Astra and Sol together this week, giving demanding professional work and everyday tasks different models. Zapier’s Wade Foster described another way to divide the work: ask an agent to build the workflow for a job you do every week, then let the workflow run. It left me with a question. If an agent has done the same job correctly three times, should it work it out again on the fourth? If you have a question like that, try starting a private column on Dujian. You might ask, “Which steps are engineering teams turning into automation, and when do they still need AI to make a judgment?” Write the question as you would say it, read a sample issue, and narrow it if it feels too broad. Come back in a few weeks and see how different teams have answered it. You can find Dujian at dujian.net. Here are 10 highlights worth your attention this week: 🧭 Choose a model with a job in mind. OpenAI positions GPT-6.2 Astra for multistep professional work and Sol for everyday coding and agent tasks. Google gives Gemini 4 Neon users four thinking levels to choose from. Try two settings on work you actually do and see what the extra time buys you. 💡 The savings depend on the task. The Qwen team reports a 58% drop in average cost per task versus its predecessor on Work360. Tencent’s Hy4 flash release looks at frequent office tasks, including documents and spreadsheets, on its own WorkIndex. Read the task descriptions before comparing the numbers. 🧰 Ask the agent to build the workflow. DeepSeek has opened up capabilities such as search, link reading, and file input, with some tools available separately. Zapier’s Wade Foster suggests using the agent to design a workflow when a task repeats and its rules are stable, then running it through ordinary automation. A weekly spreadsheet rollup is a good place to try it. 🔁 Make the next run inherit what the team learned. Google’s Antigravity guide places checks inside multistep jobs and keeps retries bounded. Tencent’s LoopForge shows how teams can carry shared context and recurring lessons into their engineering routines. Decide ahead of time which steps are safe to repeat and which should bring a person back in. 🔍 What evidence should come with “the tests passed”? Google DeepMind’s Melvin Johnson explains how hidden tests help train models and how the team checks their reports against what happened. The Claude Code team uses end-to-end, property, and differential tests to verify changes. Think of a bug your team once missed and ask whether your current checks would catch it now. 🛠️ Rehearse failure before launch. Claude Docs spent about two weeks running failure scenarios in staging. After launch, the service recorded 60 server errors across roughly two billion requests. Cognition offers another angle: give agents a reproducible environment so engineers can check whether a user journey actually works. 📈 Where does the time saved on code go? Satya Nadella points to defining intent, verifying changes, and watching production feedback. Meta offers a concrete case in ads ranking. Agents help carry promising techniques across more models, while offline metrics and online A/B tests still decide which changes ship. 🔐 Give agents tools and tell them whose definitions to trust. Taobao Instant Commerce gives people and agents access to the same versioned business definitions, including which timestamp counts for an order. Meta’s Muse team addresses trust in a consumer setting, testing and reviewing new capabilities before making them available. These decisions shape the experience long before a user sees the result. 🧾 A free trial can carry a real inference bill. ChatPRD founder Claire Vo explains why she shut off free trials and what that cost her as a source of new customers. Reading Anthropic’s IPO materials, Wang Qiang of Tencent Research Institute looks at the other end of the bill: usage-based revenue and compute commitments often arrive on different schedules. 🌱 How much of AI research can AI take on? Stanford’s AI100 discussion puts mass adoption in the longer context of data, compute, and energy. Mark Chen and John Schulman bring the question back to the lab: which experiments can agents already run, and which results still need a researcher’s judgment? It’s a question worth taking back to your own work. Hope this issue sparks some new ideas. Stay curious, and see you next week! 11-20 Read →",
+      "url": "https://www.bestblogs.dev/en/newsletter/issue122",
+      "source": "Weekly Newsletter",
+      "_site": "BestBlogs",
       "tier": 1,
       "ai": true,
-      "ts": "2026-12-14T07:45:20.803346Z"
+      "ts": null
     },
     {
-      "title": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-      "title_zh": "注册资本约8745万!快手可灵AI关联公司更名为股份有限公司",
-      "url": "https://www.aibase.com/news/32878",
-      "source": "AIbase",
-      "_site": "AIbase",
+      "title": "Issue 121 11-13 BestBlogs.dev Issue #121: How to Run for the Long Haul BestBlogs .dev · Newsletter 11-13 Hey there! Welcome to BestBlogs.dev Issue #121. A purchase order sits waiting for approval for three days. By the time the manager signs off, the supplier has changed the price. Kiran Prakash uses this example to show what happens when agents take on work that spans days and teams. A system needs to remember where it left off and decide whether yesterday's decision still holds. This week's issue, How to Run for the Long Haul, follows that order into four questions: how work resumes, how experience carries forward, when people step in, and how to choose models and infrastructure you can afford to keep running. We spent this week working on Dujian, including support for local payments in China and WeChat QR-code sign-in. When it comes to reading for the long haul, I like starting with a question I keep coming back to. I'll read a little today, then come back in a few days to see what else there is to learn. If you've got a question like that, come browse dujian.net and see if you find a piece that makes you want to keep reading. I'd love to hear how it goes. Here are 10 highlights worth your attention this week: 🏃 An approval is still pending when the worker restarts. Writing on martinfowler.com, Kiran Prakash uses stock replenishment to explain durable execution . Record the results of completed steps, replay the workflow on recovery, and give the purchase order a key the supplier can use to detect duplicates. Modal co-founder Erik Bernhardsson adds a runtime pattern: keep the controller alive and start or retire isolated sandboxes as needed. The two pieces show how recovery and isolation can be designed independently. 🛠️ What does it take to delegate a job for six weeks? OpenAI's Codex case breaks continuous integration work into investigating failures, validating fixes, and escalating when needed. In a complementary talk, Anthropic's Lydia Hallie shows how she would supervise multiple Claude Code sessions with permissions, sandboxes, and tests at points where the risks warrant them. One talk helps you decide what to hand off. The other helps you decide what to check. 🧠 What should survive a session? Anthropic's agent memory research separates raw transcripts, notes, organized knowledge, and preloaded context. It also experiments with having agents review their work between sessions and distill findings worth using again. The decomposition makes memory something engineers can test component by component and helps them ask when past experience still applies. 🔁 Make prompt tuning an experiment you can review. Alibaba's engineering blog surveys four recursive self-improvement frameworks that tackle how to screen changes, test generalization, and carry useful lessons forward. Tencent's input-method team puts the idea to work in a coherence-labeling task. In one run on 611 evaluation examples , its problem-detection F1 rose from 82.78% to 89.89% . Read the evaluation setup and failure cases alongside the headline gain. 🤝 Once individuals can produce work faster, how does the team keep up? Tencent Video feeds verified lessons from operations, coding, and on-call back into shared knowledge. An Alibaba case brings requirements, debugging, and verification into the same workspace. And Tmall engineer Shumu sketches a digital colleague that aligns context and routes work . Together they show what a team needs for work to survive a handoff. 📏 How do you tell whether the effort improved delivery? Salesforce describes replaying historical tasks to test new models and asking agents to validate changes with positive and negative test cases. Tencent Research Institute's Wang Qiang widens the frame to time saved and business results . Read them together for ways to evaluate everything from a code change to a business process. ⚙️ One workflow can call for different models. Google uses Gemini 4 Hydrogen to show how Antigravity can split everyday execution and deeper reasoning. Anthropic's Claude Fable 5.2 and Mythos 5.2 launch reports internal experiments on demanding software and research tasks and explains the different access arrangements. Look at workload difficulty, cost, and access limits as separate parts of a model choice. 🎨 The first image is often followed by rounds of revisions. Seedream 5.5 emphasizes keeping unedited details stable and producing transparent assets. Ifanr tests the open-weight MiniMax H3 Image with exploded diagrams, small print, and multiple reference images. Both pieces suggest tests a design team can run with its own material to see whether a result holds up through editing, compositing, and delivery. 🏗️ Control over a deployment comes with a bill. Arthur Mensch tells 20VC how model supply chains and compute constraints shape what enterprises can run themselves. On a16z, Mike Volpi draws on the fiber buildout to discuss GPU depreciation and data-center networking. Their two vantage points offer ways to think about costs that outlast a single model cycle. 🧭 When answers are everywhere, who gets to decide what comes next? Facebook's Your Algorithm brings preferences written in everyday language into its recommendations. On the Zhi Xing Xiao Jiu Guan podcast, host Yubai and flomo co-founder Shaonan talk about using specific questions and personal notes to decide what deserves attention. Both make a fitting end to the issue: start with a question you'll want to keep asking. Hope this issue sparks some new ideas. Stay curious, and see you next week! 11-13 Read →",
+      "title_zh": "Issue 121 11-13 BestBlogs.dev Issue #121: How to Run for the Long Haul BestBlogs .dev · Newsletter 11-13 Hey there! Welcome to BestBlogs.dev Issue #121. A purchase order sits waiting for approval for three days. By the time the manager signs off, the supplier has changed the price. Kiran Prakash uses this example to show what happens when agents take on work that spans days and teams. A system needs to remember where it left off and decide whether yesterday's decision still holds. This week's issue, How to Run for the Long Haul, follows that order into four questions: how work resumes, how experience carries forward, when people step in, and how to choose models and infrastructure you can afford to keep running. We spent this week working on Dujian, including support for local payments in China and WeChat QR-code sign-in. When it comes to reading for the long haul, I like starting with a question I keep coming back to. I'll read a little today, then come back in a few days to see what else there is to learn. If you've got a question like that, come browse dujian.net and see if you find a piece that makes you want to keep reading. I'd love to hear how it goes. Here are 10 highlights worth your attention this week: 🏃 An approval is still pending when the worker restarts. Writing on martinfowler.com, Kiran Prakash uses stock replenishment to explain durable execution . Record the results of completed steps, replay the workflow on recovery, and give the purchase order a key the supplier can use to detect duplicates. Modal co-founder Erik Bernhardsson adds a runtime pattern: keep the controller alive and start or retire isolated sandboxes as needed. The two pieces show how recovery and isolation can be designed independently. 🛠️ What does it take to delegate a job for six weeks? OpenAI's Codex case breaks continuous integration work into investigating failures, validating fixes, and escalating when needed. In a complementary talk, Anthropic's Lydia Hallie shows how she would supervise multiple Claude Code sessions with permissions, sandboxes, and tests at points where the risks warrant them. One talk helps you decide what to hand off. The other helps you decide what to check. 🧠 What should survive a session? Anthropic's agent memory research separates raw transcripts, notes, organized knowledge, and preloaded context. It also experiments with having agents review their work between sessions and distill findings worth using again. The decomposition makes memory something engineers can test component by component and helps them ask when past experience still applies. 🔁 Make prompt tuning an experiment you can review. Alibaba's engineering blog surveys four recursive self-improvement frameworks that tackle how to screen changes, test generalization, and carry useful lessons forward. Tencent's input-method team puts the idea to work in a coherence-labeling task. In one run on 611 evaluation examples , its problem-detection F1 rose from 82.78% to 89.89% . Read the evaluation setup and failure cases alongside the headline gain. 🤝 Once individuals can produce work faster, how does the team keep up? Tencent Video feeds verified lessons from operations, coding, and on-call back into shared knowledge. An Alibaba case brings requirements, debugging, and verification into the same workspace. And Tmall engineer Shumu sketches a digital colleague that aligns context and routes work . Together they show what a team needs for work to survive a handoff. 📏 How do you tell whether the effort improved delivery? Salesforce describes replaying historical tasks to test new models and asking agents to validate changes with positive and negative test cases. Tencent Research Institute's Wang Qiang widens the frame to time saved and business results . Read them together for ways to evaluate everything from a code change to a business process. ⚙️ One workflow can call for different models. Google uses Gemini 4 Hydrogen to show how Antigravity can split everyday execution and deeper reasoning. Anthropic's Claude Fable 5.2 and Mythos 5.2 launch reports internal experiments on demanding software and research tasks and explains the different access arrangements. Look at workload difficulty, cost, and access limits as separate parts of a model choice. 🎨 The first image is often followed by rounds of revisions. Seedream 5.5 emphasizes keeping unedited details stable and producing transparent assets. Ifanr tests the open-weight MiniMax H3 Image with exploded diagrams, small print, and multiple reference images. Both pieces suggest tests a design team can run with its own material to see whether a result holds up through editing, compositing, and delivery. 🏗️ Control over a deployment comes with a bill. Arthur Mensch tells 20VC how model supply chains and compute constraints shape what enterprises can run themselves. On a16z, Mike Volpi draws on the fiber buildout to discuss GPU depreciation and data-center networking. Their two vantage points offer ways to think about costs that outlast a single model cycle. 🧭 When answers are everywhere, who gets to decide what comes next? Facebook's Your Algorithm brings preferences written in everyday language into its recommendations. On the Zhi Xing Xiao Jiu Guan podcast, host Yubai and flomo co-founder Shaonan talk about using specific questions and personal notes to decide what deserves attention. Both make a fitting end to the issue: start with a question you'll want to keep asking. Hope this issue sparks some new ideas. Stay curious, and see you next week! 11-13 Read →",
+      "url": "https://www.bestblogs.dev/en/newsletter/issue121",
+      "source": "Weekly Newsletter",
+      "_site": "BestBlogs",
       "tier": 1,
       "ai": true,
-      "ts": "2026-12-14T07:45:20.803346Z"
+      "ts": null
     },
     {
-      "title": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
-      "title_zh": "耗 30 亿 Token 历时 24 小时，博主用 GPT-6.3 Astra 代码复原圆明园",
-      "url": "https://www.aibase.com/news/32877",
-      "source": "AIbase",
-      "_site": "AIbase",
+      "title": "Issue 120 11-06 BestBlogs.dev Issue #120: Handing Off the Work BestBlogs .dev · Newsletter 11-06 Welcome to BestBlogs.dev Issue #120. A Xiaohongshu testing agent checked an interface and found that everything looked right. The team later realized nobody had checked whether the message actually arrived. Last week we talked about when it pays to slow down. This week that missed check gives us a practical follow-up. When we hand off a task, how do we know it’s done, and when should the decision come back to us? I’d start with three pairings. Read OpenAI’s separate tests for security capability and scope alongside Qwen’s flight-delay claim, where the assistant had to keep the user’s goal in view. Then look at what happens as work piles up. DeepSeek and OpenAI tackle coordination and Git traffic, while Taobao, Xiaohongshu, and Baidu show how teams check what agents actually did. Finally, Jeff Dean and Fei-Fei Li take the question into science. Once a system can schedule the next experiment, someone still has to decide what is worth trying and what evidence would count. Last week I introduced Dujian, our Chinese-language reading product. This week, try it with one question you’d like to follow. For example, how are teams using AI coding tools, what does it cost, and how do they verify the work? Dujian will put together a sample issue with links to the original sources. Read it first, narrow the focus if you need to, and start the private column when it feels right. If you already have an active BestBlogs Pro membership, sign in to Dujian with your existing account. If you joined before October 1, 2026 and received an invitation for 14 days of Pro, use the invited account to check your eligibility and claim deadline at https://dujian.net/pro-recall . Here are 10 highlights from the week. 🛡️ Define the job and the permission separately. OpenAI reports that GPT-6 Cyber’s success rate on ExploitGym rose from 32.1% to 48.5%. In a separate test without its deployment prompt, the model avoided exploiting out-of-scope services in 99.93% of trials. The evaluations answer different questions. For a security agent, specify what it must accomplish and which systems it may touch, then test how it responds to a shortcut outside that scope. 🎨 Try a model on one piece of actual work. iFanr made a looping GIF out of a blue fish and explains the trade-off between faster generation and consistency across edits in Images 2.6. Meituan turns failures into reproducible long tasks for LongCat-2.5, while Tencent’s Hy4 puts vision and computer use to work in settings including finance and office tasks. Try an asset or workflow of your own and watch where the model loses details, causes rework, or asks for help. 💸 Price the finished job. imec compares APIs, rented GPUs, and owned hardware for long-running coding tasks. Memory, concurrency, and utilization can shift the answer. In LangChain’s browser test set, Stagehand completed 90% of tasks for $1.98 in total, versus 78% for $26.71 with Playwright MCP. The figures belong to those tests. You can use the same method. Compare at a similar quality level, then count waiting and retries. 🔀 Let parallel work interrupt people less often. DeepSeek’s architecture proposal splits message routing, task execution, and the job of watching for stalls. On a personal scale, Kazike brings schedules, external events, and local CI through one dispatcher, then asks for decisions in Feishu cards. Read them together and look at what the system can coordinate in the background and what a person needs to see before making a call. 🏗️ Expect the repository to feel the pressure. OpenAI built Pando to handle pushes from many coding agents. It reduces coordination with causal consistency and reuses Git data to speed up reads. In a different setting, Microsoft’s Stephen Toub describes moving the Copilot runtime to Rust in stages, with independent end-to-end checks for parity. One case is about throughput, the other about compatibility. Both start by deciding what behavior must survive the change. 🔍 Follow the check all the way to the outcome. Alipay reports 32 requirements delivered with AI coding in the lead during the 2026 midyear sale, alongside substantial manual clarification. Taobao puts compilation and prerequisite checks in code and gives the agent real-device evidence for fixes. Xiaohongshu’s missed message shows why the final business action needs its own check. Context, device behavior, and delivery records catch different failures. 🧯 Make failures possible to replay. Baidu’s SRE team separates production agents from debugging sandboxes and uses execution records to reproduce failures and test new versions. Tencent’s organizational cases add the handoff between teams. Once someone has made a workflow work, others need enough context and a method they can reuse. When something fails, can the next person find the configuration, reproduce the issue, and decide how to recover? 🗝️ Keep goals, records, and approvals with the user. Qwen’s Jiang Guanjun recounts a flight-delay claim where the user wanted cash. The phone feature, then in testing, could change its approach while respecting the goal and leaving key actions for confirmation. Supabase’s Paul Copplestone asks what happens to personal records when users switch assistants. Together the interviews help define what the assistant can handle and what should travel with the person. 📊 Measure the outcome you actually care about. Wispr Flow saw organic views fall short on conversions, then changed how it recruited and paid creators, including an earnings floor. At Stanford HAI, Jeff Dean and Fei-Fei Li distinguish improving the object of an experiment from improving the system proposing the experiments. In both cases, faster work or more output still leaves an important question. What would show that the original problem was solved? 🧭 Practice the decisions you want to keep making. Wharton’s Ethan Mollick asks students to tackle problems from industries they know, using AI for projects once beyond their means while keeping space for independent ideas and important choices. Pick one task you might hand off and write down what counts as done, what the system can touch, and when it should come back to you. Then decide where to start. I hope this week’s picks give you something new to think about. Stay curious, and see you next week. 11-06 Read →",
+      "title_zh": "Issue 120 11-06 BestBlogs.dev Issue #120: Handing Off the Work BestBlogs .dev · Newsletter 11-06 Welcome to BestBlogs.dev Issue #120. A Xiaohongshu testing agent checked an interface and found that everything looked right. The team later realized nobody had checked whether the message actually arrived. Last week we talked about when it pays to slow down. This week that missed check gives us a practical follow-up. When we hand off a task, how do we know it’s done, and when should the decision come back to us? I’d start with three pairings. Read OpenAI’s separate tests for security capability and scope alongside Qwen’s flight-delay claim, where the assistant had to keep the user’s goal in view. Then look at what happens as work piles up. DeepSeek and OpenAI tackle coordination and Git traffic, while Taobao, Xiaohongshu, and Baidu show how teams check what agents actually did. Finally, Jeff Dean and Fei-Fei Li take the question into science. Once a system can schedule the next experiment, someone still has to decide what is worth trying and what evidence would count. Last week I introduced Dujian, our Chinese-language reading product. This week, try it with one question you’d like to follow. For example, how are teams using AI coding tools, what does it cost, and how do they verify the work? Dujian will put together a sample issue with links to the original sources. Read it first, narrow the focus if you need to, and start the private column when it feels right. If you already have an active BestBlogs Pro membership, sign in to Dujian with your existing account. If you joined before October 1, 2026 and received an invitation for 14 days of Pro, use the invited account to check your eligibility and claim deadline at https://dujian.net/pro-recall . Here are 10 highlights from the week. 🛡️ Define the job and the permission separately. OpenAI reports that GPT-6 Cyber’s success rate on ExploitGym rose from 32.1% to 48.5%. In a separate test without its deployment prompt, the model avoided exploiting out-of-scope services in 99.93% of trials. The evaluations answer different questions. For a security agent, specify what it must accomplish and which systems it may touch, then test how it responds to a shortcut outside that scope. 🎨 Try a model on one piece of actual work. iFanr made a looping GIF out of a blue fish and explains the trade-off between faster generation and consistency across edits in Images 2.6. Meituan turns failures into reproducible long tasks for LongCat-2.5, while Tencent’s Hy4 puts vision and computer use to work in settings including finance and office tasks. Try an asset or workflow of your own and watch where the model loses details, causes rework, or asks for help. 💸 Price the finished job. imec compares APIs, rented GPUs, and owned hardware for long-running coding tasks. Memory, concurrency, and utilization can shift the answer. In LangChain’s browser test set, Stagehand completed 90% of tasks for $1.98 in total, versus 78% for $26.71 with Playwright MCP. The figures belong to those tests. You can use the same method. Compare at a similar quality level, then count waiting and retries. 🔀 Let parallel work interrupt people less often. DeepSeek’s architecture proposal splits message routing, task execution, and the job of watching for stalls. On a personal scale, Kazike brings schedules, external events, and local CI through one dispatcher, then asks for decisions in Feishu cards. Read them together and look at what the system can coordinate in the background and what a person needs to see before making a call. 🏗️ Expect the repository to feel the pressure. OpenAI built Pando to handle pushes from many coding agents. It reduces coordination with causal consistency and reuses Git data to speed up reads. In a different setting, Microsoft’s Stephen Toub describes moving the Copilot runtime to Rust in stages, with independent end-to-end checks for parity. One case is about throughput, the other about compatibility. Both start by deciding what behavior must survive the change. 🔍 Follow the check all the way to the outcome. Alipay reports 32 requirements delivered with AI coding in the lead during the 2026 midyear sale, alongside substantial manual clarification. Taobao puts compilation and prerequisite checks in code and gives the agent real-device evidence for fixes. Xiaohongshu’s missed message shows why the final business action needs its own check. Context, device behavior, and delivery records catch different failures. 🧯 Make failures possible to replay. Baidu’s SRE team separates production agents from debugging sandboxes and uses execution records to reproduce failures and test new versions. Tencent’s organizational cases add the handoff between teams. Once someone has made a workflow work, others need enough context and a method they can reuse. When something fails, can the next person find the configuration, reproduce the issue, and decide how to recover? 🗝️ Keep goals, records, and approvals with the user. Qwen’s Jiang Guanjun recounts a flight-delay claim where the user wanted cash. The phone feature, then in testing, could change its approach while respecting the goal and leaving key actions for confirmation. Supabase’s Paul Copplestone asks what happens to personal records when users switch assistants. Together the interviews help define what the assistant can handle and what should travel with the person. 📊 Measure the outcome you actually care about. Wispr Flow saw organic views fall short on conversions, then changed how it recruited and paid creators, including an earnings floor. At Stanford HAI, Jeff Dean and Fei-Fei Li distinguish improving the object of an experiment from improving the system proposing the experiments. In both cases, faster work or more output still leaves an important question. What would show that the original problem was solved? 🧭 Practice the decisions you want to keep making. Wharton’s Ethan Mollick asks students to tackle problems from industries they know, using AI for projects once beyond their means while keeping space for independent ideas and important choices. Pick one task you might hand off and write down what counts as done, what the system can touch, and when it should come back to you. Then decide where to start. I hope this week’s picks give you something new to think about. Stay curious, and see you next week. 11-06 Read →",
+      "url": "https://www.bestblogs.dev/en/newsletter/issue120",
+      "source": "Weekly Newsletter",
+      "_site": "BestBlogs",
       "tier": 1,
       "ai": true,
-      "ts": "2026-12-14T07:45:20.803346Z"
+      "ts": null
     },
     {
-      "title": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
-      "title_zh": "狂写1TB引发SSD损耗争议，谷歌Antigravity陷日志机制缺陷风波",
-      "url": "https://www.aibase.com/news/32876",
-      "source": "AIbase",
-      "_site": "AIbase",
+      "title": "Issue 119 10-30 BestBlogs.dev Issue #119: The Value of Taking a Step Back BestBlogs .dev · Newsletter 10-30 Hey there! Welcome to BestBlogs.dev Issue #119. Last week, we looked at agents waiting for people. This week, I kept returning to a different question: which pauses are worth keeping? Reviewing an outline, defining a standard and independently checking a result can all improve the final outcome. The Value of Taking a Step Back is about removing wasted time while preserving room for understanding, participation and verification. Dujian, BestBlogs' Chinese-language product, officially launches this week, and private columns are now open to all active Pro members. Describe a topic, try a sample issue, refine the direction and then enable ongoing curation. BestBlogs and Dujian share accounts and Pro access, but require separate sign-ins; no new registration is needed. Users registered before October 1, 2026 can visit https://dujian.net/pro-recall with their original account to check eligibility and explicitly claim 14 days of Pro. Account-specific terms appear on the activity page. The gift is free and does not create a paid subscription. Start with a question you want to keep understanding over time. Here are 10 highlights worth your attention this week: 🧠 Capability gains come with deployment choices. Gemini 4 Carbon emphasizes long-horizon engineering and cyber defense, beginning with selected trusted defenders. Kimi K3.1 Pro showcases coding, 3D creation and financial research while describing controls on cyber capabilities before its planned weight release. These official announcements offer options to test; practical tasks, access conditions and full costs still need checking. 🔍 Human involvement needs independent judgment. In Anthropic's study, 50 professional analysts followed a secretly assigned agent lean in 86% of analytical choices. The deliberately strengthened preferences limit generalization. OpenAI approaches oversight from another direction with layered behavior monitoring and incident response. Together, they ask people to recognize influence and systems to preserve inspectable evidence. ⚙️ Locate the bottleneck before optimizing. YC Paper Club connects scheduling, prefill, decoding, serving quality and caching, explaining why identical weights can behave differently. Meta Andromeda co-designs models, GPU kernels and retrieval. The session's 12x comparison is a conditional example, and stage throughput differs from business value. Define the workload and quality measure before choosing the optimization. 🧩 Define boundaries before expanding autonomy. Anthropic's platform interview separates persistent sessions from execution sandboxes and keeps credentials outside generated code's direct reach. Karthik Ramgopal compares chains, graphs and code harnesses as conditional design choices. A more complex architecture is not a required next step. State, permissions and verification needs should determine the simplest suitable system. 🛠️ Defining done is real work. The software-factory discussion combines deterministic checks, agent review and dependency security. Haokan Video starts HarmonyOS migration with a behavior baseline and evidence for each requirement; one case covers 52 behavior points and 65 tests. Automated checks retain limits, and device behavior and experience need human acceptance. Clear standards make later acceleration meaningful. 🎨 Some pauses help people shape what they want. Gamma's general fast mode removed questions and outline review but lost to the slower flow on engagement, satisfaction and paid conversion; new mobile users still benefited from a shortcut. LangChain's design agent turns reasons behind feedback into principles and memory. Both cases distinguish useful participation from simply adding more steps. 🧪 Improvement needs comparison; scaling needs value. Taobao holds offline evaluation conditions fixed, then tests merchandising online, reporting a 0.34% relative store add-to-cart conversion lift over eight effective observation days; long-term feedback reuse remains to be validated. Xiaohongshu's Seal tests cross-functional demand before investing in safety, memory and cost controls. Neither trial enthusiasm nor an internal score should substitute for outcomes. 💰 Time and cost matter at the task level. Andy Jassy explains AI investment through different construction cycles for data centers, power and servers, linking inference costs to adoption. Tencent Research Institute's book excerpt argues that tokens measure consumption rather than value. An operator's expectations and an analytical essay offer different evidence, but both move beyond unit prices toward completed work, demand and payback periods. 🌱 Preserve room for learning and customer understanding. Replit's Amjad Masad reflects on finding demand and distinguishes revenue run rate from recurring revenue. Titus Winters connects large-scale refactoring with mentoring, testing and education, asking how people learn to understand systems when AI writes more code. Growth and output may accelerate, while direction, experience and accountability still require sustained investment. 🧭 Step outside the release cycle to choose your questions. Silicon Valley 101 examines personal assistants through entry points, privacy, platform access and costs. Zhuang Minghao maps technology, industry and capital through capability, cost and safety. Read both with a question of your own: what changes actual work, and what remains a demonstration? Claims and forecasts still need checking; understanding can accumulate without an immediate verdict on every launch. Hope this issue sparks some new ideas. Stay curious, and see you next week! 10-30 Read →",
+      "title_zh": "Issue 119 10-30 BestBlogs.dev Issue #119: The Value of Taking a Step Back BestBlogs .dev · Newsletter 10-30 Hey there! Welcome to BestBlogs.dev Issue #119. Last week, we looked at agents waiting for people. This week, I kept returning to a different question: which pauses are worth keeping? Reviewing an outline, defining a standard and independently checking a result can all improve the final outcome. The Value of Taking a Step Back is about removing wasted time while preserving room for understanding, participation and verification. Dujian, BestBlogs' Chinese-language product, officially launches this week, and private columns are now open to all active Pro members. Describe a topic, try a sample issue, refine the direction and then enable ongoing curation. BestBlogs and Dujian share accounts and Pro access, but require separate sign-ins; no new registration is needed. Users registered before October 1, 2026 can visit https://dujian.net/pro-recall with their original account to check eligibility and explicitly claim 14 days of Pro. Account-specific terms appear on the activity page. The gift is free and does not create a paid subscription. Start with a question you want to keep understanding over time. Here are 10 highlights worth your attention this week: 🧠 Capability gains come with deployment choices. Gemini 4 Carbon emphasizes long-horizon engineering and cyber defense, beginning with selected trusted defenders. Kimi K3.1 Pro showcases coding, 3D creation and financial research while describing controls on cyber capabilities before its planned weight release. These official announcements offer options to test; practical tasks, access conditions and full costs still need checking. 🔍 Human involvement needs independent judgment. In Anthropic's study, 50 professional analysts followed a secretly assigned agent lean in 86% of analytical choices. The deliberately strengthened preferences limit generalization. OpenAI approaches oversight from another direction with layered behavior monitoring and incident response. Together, they ask people to recognize influence and systems to preserve inspectable evidence. ⚙️ Locate the bottleneck before optimizing. YC Paper Club connects scheduling, prefill, decoding, serving quality and caching, explaining why identical weights can behave differently. Meta Andromeda co-designs models, GPU kernels and retrieval. The session's 12x comparison is a conditional example, and stage throughput differs from business value. Define the workload and quality measure before choosing the optimization. 🧩 Define boundaries before expanding autonomy. Anthropic's platform interview separates persistent sessions from execution sandboxes and keeps credentials outside generated code's direct reach. Karthik Ramgopal compares chains, graphs and code harnesses as conditional design choices. A more complex architecture is not a required next step. State, permissions and verification needs should determine the simplest suitable system. 🛠️ Defining done is real work. The software-factory discussion combines deterministic checks, agent review and dependency security. Haokan Video starts HarmonyOS migration with a behavior baseline and evidence for each requirement; one case covers 52 behavior points and 65 tests. Automated checks retain limits, and device behavior and experience need human acceptance. Clear standards make later acceleration meaningful. 🎨 Some pauses help people shape what they want. Gamma's general fast mode removed questions and outline review but lost to the slower flow on engagement, satisfaction and paid conversion; new mobile users still benefited from a shortcut. LangChain's design agent turns reasons behind feedback into principles and memory. Both cases distinguish useful participation from simply adding more steps. 🧪 Improvement needs comparison; scaling needs value. Taobao holds offline evaluation conditions fixed, then tests merchandising online, reporting a 0.34% relative store add-to-cart conversion lift over eight effective observation days; long-term feedback reuse remains to be validated. Xiaohongshu's Seal tests cross-functional demand before investing in safety, memory and cost controls. Neither trial enthusiasm nor an internal score should substitute for outcomes. 💰 Time and cost matter at the task level. Andy Jassy explains AI investment through different construction cycles for data centers, power and servers, linking inference costs to adoption. Tencent Research Institute's book excerpt argues that tokens measure consumption rather than value. An operator's expectations and an analytical essay offer different evidence, but both move beyond unit prices toward completed work, demand and payback periods. 🌱 Preserve room for learning and customer understanding. Replit's Amjad Masad reflects on finding demand and distinguishes revenue run rate from recurring revenue. Titus Winters connects large-scale refactoring with mentoring, testing and education, asking how people learn to understand systems when AI writes more code. Growth and output may accelerate, while direction, experience and accountability still require sustained investment. 🧭 Step outside the release cycle to choose your questions. Silicon Valley 101 examines personal assistants through entry points, privacy, platform access and costs. Zhuang Minghao maps technology, industry and capital through capability, cost and safety. Read both with a question of your own: what changes actual work, and what remains a demonstration? Claims and forecasts still need checking; understanding can accumulate without an immediate verdict on every launch. Hope this issue sparks some new ideas. Stay curious, and see you next week! 10-30 Read →",
+      "url": "https://www.bestblogs.dev/en/newsletter/issue119",
+      "source": "Weekly Newsletter",
+      "_site": "BestBlogs",
       "tier": 1,
       "ai": true,
-      "ts": "2026-12-14T07:45:20.803346Z"
+      "ts": null
     },
     {
-      "title": "豆包手机助手12月14日下线系统级智能体服务，涉及两款努比亚机型",
-      "title_zh": "豆包手机助手12月14日下线系统级智能体服务，涉及两款努比亚机型",
-      "url": "https://www.aibase.com/news/32875",
-      "source": "AIbase",
-      "_site": "AIbase",
+      "title": "Issue 118 10-23 BestBlogs.dev Issue #118: Agents Are Waiting for Us BestBlogs .dev · Newsletter 10-23 Hey there! Welcome to BestBlogs.dev Issue #118. This week, one pattern stayed with me: agents are waiting for us. Models can do more and produce faster, while reading, judgment, coordination and acceptance still take human time. As generation gets easier, the harder question is how to turn that output into something useful for the person who needs it. dujian.net remains in beta testing this week. You are welcome to try it and share problems or suggestions with me. Feedback from actual use will help me see what makes reading smoother and which parts of the experience still need work. Here are 10 highlights worth your attention this week: 🧠 Human attention is constraining agent output. Anthropic reports that interactive agent hours reached six times employee hours by August, yet about 80% of session time was spent waiting for human input. Kuaishou found that widespread adoption did not automatically speed up delivery. Jellyfish's analysis of roughly 50,000 engineers at 447 companies adds people, skills and work environment to the picture. The samples and metrics differ, but the shared question is whether organizations can absorb all this output. 🤝 Work assistants are targeting the waiting between tasks. Tmall puts a digital employee in requirement groups to preserve shared context, track changes and route decisions to the right person. Claude Duet uses proactive briefs and follow-up to reduce omissions and context switching. Both change when people need to participate. The limits matter too: Tmall's more autonomous stage is still exploratory, while Duet launched as a research preview for US Pro and Max users. 🧩 Agent boundaries need not mirror an org chart. Anthropic's single-loop guide recommends folding together routing, planning and domain work that share substantial context. Another Managed Agents talk demonstrates orchestration at much larger scale. Together, they suggest a testable distinction: independent work benefits from separate context, while continuous reasoning needs information to remain intact. Evaluations and task boundaries should determine how far to split. 🔍 Delivery needs outcomes a user can verify. In WorkOS's demo, an app reports success but can lose the data after a refresh. Before launch, an AWS sales agent turned $410.08 into $410.08 million while monitoring stayed green. Taobao's campaign workflow adds business constraints: attractive pages must connect real products to rendering protocols. Persistence checks, continuous evaluation and business rules give completion a firmer basis than an agent's own report. 🧪 Autonomous research needs a way to correct errors. Meituan evolved AutoResearch from a serial loop into graph exploration: separate hypotheses, independent experiments and centralized comparison. Two projects reportedly reduced task time by about 85% and 83%. Frozen evaluation, code-enforced constraints, state recovery and reviewed knowledge promotion are the more reusable lessons. The approach fits measurable, affordable, reversible experiments; two cases do not establish gains for every research setting. ⚡ Cheaper models still need an efficient serving layer. MiniMax reports a 70% reduction in overall agent-task costs for M3.1 Flash, with input and output priced at RMB 1 and RMB 4 per million tokens. DeepSeek opens DeepInfer and a token codec aligned with its official API processing. One offers a new model option; the other exposes infrastructure the community can optimize for throughput and latency. The economics of a completed task matter more than a call's headline price. 📉 Cost savings deserve a quality audit. NVIDIA's Nemotron 3.5 release measures retrieval quality alongside total agent token use, showing how better evidence can reduce wasted searches. Cloudflare cut average code-review cost from $2.43 to $0.77, a 68% reduction, but also found that some medium-effort settings missed more genuine issues. Cache behavior, call counts and model choice are useful optimization targets only when detection quality is checked alongside them. 🏭 Compute delivery now spans the whole factory. NVIDIA's GTC Berlin announcements connect integration, power, cooling, security and industry tools. Modular DSX POD systems move some installation and testing into factories; NVIDIA says on-site deployment can take as little as 14 days once supporting infrastructure is ready. That excludes site preparation. For investors and technical leaders, the questions are how soon equipment can work and how many useful tasks each unit of electricity supports. 🎯 Intent often precedes a clear instruction. Karpo founder Leah discusses recognizing an uncertain wish for an evening, weekend or trip before coordinating real services. OpenAI's conversational advertising system faces a related problem: goals evolve across turns, and acting too early can misread them. A founder interview and an official engineering account offer different evidence, but both ask product teams to understand how needs form, alongside executing tasks that are already explicit. 💡 People still define the problem and the standard. Emmanuel Ameisen's interpretability interview distinguishes training a model from understanding it: explanations need tests through internal intervention. Yuan Xiaohui and Ren Xin bring the question back to customers and acceptance criteria: find what someone will pay for before deciding what to productize. Lower production barriers leave substantial work in understanding, verification and defining value. Hope this issue sparks some new ideas. Stay curious, and see you next week! 10-23 Read →",
+      "title_zh": "Issue 118 10-23 BestBlogs.dev Issue #118: Agents Are Waiting for Us BestBlogs .dev · Newsletter 10-23 Hey there! Welcome to BestBlogs.dev Issue #118. This week, one pattern stayed with me: agents are waiting for us. Models can do more and produce faster, while reading, judgment, coordination and acceptance still take human time. As generation gets easier, the harder question is how to turn that output into something useful for the person who needs it. dujian.net remains in beta testing this week. You are welcome to try it and share problems or suggestions with me. Feedback from actual use will help me see what makes reading smoother and which parts of the experience still need work. Here are 10 highlights worth your attention this week: 🧠 Human attention is constraining agent output. Anthropic reports that interactive agent hours reached six times employee hours by August, yet about 80% of session time was spent waiting for human input. Kuaishou found that widespread adoption did not automatically speed up delivery. Jellyfish's analysis of roughly 50,000 engineers at 447 companies adds people, skills and work environment to the picture. The samples and metrics differ, but the shared question is whether organizations can absorb all this output. 🤝 Work assistants are targeting the waiting between tasks. Tmall puts a digital employee in requirement groups to preserve shared context, track changes and route decisions to the right person. Claude Duet uses proactive briefs and follow-up to reduce omissions and context switching. Both change when people need to participate. The limits matter too: Tmall's more autonomous stage is still exploratory, while Duet launched as a research preview for US Pro and Max users. 🧩 Agent boundaries need not mirror an org chart. Anthropic's single-loop guide recommends folding together routing, planning and domain work that share substantial context. Another Managed Agents talk demonstrates orchestration at much larger scale. Together, they suggest a testable distinction: independent work benefits from separate context, while continuous reasoning needs information to remain intact. Evaluations and task boundaries should determine how far to split. 🔍 Delivery needs outcomes a user can verify. In WorkOS's demo, an app reports success but can lose the data after a refresh. Before launch, an AWS sales agent turned $410.08 into $410.08 million while monitoring stayed green. Taobao's campaign workflow adds business constraints: attractive pages must connect real products to rendering protocols. Persistence checks, continuous evaluation and business rules give completion a firmer basis than an agent's own report. 🧪 Autonomous research needs a way to correct errors. Meituan evolved AutoResearch from a serial loop into graph exploration: separate hypotheses, independent experiments and centralized comparison. Two projects reportedly reduced task time by about 85% and 83%. Frozen evaluation, code-enforced constraints, state recovery and reviewed knowledge promotion are the more reusable lessons. The approach fits measurable, affordable, reversible experiments; two cases do not establish gains for every research setting. ⚡ Cheaper models still need an efficient serving layer. MiniMax reports a 70% reduction in overall agent-task costs for M3.1 Flash, with input and output priced at RMB 1 and RMB 4 per million tokens. DeepSeek opens DeepInfer and a token codec aligned with its official API processing. One offers a new model option; the other exposes infrastructure the community can optimize for throughput and latency. The economics of a completed task matter more than a call's headline price. 📉 Cost savings deserve a quality audit. NVIDIA's Nemotron 3.5 release measures retrieval quality alongside total agent token use, showing how better evidence can reduce wasted searches. Cloudflare cut average code-review cost from $2.43 to $0.77, a 68% reduction, but also found that some medium-effort settings missed more genuine issues. Cache behavior, call counts and model choice are useful optimization targets only when detection quality is checked alongside them. 🏭 Compute delivery now spans the whole factory. NVIDIA's GTC Berlin announcements connect integration, power, cooling, security and industry tools. Modular DSX POD systems move some installation and testing into factories; NVIDIA says on-site deployment can take as little as 14 days once supporting infrastructure is ready. That excludes site preparation. For investors and technical leaders, the questions are how soon equipment can work and how many useful tasks each unit of electricity supports. 🎯 Intent often precedes a clear instruction. Karpo founder Leah discusses recognizing an uncertain wish for an evening, weekend or trip before coordinating real services. OpenAI's conversational advertising system faces a related problem: goals evolve across turns, and acting too early can misread them. A founder interview and an official engineering account offer different evidence, but both ask product teams to understand how needs form, alongside executing tasks that are already explicit. 💡 People still define the problem and the standard. Emmanuel Ameisen's interpretability interview distinguishes training a model from understanding it: explanations need tests through internal intervention. Yuan Xiaohui and Ren Xin bring the question back to customers and acceptance criteria: find what someone will pay for before deciding what to productize. Lower production barriers leave substantial work in understanding, verification and defining value. Hope this issue sparks some new ideas. Stay curious, and see you next week! 10-23 Read →",
+      "url": "https://www.bestblogs.dev/en/newsletter/issue118",
+      "source": "Weekly Newsletter",
+      "_site": "BestBlogs",
       "tier": 1,
       "ai": true,
-      "ts": "2026-12-14T07:45:20.803346Z"
+      "ts": null
     },
     {
-      "title": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
-      "title_zh": "火山引擎官宣Seedance新版本本周亮相:传2.6版支持45秒与70个素材",
-      "url": "https://www.aibase.com/news/32874",
-      "source": "AIbase",
-      "_site": "AIbase",
+      "title": "Issue 117 10-16 BestBlogs.dev Issue #117: Into the Real World BestBlogs .dev · Newsletter 10-16 Hey there! Welcome to BestBlogs.dev Issue #117. Last week’s “Mutual Shaping” explored how models, applications, and infrastructure change one another. This week, we follow them into real work: how does a task keep running, what makes an output acceptable, and why would someone keep using the product? Our theme is “Into the Real World.” Models expand what we can attempt; data, tools, cost, and human judgment determine how far those attempts go. We’re taking a similar step with BestBlogs. Version 3.0 will enter beta on Dujian first next week. We want people to try what we’ve been building and help us improve it through everyday use. Whether you’ve been with BestBlogs for a while or have just discovered it, you’re welcome to apply: https://dujian.net/studio/beta . Here are 10 highlights worth your attention this week: 🧠 Argon, MiniMax M3, and Muse Spark Open bring capability into different operating conditions. Google presents engineering and science applications; Olive Song explains M3’s sparse attention and native multimodal training; Hugging Face connects Muse Spark Open to inference backends and tool use. Model selection should compare data needs, hardware, and whole-task budgets alongside capability. 🔄 Continuous work needs recoverable state. Stanford’s CS146S lecture connects triggers, durable workflows, cloud computers, and layered memory. Anthropic’s Claude Managed Agents retrospective makes the separation concrete: session logs, the agent loop, and execution environments can evolve independently. A sandbox can be replaced without losing history. Recovery and correctness remain separate requirements. 🛠️ Agents need access to the tools of the work. Codex App Server lets custom clients reuse sessions, events, and dynamic tools. REA connects reverse-engineering tools and attaches addresses, pseudocode, and limitations to findings. Both show how interfaces extend capability without rebuilding every specialist tool. Community demonstrations still require case-by-case scrutiny. 🏗️ More generated code creates pressure throughout delivery. Uber connects gateways, context, cloud workspaces, and traffic replay, while engineers retain merge decisions. Anthropic reports daily merges rising from about 2,500 in May to over 30,000 in September and explains why it built Scion. Faster generation needs version control, verification, and release systems that can keep pace. 📏 Acceptance criteria need runnable checks. Addy Osmani uses E2E, property, and differential tests to support agent revision. Google begins with user journeys, fixed datasets, trace review, and assertions. Taobao adds production-data cleaning, business criteria, and failure attribution. Evaluate tool behavior and user outcomes, and examine whether the evaluation itself is trustworthy. 📚 Can one failure improve the next attempt? Browserbase separates a doer from a teacher that reviews logs, screenshots, and outcomes, records strategies, and promotes tested ones into skills. The demonstration includes another failure after success. The reusable asset is the process, supported by replayable tests, ownership, and correction; a saved skill is not permanently reliable. 💰 Benefits eventually meet an operating budget. Meta GEM uses unified modeling, knowledge transfer, and precomputation to serve low-latency ads. SemiAnalysis steps back to distinguish capital spending, existing revenue, unmet demand, and cluster operations. One asks how to make each service economical; the other asks whether expansion can earn its return. Keep forecasts separate from realized results. 🧭 Everyday adoption still depends on demand and interaction. Google Labs maintains an “almost possible” list and will stop a feature after poor early feedback. Alexandr Wang reflects on Muse’s prototypes, memory, and trust. Qu Kai and Ambi founder Mo Zihao discuss personal agents, costs, interaction, and hardware-software choices. Capability creates opportunities; release decisions and usability still require close attention to users. 🔬 After AlphaFold, the scientific questions continue. Pushmeet Kohli and Sal Candido distinguish structure prediction from dynamic living systems, discussing data modalities, scientific intuition, and uncertainty. An important breakthrough is not the final objective. Before scaling models and compute, ask what phenomenon needs explaining and what evidence would move understanding forward. 🛡️ Capability beyond data centers makes boundaries more concrete. Anthropic studies replication in stages: a 9B model deployed inference on eight of nine tested hardware types, while full-chain success depended on stronger models and simplified conditions. This identifies a risk trend, not uncontrolled internet spread. Deployment planning should include exposure, monitoring, and ways to interrupt propagation. Hope this issue sparks some new ideas. Stay curious, and see you next week! 10-16 Read →",
+      "title_zh": "Issue 117 10-16 BestBlogs.dev Issue #117: Into the Real World BestBlogs .dev · Newsletter 10-16 Hey there! Welcome to BestBlogs.dev Issue #117. Last week’s “Mutual Shaping” explored how models, applications, and infrastructure change one another. This week, we follow them into real work: how does a task keep running, what makes an output acceptable, and why would someone keep using the product? Our theme is “Into the Real World.” Models expand what we can attempt; data, tools, cost, and human judgment determine how far those attempts go. We’re taking a similar step with BestBlogs. Version 3.0 will enter beta on Dujian first next week. We want people to try what we’ve been building and help us improve it through everyday use. Whether you’ve been with BestBlogs for a while or have just discovered it, you’re welcome to apply: https://dujian.net/studio/beta . Here are 10 highlights worth your attention this week: 🧠 Argon, MiniMax M3, and Muse Spark Open bring capability into different operating conditions. Google presents engineering and science applications; Olive Song explains M3’s sparse attention and native multimodal training; Hugging Face connects Muse Spark Open to inference backends and tool use. Model selection should compare data needs, hardware, and whole-task budgets alongside capability. 🔄 Continuous work needs recoverable state. Stanford’s CS146S lecture connects triggers, durable workflows, cloud computers, and layered memory. Anthropic’s Claude Managed Agents retrospective makes the separation concrete: session logs, the agent loop, and execution environments can evolve independently. A sandbox can be replaced without losing history. Recovery and correctness remain separate requirements. 🛠️ Agents need access to the tools of the work. Codex App Server lets custom clients reuse sessions, events, and dynamic tools. REA connects reverse-engineering tools and attaches addresses, pseudocode, and limitations to findings. Both show how interfaces extend capability without rebuilding every specialist tool. Community demonstrations still require case-by-case scrutiny. 🏗️ More generated code creates pressure throughout delivery. Uber connects gateways, context, cloud workspaces, and traffic replay, while engineers retain merge decisions. Anthropic reports daily merges rising from about 2,500 in May to over 30,000 in September and explains why it built Scion. Faster generation needs version control, verification, and release systems that can keep pace. 📏 Acceptance criteria need runnable checks. Addy Osmani uses E2E, property, and differential tests to support agent revision. Google begins with user journeys, fixed datasets, trace review, and assertions. Taobao adds production-data cleaning, business criteria, and failure attribution. Evaluate tool behavior and user outcomes, and examine whether the evaluation itself is trustworthy. 📚 Can one failure improve the next attempt? Browserbase separates a doer from a teacher that reviews logs, screenshots, and outcomes, records strategies, and promotes tested ones into skills. The demonstration includes another failure after success. The reusable asset is the process, supported by replayable tests, ownership, and correction; a saved skill is not permanently reliable. 💰 Benefits eventually meet an operating budget. Meta GEM uses unified modeling, knowledge transfer, and precomputation to serve low-latency ads. SemiAnalysis steps back to distinguish capital spending, existing revenue, unmet demand, and cluster operations. One asks how to make each service economical; the other asks whether expansion can earn its return. Keep forecasts separate from realized results. 🧭 Everyday adoption still depends on demand and interaction. Google Labs maintains an “almost possible” list and will stop a feature after poor early feedback. Alexandr Wang reflects on Muse’s prototypes, memory, and trust. Qu Kai and Ambi founder Mo Zihao discuss personal agents, costs, interaction, and hardware-software choices. Capability creates opportunities; release decisions and usability still require close attention to users. 🔬 After AlphaFold, the scientific questions continue. Pushmeet Kohli and Sal Candido distinguish structure prediction from dynamic living systems, discussing data modalities, scientific intuition, and uncertainty. An important breakthrough is not the final objective. Before scaling models and compute, ask what phenomenon needs explaining and what evidence would move understanding forward. 🛡️ Capability beyond data centers makes boundaries more concrete. Anthropic studies replication in stages: a 9B model deployed inference on eight of nine tested hardware types, while full-chain success depended on stronger models and simplified conditions. This identifies a risk trend, not uncontrolled internet spread. Deployment planning should include exposure, monitoring, and ways to interrupt propagation. Hope this issue sparks some new ideas. Stay curious, and see you next week! 10-16 Read →",
+      "url": "https://www.bestblogs.dev/en/newsletter/issue117",
+      "source": "Weekly Newsletter",
+      "_site": "BestBlogs",
       "tier": 1,
       "ai": true,
-      "ts": "2026-12-14T07:45:20.803346Z"
+      "ts": null
     },
     {
-      "title": "自家研究员喊 AI 灭绝概率超 10%，Anthropic CEO 反驳：远没那么高",
-      "title_zh": "自家研究员喊 AI 灭绝概率超 10%，Anthropic CEO 反驳：远没那么高",
-      "url": "https://www.aibase.com/news/32873",
-      "source": "AIbase",
-      "_site": "AIbase",
+      "title": "Issue 116 10-09 BestBlogs.dev Issue #116: Co-evolution BestBlogs .dev · Newsletter 10-09 Hey there! Welcome to BestBlogs.dev Issue #116. Last week’s theme, “Intelligence Close at Hand,” followed agents into everyday life. This week we look behind the products. As agents work continuously and call tools in parallel, cloud services, code repositories and inference caches built around human activity need to change too. Applications create new demands; models and runtimes expand what applications can do; memory, communication and power shape how models are designed and deployed. These layers are co-evolving. This week’s 20 selections also show how data pipelines, performance experiments and real-task evaluations feed their next round of improvement. Here are 10 highlights worth your attention this week: 🧩 Google and OpenAI design models and systems together. Amin Vahdat measures infrastructure through useful workload output and explains why continuous agents increase demand for CPUs, networking and storage. Richard Ho puts OpenAI’s chip strategy in the context of memory, packaging and supply chains. NVIDIA’s GPUNetIO adds a concrete communication mechanism: GPUs initiate selected network operations directly, reducing waits on the critical data path. Service speed and capacity depend on how these pieces work together. ⚙️ Hardware constraints may shape model architectures. Fractile founder Walter Goodwin discusses bandwidth, capacity and cost, and how greater bandwidth could change the economics of sparse models and attention. These remain directions under exploration. ASML CEO Christophe Fouquet adds the manufacturing perspective: moving from one working machine to worldwide delivery and maintenance requires long-term partnerships. Compute supply has its own pace, even when technical iteration is rapid. ☁️ Agents bring new requirements to the cloud. AWS’s Matt Garman discusses fast resource creation, isolated execution and short-lived, granular permissions. ClawLabs makes the demand tangible through shared, persistent agents: multiple people inspect intent and artifacts while maintenance work continues. As applications change shape, state retention, deployment controls and resource management become part of the product itself. 🗂️ Dynamo and GitHub respond to sustained agent workloads. Dynamo uses session identifiers to connect model calls, tool waits and context caches, allowing inference decisions to account for a whole task. GitHub is rebuilding its Git backend by separating durable storage from request serving and moving maintenance off the live path. From different parts of the stack, both show how agent activity changes traffic and resource organization. Fast individual requests alone cannot ensure smooth end-to-end work. 🎛️ Model design opens new product possibilities. GPT-6’s Intelligent UI extends answers into charts, buttons and interactive components, with streaming compilation making interfaces appear progressively. EmbeddingGemma 2 uses modular encoders and adjustable vector dimensions to bring multimodal retrieval onto consumer devices. One changes how information is presented; the other changes where it can be processed. Model capabilities and runtime conditions together shape the user experience. 🏗️ APIs and platforms take on more of the workflow. Google’s Interactions API connects conversational context with persistent execution environments, letting later calls reuse files and dependencies. DoorDash’s platform evolves from a model gateway toward workflows, open-weight hosting and agent services. As users and tasks expand, shared platforms must support experimentation, reliable operation and cost attribution. Connecting a model is only the beginning. 💰 Measure economics through successfully completed tasks. OpenAI’s deployment engineers evaluate model choice, caching, tool execution and reasoning effort together. Zhang Kuo brings the question to merchants’ work: his team assembled 107 business tasks, and he reports about a 61% pass rate without human intervention for the strongest model in that specific evaluation. Models, execution frameworks and business context need joint optimization to make capability gains dependable and affordable. 🔬 Data and performance experiments connect models with infrastructure. DatologyAI joins curation, synthesis, training and evaluation in one pipeline, where storage and recovery affect actual GPU use. Helion combines model-guided search with autotuning in vLLM; some H100 workloads in the article gain over 10% throughput. From producing data to serving models, improvements require concrete experiments and the corresponding tuning and maintenance work. 📣 Production applications bring context and feedback into architecture. Spotify’s advertising platform shares state across scripts, audiences and campaigns, uses deterministic tools for critical data, and supports evaluation through production trace replay. Airbnb organizes engineering context with Everest before bringing related capabilities into support and customer products. Once models enter a business, information flow and outcome checks continue to shape platforms and products. 🛠️ VS Code connects faster coding with faster feedback. Moving from monthly to weekly releases involves faster builds, UI automation, code review and staged rollouts. More agent-generated code also brings more testing and review, turning previously minor waits into bottlenecks. Harald Kirschner offers a practical perspective: follow the new workload to its next blockage, improving generation, verification, delivery and product learning together. Hope this issue sparks some new ideas. Stay curious, and see you next week! 10-09 Read →",
+      "title_zh": "Issue 116 10-09 BestBlogs.dev Issue #116: Co-evolution BestBlogs .dev · Newsletter 10-09 Hey there! Welcome to BestBlogs.dev Issue #116. Last week’s theme, “Intelligence Close at Hand,” followed agents into everyday life. This week we look behind the products. As agents work continuously and call tools in parallel, cloud services, code repositories and inference caches built around human activity need to change too. Applications create new demands; models and runtimes expand what applications can do; memory, communication and power shape how models are designed and deployed. These layers are co-evolving. This week’s 20 selections also show how data pipelines, performance experiments and real-task evaluations feed their next round of improvement. Here are 10 highlights worth your attention this week: 🧩 Google and OpenAI design models and systems together. Amin Vahdat measures infrastructure through useful workload output and explains why continuous agents increase demand for CPUs, networking and storage. Richard Ho puts OpenAI’s chip strategy in the context of memory, packaging and supply chains. NVIDIA’s GPUNetIO adds a concrete communication mechanism: GPUs initiate selected network operations directly, reducing waits on the critical data path. Service speed and capacity depend on how these pieces work together. ⚙️ Hardware constraints may shape model architectures. Fractile founder Walter Goodwin discusses bandwidth, capacity and cost, and how greater bandwidth could change the economics of sparse models and attention. These remain directions under exploration. ASML CEO Christophe Fouquet adds the manufacturing perspective: moving from one working machine to worldwide delivery and maintenance requires long-term partnerships. Compute supply has its own pace, even when technical iteration is rapid. ☁️ Agents bring new requirements to the cloud. AWS’s Matt Garman discusses fast resource creation, isolated execution and short-lived, granular permissions. ClawLabs makes the demand tangible through shared, persistent agents: multiple people inspect intent and artifacts while maintenance work continues. As applications change shape, state retention, deployment controls and resource management become part of the product itself. 🗂️ Dynamo and GitHub respond to sustained agent workloads. Dynamo uses session identifiers to connect model calls, tool waits and context caches, allowing inference decisions to account for a whole task. GitHub is rebuilding its Git backend by separating durable storage from request serving and moving maintenance off the live path. From different parts of the stack, both show how agent activity changes traffic and resource organization. Fast individual requests alone cannot ensure smooth end-to-end work. 🎛️ Model design opens new product possibilities. GPT-6’s Intelligent UI extends answers into charts, buttons and interactive components, with streaming compilation making interfaces appear progressively. EmbeddingGemma 2 uses modular encoders and adjustable vector dimensions to bring multimodal retrieval onto consumer devices. One changes how information is presented; the other changes where it can be processed. Model capabilities and runtime conditions together shape the user experience. 🏗️ APIs and platforms take on more of the workflow. Google’s Interactions API connects conversational context with persistent execution environments, letting later calls reuse files and dependencies. DoorDash’s platform evolves from a model gateway toward workflows, open-weight hosting and agent services. As users and tasks expand, shared platforms must support experimentation, reliable operation and cost attribution. Connecting a model is only the beginning. 💰 Measure economics through successfully completed tasks. OpenAI’s deployment engineers evaluate model choice, caching, tool execution and reasoning effort together. Zhang Kuo brings the question to merchants’ work: his team assembled 107 business tasks, and he reports about a 61% pass rate without human intervention for the strongest model in that specific evaluation. Models, execution frameworks and business context need joint optimization to make capability gains dependable and affordable. 🔬 Data and performance experiments connect models with infrastructure. DatologyAI joins curation, synthesis, training and evaluation in one pipeline, where storage and recovery affect actual GPU use. Helion combines model-guided search with autotuning in vLLM; some H100 workloads in the article gain over 10% throughput. From producing data to serving models, improvements require concrete experiments and the corresponding tuning and maintenance work. 📣 Production applications bring context and feedback into architecture. Spotify’s advertising platform shares state across scripts, audiences and campaigns, uses deterministic tools for critical data, and supports evaluation through production trace replay. Airbnb organizes engineering context with Everest before bringing related capabilities into support and customer products. Once models enter a business, information flow and outcome checks continue to shape platforms and products. 🛠️ VS Code connects faster coding with faster feedback. Moving from monthly to weekly releases involves faster builds, UI automation, code review and staged rollouts. More agent-generated code also brings more testing and review, turning previously minor waits into bottlenecks. Harald Kirschner offers a practical perspective: follow the new workload to its next blockage, improving generation, verification, delivery and product learning together. Hope this issue sparks some new ideas. Stay curious, and see you next week! 10-09 Read →",
+      "url": "https://www.bestblogs.dev/en/newsletter/issue116",
+      "source": "Weekly Newsletter",
+      "_site": "BestBlogs",
       "tier": 1,
       "ai": true,
-      "ts": "2026-12-14T07:45:20.803346Z"
-    },
-    {
-      "title": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
-      "title_zh": "OpenAI 推出 GPT-6.3 Astra，原生音视频理解与 24 小时持续模式上线",
-      "url": "https://www.aibase.com/news/32872",
-      "source": "AIbase",
-      "_site": "AIbase",
-      "tier": 1,
-      "ai": true,
-      "ts": "2026-12-14T07:45:20.803346Z"
-    },
-    {
-      "title": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-      "title_zh": "AI 筛查揪出 500 篇“随机数论文”，含诺奖得主研究且占比疑翻倍",
-      "url": "https://www.aibase.com/news/32871",
-      "source": "AIbase",
-      "_site": "AIbase",
-      "tier": 1,
-      "ai": true,
-      "ts": "2026-12-14T07:45:20.803346Z"
-    },
-    {
-      "title": "苹果 2027 年拟升级云端AI服务器，M5 Ultra芯片或伴随词元限额收紧",
-      "title_zh": "苹果 2027 年拟升级云端AI服务器，M5 Ultra芯片或伴随词元限额收紧",
-      "url": "https://www.aibase.com/news/32870",
-      "source": "AIbase",
-      "_site": "AIbase",
-      "tier": 1,
-      "ai": true,
-      "ts": "2026-12-14T07:45:20.803346Z"
-    },
-    {
-      "title": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
-      "title_zh": "Anthropic CEO 阿莫迪：AI 像植物而非桥梁，研发时并不清楚其运行机理",
-      "url": "https://www.aibase.com/news/32869",
-      "source": "AIbase",
-      "_site": "AIbase",
-      "tier": 1,
-      "ai": true,
-      "ts": "2026-12-14T07:45:20.803346Z"
-    },
-    {
-      "title": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
-      "title_zh": "AI是否会失控?Anthropic CEO回应模型发布与人类生存风险",
-      "url": "https://www.aibase.com/news/32868",
-      "source": "AIbase",
-      "_site": "AIbase",
-      "tier": 1,
-      "ai": true,
-      "ts": "2026-12-14T07:45:20.803346Z"
-    },
-    {
-      "title": "脉脉:2026年前10个月AI岗位量同比增长173.1%，平均月薪60691元",
-      "title_zh": "脉脉:2026年前10个月AI岗位量同比增长173.1%，平均月薪60691元",
-      "url": "https://www.aibase.com/news/32867",
-      "source": "AIbase",
-      "_site": "AIbase",
-      "tier": 1,
-      "ai": true,
-      "ts": "2026-12-14T07:45:20.803346Z"
-    },
-    {
-      "title": "2027年苹果拟推智能眼镜及多款iPhone，Siri将成大会核心",
-      "title_zh": "2027年苹果拟推智能眼镜及多款iPhone，Siri将成大会核心",
-      "url": "https://www.aibase.com/news/32866",
-      "source": "AIbase",
-      "_site": "AIbase",
-      "tier": 1,
-      "ai": true,
-      "ts": "2026-12-14T07:45:20.803346Z"
-    },
-    {
-      "title": "谷歌AI编程工具Antigravity曝出日志写入缺陷，单用户最高录得210TB硬盘损耗",
-      "title_zh": "谷歌AI编程工具Antigravity曝出日志写入缺陷，单用户最高录得210TB硬盘损耗",
-      "url": "https://www.aibase.com/news/32865",
-      "source": "AIbase",
-      "_site": "AIbase",
-      "tier": 1,
-      "ai": true,
-      "ts": "2026-12-14T07:45:20.803346Z"
+      "ts": null
     },
     {
       "title": "OpenAI据称计划2027年上半年完成IPO，估值或参考Anthropic",
@@ -444,6 +354,86 @@
       "ts": "2026-12-15T05:45:27.430799Z"
     },
     {
+      "title": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
+      "title_zh": "阿里发布实时视频生成世界模型HappyOyster 1.5：指令响应快至 1 秒",
+      "url": "https://www.aibase.com/news/32912",
+      "source": "AIbase",
+      "_site": "AIbase",
+      "tier": 1,
+      "ai": true,
+      "ts": "2026-12-15T12:45:17.474957Z"
+    },
+    {
+      "title": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
+      "title_zh": "腾讯混元上线Hy3D3.6flash:20秒生成几何 调用成本节省60%",
+      "url": "https://www.aibase.com/news/32910",
+      "source": "AIbase",
+      "_site": "AIbase",
+      "tier": 1,
+      "ai": true,
+      "ts": "2026-12-15T12:45:17.474957Z"
+    },
+    {
+      "title": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
+      "title_zh": "美团发布AI浏览器Tabbit2.0“页问”，引入本地任务模式与零代码应用生成",
+      "url": "https://www.aibase.com/news/32909",
+      "source": "AIbase",
+      "_site": "AIbase",
+      "tier": 1,
+      "ai": true,
+      "ts": "2026-12-15T12:45:17.474957Z"
+    },
+    {
+      "title": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+      "title_zh": "字节跳动发布Seed3D3.0:新增多视图参考和部件级精修",
+      "url": "https://www.aibase.com/news/32908",
+      "source": "AIbase",
+      "_site": "AIbase",
+      "tier": 1,
+      "ai": true,
+      "ts": "2026-12-15T12:45:17.474957Z"
+    },
+    {
+      "title": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+      "title_zh": "即梦 AI 上线可灵 4.5 预览版：字节与快手再深化模型合作",
+      "url": "https://www.aibase.com/news/32907",
+      "source": "AIbase",
+      "_site": "AIbase",
+      "tier": 1,
+      "ai": true,
+      "ts": "2026-12-15T12:45:17.474957Z"
+    },
+    {
+      "title": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+      "title_zh": "OpenAI 推 Skydive：实时视频流赋能 ChatGPT，电脑操作提速超 10 倍",
+      "url": "https://www.aibase.com/news/32906",
+      "source": "AIbase",
+      "_site": "AIbase",
+      "tier": 1,
+      "ai": true,
+      "ts": "2026-12-15T12:45:17.474957Z"
+    },
+    {
+      "title": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+      "title_zh": "近50家头部AI创作工具上线WorkBuddy，一站式工作台全贯通",
+      "url": "https://www.aibase.com/news/32905",
+      "source": "AIbase",
+      "_site": "AIbase",
+      "tier": 1,
+      "ai": true,
+      "ts": "2026-12-15T12:45:17.474957Z"
+    },
+    {
+      "title": "Ep 99: What’s Next for AI Training Data: Synthetic Data, RL &amp; Owning Your Model",
+      "title_zh": "Ep 99: What’s Next for AI Training Data: Synthetic Data, RL &amp; Owning Your Model",
+      "url": "https://www.youtube.com/watch?v=dL4GstJ-s-Y",
+      "source": "Follow Builders · Podcast · Unsupervised Learning",
+      "_site": "Follow Builders",
+      "tier": 2,
+      "ai": true,
+      "ts": "2026-12-14T13:55:09Z"
+    },
+    {
       "title": "讲透 Agent Memory：从怎么记，到为什么需要“做梦” （A\\)",
       "title_zh": "讲透 Agent Memory：从怎么记，到为什么需要“做梦” （A\\)",
       "url": "https://waytoagi.feishu.cn/wiki/KcpawFX4Qi4eN5kFoG2cfLprnBg?from=from_copylink",
@@ -504,404 +494,104 @@
       "ts": "2026-12-14T16:25:46.806341Z"
     },
     {
-      "title": "Anthropic全面封禁Claude破解密码的背后，到底发生了什么？",
-      "title_zh": "Anthropic全面封禁Claude破解密码的背后，到底发生了什么？",
-      "url": "https://www.huxiu.com/article/4912850.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
+      "title": "🎉 LAUNCH DAY The new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE and starting to roll out today across the US, Canada, Australia, and S...",
+      "title_zh": "🎉 LAUNCH DAY The new Gemini agent is one continuous thread, like texting a trusted assistant for quick questions and background errands. It's FREE and starting to roll out today across the US, Canada, Australia, and S...",
+      "url": "https://x.com/joshwoodward/status/2132521071551402326",
+      "source": "Follow Builders · X · Josh Woodward",
+      "_site": "Follow Builders",
+      "tier": 2,
       "ai": true,
-      "ts": "2026-12-14T06:00:00Z"
+      "ts": "2026-12-14T17:00:18Z"
     },
     {
-      "title": "智驾收费困局：AI犯错，谁来买单？",
-      "title_zh": "智驾收费困局：AI犯错，谁来买单？",
-      "url": "https://www.tmtpost.com/8239379.html",
-      "source": "钛媒体 TMTPost",
-      "_site": "OPML RSS",
-      "tier": 3,
+      "title": "Make your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to...",
+      "title_zh": "Make your own Home Screen widgets with Claude. Describe what you want to see, like notes for your next meeting or a pickleball scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to...",
+      "url": "https://x.com/claudeai/status/2132534213522149429",
+      "source": "Follow Builders · X · Claude",
+      "_site": "Follow Builders",
+      "tier": 2,
       "ai": true,
-      "ts": "2026-12-14T06:04:20Z"
+      "ts": "2026-12-14T17:52:31Z"
     },
     {
-      "title": "中国大模型内幕：200人掌控核心权力，清北天才徘徊在门外",
-      "title_zh": "中国大模型内幕：200人掌控核心权力，清北天才徘徊在门外",
-      "url": "https://www.huxiu.com/article/4912152.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
+      "title": "On Android, you can also scroll through and type into the widgets you make with Claude. For example, scroll through your upcoming meetings, or type in your groceries and have them sorted by aisle. https://t.co/9TGiyy4JWA",
+      "title_zh": "On Android, you can also scroll through and type into the widgets you make with Claude. For example, scroll through your upcoming meetings, or type in your groceries and have them sorted by aisle. https://t.co/9TGiyy4JWA",
+      "url": "https://x.com/claudeai/status/2132534216324006208",
+      "source": "Follow Builders · X · Claude",
+      "_site": "Follow Builders",
+      "tier": 2,
       "ai": true,
-      "ts": "2026-12-14T06:20:00Z"
+      "ts": "2026-12-14T17:52:32Z"
     },
     {
-      "title": "盘点2026：AI 时代的四种未来，与一个共同点",
-      "title_zh": "盘点2026：AI 时代的四种未来，与一个共同点",
-      "url": "https://www.huxiu.com/article/4913304.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
+      "title": "Widgets are in beta on Pro, Max, and Ultra plans, for iOS 26.4 or later and Android 12 or later. Update the Claude app and ask for a Home Screen widget to get started: https://t.co/mTkBzw4rqE",
+      "title_zh": "Widgets are in beta on Pro, Max, and Ultra plans, for iOS 26.4 or later and Android 12 or later. Update the Claude app and ask for a Home Screen widget to get started: https://t.co/mTkBzw4rqE",
+      "url": "https://x.com/claudeai/status/2132534218920202273",
+      "source": "Follow Builders · X · Claude",
+      "_site": "Follow Builders",
+      "tier": 2,
       "ai": true,
-      "ts": "2026-12-14T06:24:32Z"
+      "ts": "2026-12-14T17:52:33Z"
     },
     {
-      "title": "Deepseek=拼多多+网易+京东+百度",
-      "title_zh": "Deepseek=拼多多+网易+京东+百度",
-      "url": "https://www.huxiu.com/article/4913311.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
+      "title": "Observed: in comp negotiations, candidates now clearly ask AI to \"write an email with every single thing I should be asking for in my offer\", leading to inflation in terms (as well as $) It was a lot more fun when cap...",
+      "title_zh": "Observed: in comp negotiations, candidates now clearly ask AI to \"write an email with every single thing I should be asking for in my offer\", leading to inflation in terms (as well as $) It was a lot more fun when cap...",
+      "url": "https://x.com/mattturck/status/2132569245603045706",
+      "source": "Follow Builders · X · Matt Turck",
+      "_site": "Follow Builders",
+      "tier": 2,
       "ai": true,
-      "ts": "2026-12-14T06:39:12Z"
+      "ts": "2026-12-14T20:11:44Z"
     },
     {
-      "title": "美国初创研发读唇耳机 不打字不出声与AI“默聊”",
-      "title_zh": "美国初创研发读唇耳机 不打字不出声与AI“默聊”",
-      "url": "https://www.zaobao.com.sg/news/world/story20261214-10149587",
-      "source": "联合早报-国际",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T06:46:55Z"
-    },
-    {
-      "title": "智驾收费困局：AI犯错，谁来买单？",
-      "title_zh": "智驾收费困局：AI犯错，谁来买单？",
-      "url": "https://www.huxiu.com/article/4913312.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T06:49:15Z"
-    },
-    {
-      "title": "AI工友不下班",
-      "title_zh": "AI工友不下班",
-      "url": "https://www.huxiu.com/article/4913313.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T06:56:57Z"
-    },
-    {
-      "title": "测完GPT-6.3 Astra，我连夜加入OpenAI 粉丝团",
-      "title_zh": "测完GPT-6.3 Astra，我连夜加入OpenAI 粉丝团",
-      "url": "https://www.huxiu.com/article/4913317.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T06:58:47Z"
-    },
-    {
-      "title": "AI转型，其实是一个伪命题",
-      "title_zh": "AI转型，其实是一个伪命题",
-      "url": "https://www.huxiu.com/article/4913314.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T07:10:02Z"
-    },
-    {
-      "title": "陆军《战魂》AI微短剧第45集：白刃格斗英雄连",
-      "title_zh": "陆军《战魂》AI微短剧第45集：白刃格斗英雄连",
-      "url": "https://m.thepaper.cn/newsDetail_forward_34695391",
-      "source": "澎湃新闻",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T07:19:07Z"
-    },
-    {
-      "title": "国产AI芯片厂商，为何要争抢大模型公司？",
-      "title_zh": "国产AI芯片厂商，为何要争抢大模型公司？",
-      "url": "https://www.huxiu.com/article/4913319.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T07:23:00Z"
-    },
-    {
-      "title": "大模型时代提升主流媒体传播效能的基本认识与关键环节",
-      "title_zh": "大模型时代提升主流媒体传播效能的基本认识与关键环节",
-      "url": "https://m.thepaper.cn/newsDetail_forward_34695267",
-      "source": "澎湃新闻",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T07:29:13Z"
-    },
-    {
-      "title": "马上评｜“手搓” 不是抗拒 AI，是拥抱人的温度",
-      "title_zh": "马上评｜“手搓” 不是抗拒 AI，是拥抱人的温度",
-      "url": "https://m.thepaper.cn/newsDetail_forward_34695044",
-      "source": "澎湃新闻",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T07:30:19Z"
-    },
-    {
-      "title": "考试周临近，AI手表卖爆了",
-      "title_zh": "考试周临近，AI手表卖爆了",
-      "url": "https://www.huxiu.com/article/4913330.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T07:46:51Z"
-    },
-    {
-      "title": "Hello：AI时代，我该如何与你共处？",
-      "title_zh": "Hello：AI时代，我该如何与你共处？",
-      "url": "https://www.huxiu.com/article/4913337.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T08:31:54Z"
-    },
-    {
-      "title": "马斯克转发的AI游戏，28岁辍学小哥7天收入近千万",
-      "title_zh": "马斯克转发的AI游戏，28岁辍学小哥7天收入近千万",
-      "url": "https://www.tmtpost.com/8239630.html",
-      "source": "钛媒体 TMTPost",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T08:44:27Z"
-    },
-    {
-      "title": "AI如此强大，但大众并没有真正拥有它",
-      "title_zh": "AI如此强大，但大众并没有真正拥有它",
-      "url": "https://www.tmtpost.com/8239426.html",
-      "source": "钛媒体 TMTPost",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T08:46:08Z"
-    },
-    {
-      "title": "Agent争抢模型“首发”的焦虑与盲区",
-      "title_zh": "Agent争抢模型“首发”的焦虑与盲区",
-      "url": "https://www.huxiu.com/article/4913364.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
+      "title": "The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel. A team of @bot⁠s can now build and operate an end-to-end online business of *any kind*, at *any scale*. From one visitor to...",
+      "title_zh": "The best agent interface, @bot, now supported by the best deployment infrastructure, @vercel. A team of @bot⁠s can now build and operate an end-to-end online business of *any kind*, at *any scale*. From one visitor to...",
+      "url": "https://x.com/rauchg/status/2132615010811851148",
+      "source": "Follow Builders · X · Guillermo Rauch",
+      "_site": "Follow Builders",
+      "tier": 2,
       "ai": false,
-      "ts": "2026-12-14T09:11:03Z"
+      "ts": "2026-12-14T23:13:35Z"
     },
     {
-      "title": "AI 跑付浪潮：币圈大军，集体转向卖Token",
-      "title_zh": "AI 跑付浪潮：币圈大军，集体转向卖Token",
-      "url": "https://www.huxiu.com/article/4913374.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
+      "title": "my vibe check of Skydive from OpenAI: https://t.co/Uq4E1YwkNx",
+      "title_zh": "my vibe check of Skydive from OpenAI: https://t.co/Uq4E1YwkNx",
+      "url": "https://x.com/danshipper/status/2132636143149887702",
+      "source": "Follow Builders · X · Dan Shipper",
+      "_site": "Follow Builders",
+      "tier": 2,
       "ai": true,
-      "ts": "2026-12-14T09:38:04Z"
+      "ts": "2026-12-15T00:37:33Z"
     },
     {
-      "title": "Anthropic开始用“纯洁度”给公司、人以及AI打分",
-      "title_zh": "Anthropic开始用“纯洁度”给公司、人以及AI打分",
-      "url": "https://www.tmtpost.com/8239840.html",
-      "source": "钛媒体 TMTPost",
-      "_site": "OPML RSS",
-      "tier": 3,
+      "title": "This would have been my dream as a kid. An AI that watches you work and talks you through building whatever you want like you're tony stark Soon it'll be normal to prop up a camera and get coached in realtime on anyth...",
+      "title_zh": "This would have been my dream as a kid. An AI that watches you work and talks you through building whatever you want like you're tony stark Soon it'll be normal to prop up a camera and get coached in realtime on anyth...",
+      "url": "https://x.com/alexalbert__/status/2132636504531046574",
+      "source": "Follow Builders · X · Alex Albert",
+      "_site": "Follow Builders",
+      "tier": 2,
       "ai": true,
-      "ts": "2026-12-14T09:57:47Z"
+      "ts": "2026-12-15T00:38:59Z"
     },
     {
-      "title": "AI越会写，传统媒体主编这些能力越值钱",
-      "title_zh": "AI越会写，传统媒体主编这些能力越值钱",
-      "url": "https://www.huxiu.com/article/4913390.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T10:08:08Z"
+      "title": "I don't think Apple has any clue about how much their software/OS/app stack is getting disrupted right now. And yes sure, let's keep on talking about SiriAI which can't even do speech-to-text.",
+      "title_zh": "I don't think Apple has any clue about how much their software/OS/app stack is getting disrupted right now. And yes sure, let's keep on talking about SiriAI which can't even do speech-to-text.",
+      "url": "https://x.com/adityaag/status/2132698868924170478",
+      "source": "Follow Builders · X · Aditya Agarwal",
+      "_site": "Follow Builders",
+      "tier": 2,
+      "ai": false,
+      "ts": "2026-12-15T04:46:48Z"
     },
     {
-      "title": "OpenAI手撕苹果大戏：挖走400员工，拉拢“果链”，在中国开公司",
-      "title_zh": "OpenAI手撕苹果大戏：挖走400员工，拉拢“果链”，在中国开公司",
-      "url": "https://www.huxiu.com/article/4913391.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
+      "title": "Ok so what unlocked Skydive's faster computer use are models that understand video and audio which afaik both OpenAI and Gemini now have https://t.co/e09RCsbprJ",
+      "title_zh": "Ok so what unlocked Skydive's faster computer use are models that understand video and audio which afaik both OpenAI and Gemini now have https://t.co/e09RCsbprJ",
+      "url": "https://x.com/petergyang/status/2132699950538805428",
+      "source": "Follow Builders · X · Peter Yang",
+      "_site": "Follow Builders",
+      "tier": 2,
       "ai": true,
-      "ts": "2026-12-14T10:10:13Z"
-    },
-    {
-      "title": "全球科技巨头，想要英伟达之外的算力答案",
-      "title_zh": "全球科技巨头，想要英伟达之外的算力答案",
-      "url": "https://www.huxiu.com/article/4913394.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T10:15:03Z"
-    },
-    {
-      "title": "被AI重构的游戏行业，3000个一键生成的梦",
-      "title_zh": "被AI重构的游戏行业，3000个一键生成的梦",
-      "url": "https://www.huxiu.com/article/4913397.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T10:18:29Z"
-    },
-    {
-      "title": "影视行业的AI新战事：谁在重仓，谁在借力，谁在观望？",
-      "title_zh": "影视行业的AI新战事：谁在重仓，谁在借力，谁在观望？",
-      "url": "https://www.huxiu.com/article/4913409.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T10:38:51Z"
-    },
-    {
-      "title": "飞渡科技何文武：AI必须学会在真实世界里做决策｜赵何娟Talk",
-      "title_zh": "飞渡科技何文武：AI必须学会在真实世界里做决策｜赵何娟Talk",
-      "url": "https://www.tmtpost.com/8237394.html",
-      "source": "钛媒体 TMTPost",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T10:46:46Z"
-    },
-    {
-      "title": "当AI恋综围剿“心动的信号”",
-      "title_zh": "当AI恋综围剿“心动的信号”",
-      "url": "https://www.huxiu.com/article/4913414.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T10:48:24Z"
-    },
-    {
-      "title": "AI and quantum computing: Is the encryption protecting our digital lives under threat?",
-      "title_zh": "AI and quantum computing: Is the encryption protecting our digital lives under threat?",
-      "url": "https://www.france24.com/en/tv-shows/business/20261214-ai-and-quantum-computing-is-the-encryption-protecting-our-digital-lives-under-threat",
-      "source": "France24 English",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T10:57:14Z"
-    },
-    {
-      "title": "大西洋理事会：英伟达主导地位背后的美国AI产业风险",
-      "title_zh": "大西洋理事会：英伟达主导地位背后的美国AI产业风险",
-      "url": "https://www.huxiu.com/article/4913418.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T10:58:36Z"
-    },
-    {
-      "title": "靠AI倒腾地皮，利润暴涨225%，这家公司干成了日本增长最快地产商",
-      "title_zh": "靠AI倒腾地皮，利润暴涨225%，这家公司干成了日本增长最快地产商",
-      "url": "https://www.huxiu.com/article/4913421.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T11:09:05Z"
-    },
-    {
-      "title": "Anthropic开始用“纯洁度”给公司、人以及AI打分",
-      "title_zh": "Anthropic开始用“纯洁度”给公司、人以及AI打分",
-      "url": "https://www.huxiu.com/article/4913376.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T11:28:57Z"
-    },
-    {
-      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-      "title_zh": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you",
-      "source": "Wired",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T11:30:00Z"
-    },
-    {
-      "title": "豆包“撤了”，AI手机会凉吗？",
-      "title_zh": "豆包“撤了”，AI手机会凉吗？",
-      "url": "https://www.huxiu.com/article/4913444.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T11:57:41Z"
-    },
-    {
-      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-      "title_zh": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store",
-      "source": "Wired",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T12:00:00Z"
-    },
-    {
-      "title": "Preserving human understanding in the age of superintelligence",
-      "title_zh": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "source": "OpenAI News",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T12:00:00Z"
-    },
-    {
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "title_zh": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
-      "source": "ArsTechnica",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T12:00:59Z"
-    },
-    {
-      "title": "Actors and influencers in China see their faces stolen for AI content",
-      "title_zh": "Actors and influencers in China see their faces stolen for AI content",
-      "url": "https://www.france24.com/en/tv-shows/focus/20261214-actors-and-influencers-in-china-see-their-faces-stolen-for-ai-content",
-      "source": "France24 English",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T12:03:00Z"
-    },
-    {
-      "title": "余荔、王稼靖：当AI攻克“黎曼猜想”，科学发现会走向平权吗？",
-      "title_zh": "余荔、王稼靖：当AI攻克“黎曼猜想”，科学发现会走向平权吗？",
-      "url": "https://www.huxiu.com/article/4913453.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T12:18:18Z"
-    },
-    {
-      "title": "事关6G和AI，波士顿3GPP SA#114会议解读",
-      "title_zh": "事关6G和AI，波士顿3GPP SA#114会议解读",
-      "url": "https://www.huxiu.com/article/4913457.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-14T12:23:13Z"
+      "ts": "2026-12-15T04:51:06Z"
     },
     {
       "title": "AI编程赛道，正在向头部集中",
@@ -1164,6 +854,16 @@
       "ts": "2026-12-15T00:46:47Z"
     },
     {
+      "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "title_zh": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out",
+      "source": "TechCrunch",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T00:46:47Z"
+    },
+    {
       "title": "微软AI 产品负责人谈AGI 虚无主义：软件创始人做对了一切，还是输了",
       "title_zh": "微软AI 产品负责人谈AGI 虚无主义：软件创始人做对了一切，还是输了",
       "url": "https://www.huxiu.com/article/4913540.html?f=rss",
@@ -1284,6 +984,16 @@
       "ts": "2026-12-15T04:02:42Z"
     },
     {
+      "title": "G20 leaders to tackle AI risks ahead of Trump-Xi dinner",
+      "title_zh": "G20 leaders to tackle AI risks ahead of Trump-Xi dinner",
+      "url": "https://www.france24.com/en/americas/20261215-g20-leaders-to-tackle-ai-risks-ahead-of-trump-xi-dinner",
+      "source": "France24 English",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T04:09:29Z"
+    },
+    {
       "title": "2026，DeepSeek们的“过日子时代”",
       "title_zh": "2026，DeepSeek们的“过日子时代”",
       "url": "https://www.huxiu.com/article/4913608.html?f=rss",
@@ -1324,16 +1034,6 @@
       "ts": "2026-12-15T04:36:18Z"
     },
     {
-      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine - AP News",
-      "title_zh": "G20 summit opens with leaders split on AI governance, trade and Ukraine - AP News",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5",
-      "source": "AP World News",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-15T04:43:00Z"
-    },
-    {
       "title": "杰弗里·萨克斯：关于AI发展，我必须提出警告",
       "title_zh": "杰弗里·萨克斯：关于AI发展，我必须提出警告",
       "url": "https://www.huxiu.com/article/4913618.html?f=rss",
@@ -1364,424 +1064,374 @@
       "ts": "2026-12-15T05:29:56Z"
     },
     {
-      "title": "Atlanta-based Slip Robotics, which makes robots that load and unload trailers, raised a $60M Series C led by Event Horizon, bringing its total funding to ~$105M (Colin Campbell/Axios)",
-      "title_zh": "Atlanta-based Slip Robotics, which makes robots that load and unload trailers, raised a $60M Series C led by Event Horizon, bringing its total funding to ~$105M (Colin Campbell/Axios)",
-      "url": "https://www.techmeme.com/261214/p3",
-      "source": "Techmeme",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T05:50:01Z"
-    },
-    {
-      "title": "Zurich-based LatentWorlds, whose platform helps physical AI companies collect, annotate, store, and query training data, raised a $31M seed led by Northzone (John Koetsier/Forbes)",
-      "title_zh": "Zurich-based LatentWorlds, whose platform helps physical AI companies collect, annotate, store, and query training data, raised a $31M seed led by Northzone (John Koetsier/Forbes)",
-      "url": "https://www.techmeme.com/261214/p4",
-      "source": "Techmeme",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T06:01:08Z"
-    },
-    {
-      "title": "India's Black Box strikes a $500M+ deal with an unnamed company for a US data center project, including converting ~$200M in booked orders into a contract (Sanjai P R/Bloomberg)",
-      "title_zh": "India's Black Box strikes a $500M+ deal with an unnamed company for a US data center project, including converting ~$200M in booked orders into a contract (Sanjai P R/Bloomberg)",
-      "url": "https://www.techmeme.com/261214/p6",
-      "source": "Techmeme",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": false,
-      "ts": "2026-12-14T06:30:03Z"
-    },
-    {
-      "title": "China's rare earth export restrictions have sent prices soaring abroad, with some elements costing 100x more than in China, threatening supplies for the AI boom (Keith Bradsher/New York Times)",
-      "title_zh": "China's rare earth export restrictions have sent prices soaring abroad, with some elements costing 100x more than in China, threatening supplies for the AI boom (Keith Bradsher/New York Times)",
-      "url": "https://www.techmeme.com/261214/p7",
-      "source": "Techmeme",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T06:40:00Z"
-    },
-    {
-      "title": "WSJ: How AI is impacting Math 55 at Harvard",
-      "title_zh": "WSJ: How AI is impacting Math 55 at Harvard",
-      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T06:52:28Z"
-    },
-    {
-      "title": "How AI is impacting Math 55 at Harvard",
-      "title_zh": "How AI is impacting Math 55 at Harvard",
-      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T06:52:28Z"
-    },
-    {
-      "title": "Australian PM asks AI companies to help fight AI-driven cyberattacks",
-      "title_zh": "Australian PM asks AI companies to help fight AI-driven cyberattacks",
-      "url": "https://thenextweb.com/news/albanese-ai-chiefs-human-control-australia-cyberattacks",
-      "source": "The Next Web",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T07:06:27Z"
-    },
-    {
-      "title": "GPT-6.3 Astra 深度实测：看了 10 个社区作品，做了 8 个实验，最后用它给自己剪了一期评测视频",
-      "title_zh": "GPT-6.3 Astra 深度实测：看了 10 个社区作品，做了 8 个实验，最后用它给自己剪了一期评测视频",
-      "url": "https://juejin.cn/post/7718358221707460635",
-      "source": "juejin",
-      "_site": "NewsNow",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T07:48:39.416000Z"
-    },
-    {
-      "title": "告别紫粉 AI 味与“寡淡静态页”：一套写出顶级科技官网动效的完整工程实践",
-      "title_zh": "告别紫粉 AI 味与“寡淡静态页”：一套写出顶级科技官网动效的完整工程实践",
-      "url": "https://juejin.cn/post/7718670531814506506",
-      "source": "juejin",
-      "_site": "NewsNow",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T07:48:39.416000Z"
-    },
-    {
-      "title": "谷歌Gemini网页打开不了提示Can't use Gemini with this account |解决Gemini显示出了点问题稍后再试（亲测成功）",
-      "title_zh": "谷歌Gemini网页打开不了提示Can't use Gemini with this account |解决Gemini显示出了点问题稍后再试（亲测成功）",
-      "url": "https://juejin.cn/post/7718018167830282274",
-      "source": "juejin",
-      "_site": "NewsNow",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T07:48:39.416000Z"
-    },
-    {
-      "title": "GPT-6.3 Astra 真的很强！",
-      "title_zh": "GPT-6.3 Astra 真的很强！",
-      "url": "https://juejin.cn/post/7718005494057074723",
-      "source": "juejin",
-      "_site": "NewsNow",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T07:48:39.416000Z"
-    },
-    {
-      "title": "自持 Agent 快速接入外部协作，Agent 的纳管实践",
-      "title_zh": "自持 Agent 快速接入外部协作，Agent 的纳管实践",
-      "url": "https://juejin.cn/post/7717844350726619176",
-      "source": "juejin",
-      "_site": "NewsNow",
-      "tier": 5,
-      "ai": false,
-      "ts": "2026-12-14T07:48:39.416000Z"
-    },
-    {
-      "title": "AI Agent 开发者调研报告（2026年11月）",
-      "title_zh": "AI Agent 开发者调研报告（2026年11月）",
-      "url": "https://juejin.cn/post/7717844350726471720",
-      "source": "juejin",
-      "_site": "NewsNow",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T07:48:39.416000Z"
-    },
-    {
-      "title": "Dario Amodei tells 60 Minutes ‘we don’t know how’ AI models work",
-      "title_zh": "Dario Amodei tells 60 Minutes ‘we don’t know how’ AI models work",
-      "url": "https://thenextweb.com/news/dario-amodei-60-minutes-dont-know-how-ai-speed-limit",
-      "source": "The Next Web",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T08:45:40Z"
-    },
-    {
-      "title": "AI is booming — and it's crushing the rest of the economy",
-      "title_zh": "AI is booming — and it's crushing the rest of the economy",
-      "url": "https://www.businessinsider.com/ai-boom-crushing-us-economy-money-jobs-2026-12",
-      "source": "Business Insider",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T09:27:01Z"
-    },
-    {
-      "title": "After Anthropic went public, interest in OpenAI secondary shares has cratered",
-      "title_zh": "After Anthropic went public, interest in OpenAI secondary shares has cratered",
-      "url": "https://www.businessinsider.com/after-anthropic-ipo-interest-in-openai-secondary-shares-cratered-2026-12",
-      "source": "Business Insider",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T10:00:01Z"
-    },
-    {
-      "title": "I gave Antigravity my local research folder; it outperformed Gemini",
-      "title_zh": "I gave Antigravity my local research folder; it outperformed Gemini",
-      "url": "https://www.androidpolice.com/antigravity-outperformed-gemini-on-research",
-      "source": "Android Police",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T11:00:10Z"
-    },
-    {
-      "title": "UK takes over G20 presidency this week with AI rules at the top",
-      "title_zh": "UK takes over G20 presidency this week with AI rules at the top",
-      "url": "https://thenextweb.com/news/uk-g20-presidency-ai-rules-manchester-compact",
-      "source": "The Next Web",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T11:04:14Z"
-    },
-    {
-      "title": "Industrial AI startups like Squint are deploying video and sensor-driven tools to capture undocumented \"tribal knowledge\" from aging manufacturing workforces (John Keilman/Wall Street Journal)",
-      "title_zh": "Industrial AI startups like Squint are deploying video and sensor-driven tools to capture undocumented \"tribal knowledge\" from aging manufacturing workforces (John Keilman/Wall Street Journal)",
-      "url": "https://www.techmeme.com/261214/p14",
-      "source": "Techmeme",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T11:05:04Z"
-    },
-    {
-      "title": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
-      "title_zh": "AI Hulud：针对 AI 智能体的实时恶意活动正在蔓延",
-      "url": "https://www.air.security/blog-posts/ai-hulud",
-      "source": "www.air.security",
-      "_site": "Buzzing",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T11:18:44.624000Z"
-    },
-    {
-      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-      "title_zh": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you",
+      "title": "Litter-Robot Promo Codes: Up to $150 Off",
+      "title_zh": "Litter-Robot Promo Codes: Up to $150 Off",
+      "url": "https://www.wired.com/story/litter-robot-promo-code",
       "source": "Wired",
-      "_site": "TechURLs",
-      "tier": 5,
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-14T11:30:00Z"
+      "ts": "2026-12-15T06:00:00Z"
     },
     {
-      "title": "An AI agent revealed one man’s hidden affair. What could it find on you?",
-      "title_zh": "An AI agent revealed one man’s hidden affair. What could it find on you?",
-      "url": "https://www.vox.com/future-perfect/514210/ai-agents-mass-profiling-surveillance-private-investigators",
-      "source": "Recode",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "AI广告开始退烧？可口可乐换回真人，降本神器不灵了？",
+      "title_zh": "AI广告开始退烧？可口可乐换回真人，降本神器不灵了？",
+      "url": "https://www.huxiu.com/article/4913257.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-14T11:30:00Z"
+      "ts": "2026-12-15T06:00:00Z"
     },
     {
-      "title": "A UN panel publishes a report detailing 10 risk areas of AI for children, including sexual exploitation and privacy violations, to help guide safety regulations (Cecilia Kang/New York Times)",
-      "title_zh": "A UN panel publishes a report detailing 10 risk areas of AI for children, including sexual exploitation and privacy violations, to help guide safety regulations (Cecilia Kang/New York Times)",
-      "url": "https://www.techmeme.com/261214/p16",
-      "source": "Techmeme",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "硅谷最贵恐怖故事：人类越危险，Anthropic越值钱",
+      "title_zh": "硅谷最贵恐怖故事：人类越危险，Anthropic越值钱",
+      "url": "https://www.huxiu.com/article/4913633.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-14T11:35:03Z"
+      "ts": "2026-12-15T06:17:21Z"
     },
     {
-      "title": "Ugh, Fine, Let's Talk About AI",
-      "title_zh": "Ugh, Fine, Let's Talk About AI",
-      "url": "https://buttondown.com/edyong209/archive/the-eds-up-ugh-fine-let-s-talk-about-ai",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
+      "title": "DeepSeek用华为卡，摆脱英伟达依赖",
+      "title_zh": "DeepSeek用华为卡，摆脱英伟达依赖",
+      "url": "https://www.huxiu.com/article/4913567.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-14T11:40:43Z"
+      "ts": "2026-12-15T06:21:40Z"
     },
     {
-      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-      "title_zh": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store",
+      "title": "我的大模型朋友开始往具身投简历了",
+      "title_zh": "我的大模型朋友开始往具身投简历了",
+      "url": "https://www.huxiu.com/article/4913627.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T06:32:37Z"
+    },
+    {
+      "title": "Apple Watch，苹果第一个被抵制的AI硬件",
+      "title_zh": "Apple Watch，苹果第一个被抵制的AI硬件",
+      "url": "https://www.huxiu.com/article/4913645.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T07:10:49Z"
+    },
+    {
+      "title": "G20之美国观察｜密歇根的G20之问：AI热潮下的制造业回流，谁在为资源与成本买单？",
+      "title_zh": "G20之美国观察｜密歇根的G20之问：AI热潮下的制造业回流，谁在为资源与成本买单？",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34701786",
+      "source": "澎湃新闻",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T07:45:28Z"
+    },
+    {
+      "title": "G20 summit opens with leaders split on AI governance, trade and Ukraine - AP News",
+      "title_zh": "G20 summit opens with leaders split on AI governance, trade and Ukraine - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUkV6QVI0N1hVaVhGeGE3dlFtTjF1TVZUZjNobDNSWGsxVm5DeUNyWC0wMGJhOXhHZ3ZzcFI0TEZYTXVFY0k1QmFrYUoxWTd0dFRiczM1ekVjQld4eUFfNUs3YTZZUE5Db0pFUmdQRzh2SHBmMjdHZ2Vaa3FrSEg1S2paZExkbnBoR3FOZnBfbm1nMGFGbFBBbFNrQjdFNkw0bUE?oc=5",
+      "source": "AP World News",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T07:59:00Z"
+    },
+    {
+      "title": "Trump will press G20 leaders for more energy production and make a brighter pitch for AI - AP News",
+      "title_zh": "Trump will press G20 leaders for more energy production and make a brighter pitch for AI - AP News",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2ttQ1Q5RUNQOWI0cXRXcXh6RURzY19zSTlNLVpBVmdRUV9wSmZleW5Sc1BsR1ZMQUphZmVYMVd6RWFpOEFRRHMzNnBGczZhTlFxWHdaVFZuaWctZUpEMjJKaWpXYjRjeFFwbm9Jejl5Rm44OFhQOUl0LUh2ZERKMS1pMTg1c2RJSk1pM2ZyaHNvNFl4?oc=5",
+      "source": "AP World News",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T08:02:00Z"
+    },
+    {
+      "title": "多个英语词典年度词折射AI焦虑",
+      "title_zh": "多个英语词典年度词折射AI焦虑",
+      "url": "http://www.news.cn/20261215/3d690d07230244f28c4ef2a8e739dc65/c.html",
+      "source": "新华网 / 新华社新闻",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T08:29:34Z"
+    },
+    {
+      "title": "谷歌推出Gemini AI代理 可处理电邮与代办事务",
+      "title_zh": "谷歌推出Gemini AI代理 可处理电邮与代办事务",
+      "url": "https://www.zaobao.com.sg/news/world/story20261215-10155177",
+      "source": "联合早报-国际",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T08:47:12Z"
+    },
+    {
+      "title": "十年内治愈癌症？AI制药生成分子时间缩至原来三分之一，临床成功率或仍有待验证",
+      "title_zh": "十年内治愈癌症？AI制药生成分子时间缩至原来三分之一，临床成功率或仍有待验证",
+      "url": "https://www.huxiu.com/article/4913680.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T08:53:04Z"
+    },
+    {
+      "title": "动动嘴就能让AI操作电脑！OpenAI上线新工具，比GPT快26倍，但更烧额度",
+      "title_zh": "动动嘴就能让AI操作电脑！OpenAI上线新工具，比GPT快26倍，但更烧额度",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34703923",
+      "source": "澎湃新闻",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T08:54:36Z"
+    },
+    {
+      "title": "Live: G20 summit enters final day with AI and Trump-Xi talks in focus",
+      "title_zh": "Live: G20 summit enters final day with AI and Trump-Xi talks in focus",
+      "url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus",
+      "source": "France24 English",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T08:57:31Z"
+    },
+    {
+      "title": "GPT6.3之后，机器人大脑公司还值那么多钱吗？",
+      "title_zh": "GPT6.3之后，机器人大脑公司还值那么多钱吗？",
+      "url": "https://www.huxiu.com/article/4913682.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T08:59:40Z"
+    },
+    {
+      "title": "AI时代，品牌也必须开源",
+      "title_zh": "AI时代，品牌也必须开源",
+      "url": "https://www.huxiu.com/article/4913690.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T09:11:03Z"
+    },
+    {
+      "title": "密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
+      "title_zh": "密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
+      "url": "https://www.huxiu.com/article/4913698.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T09:19:45Z"
+    },
+    {
+      "title": "不卷1v1“恋陪”，AI世界模拟器冲上日本分类榜第9，月流水50万美元",
+      "title_zh": "不卷1v1“恋陪”，AI世界模拟器冲上日本分类榜第9，月流水50万美元",
+      "url": "https://www.huxiu.com/article/4913703.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T09:30:48Z"
+    },
+    {
+      "title": "A Real-World Test of Agents: Almost a Total Rout",
+      "title_zh": "A Real-World Test of Agents: Almost a Total Rout",
+      "url": "https://www.tmtpost.com/8241527.html",
+      "source": "钛媒体 TMTPost",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": false,
+      "ts": "2026-12-15T09:40:12Z"
+    },
+    {
+      "title": "AI 说替你干活，可它既挑活，也不见得真提效",
+      "title_zh": "AI 说替你干活，可它既挑活，也不见得真提效",
+      "url": "https://www.huxiu.com/article/4913700.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T09:40:38Z"
+    },
+    {
+      "title": "GPT6.3之后，机器人大脑公司还值那么多钱吗？",
+      "title_zh": "GPT6.3之后，机器人大脑公司还值那么多钱吗？",
+      "url": "https://www.tmtpost.com/8241462.html",
+      "source": "钛媒体 TMTPost",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T09:46:42Z"
+    },
+    {
+      "title": "密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
+      "title_zh": "密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
+      "url": "https://www.tmtpost.com/8241411.html",
+      "source": "钛媒体 TMTPost",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T09:58:38Z"
+    },
+    {
+      "title": "历时一年半的跨界重组终止，华升股份放弃6.6亿元算力并购",
+      "title_zh": "历时一年半的跨界重组终止，华升股份放弃6.6亿元算力并购",
+      "url": "https://www.tmtpost.com/8241541.html",
+      "source": "钛媒体 TMTPost",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-15T09:58:42Z"
+    },
+    {
+      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+      "title_zh": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down",
       "source": "Wired",
-      "_site": "TechURLs",
-      "tier": 5,
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-14T12:00:00Z"
+      "ts": "2026-12-15T10:00:00Z"
     },
     {
-      "title": "Frustrated by federal inaction, US state lawmakers passed 181 AI laws across 40 states in 2026, defying Trump's threats and overcoming heavy Big Tech lobbying (Financial Times)",
-      "title_zh": "Frustrated by federal inaction, US state lawmakers passed 181 AI laws across 40 states in 2026, defying Trump's threats and overcoming heavy Big Tech lobbying (Financial Times)",
-      "url": "https://www.techmeme.com/261214/p18",
-      "source": "Techmeme",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "最热门的AI超创赛道，劝你先别碰",
+      "title_zh": "最热门的AI超创赛道，劝你先别碰",
+      "url": "https://www.tmtpost.com/8241614.html",
+      "source": "钛媒体 TMTPost",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-14T12:00:49Z"
+      "ts": "2026-12-15T10:06:07Z"
     },
     {
-      "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "title_zh": "AI vultures devour remains of bankrupt companies and feast on employee data",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
-      "source": "Ars Technica",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "当AI开始冲击密码安全：风波背后的事实、误读与悬念",
+      "title_zh": "当AI开始冲击密码安全：风波背后的事实、误读与悬念",
+      "url": "https://www.huxiu.com/article/4913701.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-14T12:00:59Z"
+      "ts": "2026-12-15T10:13:05Z"
     },
     {
-      "title": "DeepSeek-v4.1-Flash-1214 weights are out",
-      "title_zh": "DeepSeek-v4.1-Flash-1214 weights are out",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
+      "title": "从B站到无限谷，蔡懋想把AI男友做成Personal Agent",
+      "title_zh": "从B站到无限谷，蔡懋想把AI男友做成Personal Agent",
+      "url": "https://www.tmtpost.com/8239983.html",
+      "source": "钛媒体 TMTPost",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-14T12:06:02Z"
+      "ts": "2026-12-15T10:16:27Z"
     },
     {
-      "title": "Unsealed court docs detail Meta's Project Vellum, an industrial-scale operation to buy physical books, cut off their spines, and scan the text to train its AI (Hassan Ali Kanu/Politico)",
-      "title_zh": "Unsealed court docs detail Meta's Project Vellum, an industrial-scale operation to buy physical books, cut off their spines, and scan the text to train its AI (Hassan Ali Kanu/Politico)",
-      "url": "https://www.techmeme.com/261214/p19",
-      "source": "Techmeme",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "豆包手机智能体今晚下线，先行者的试错换来了什么？",
+      "title_zh": "豆包手机智能体今晚下线，先行者的试错换来了什么？",
+      "url": "https://www.tmtpost.com/8239965.html",
+      "source": "钛媒体 TMTPost",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-14T12:15:01Z"
+      "ts": "2026-12-15T10:16:30Z"
     },
     {
-      "title": "Apple CEO John Ternus Says He Uses Siri AI Many Times Daily, Rejects 'Passive' AI Label",
-      "title_zh": "Apple CEO John Ternus Says He Uses Siri AI Many Times Daily, Rejects 'Passive' AI Label",
-      "url": "https://www.macrumors.com/2026/12/14/apple-john-ternus-uses-siri-rejects-passive-label",
-      "source": "Mac Rumors",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "AI技术加微软漏洞 美国至少80政府机构遭遇网攻",
+      "title_zh": "AI技术加微软漏洞 美国至少80政府机构遭遇网攻",
+      "url": "https://www.zaobao.com.sg/news/world/story20261215-10158843",
+      "source": "联合早报-国际",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-14T12:15:05Z"
+      "ts": "2026-12-15T10:23:40Z"
     },
     {
-      "title": "AI Is Not Intelligent",
-      "title_zh": "AI Is Not Intelligent",
-      "url": "https://firstthings.com/ai-is-not-intelligent",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
+      "title": "Anthropic研究院：AI 没有带来大规模裁员，只是不再招聘了，创业和投资公式换了",
+      "title_zh": "Anthropic研究院：AI 没有带来大规模裁员，只是不再招聘了，创业和投资公式换了",
+      "url": "https://www.huxiu.com/article/4913735.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-14T12:19:32Z"
+      "ts": "2026-12-15T10:43:43Z"
     },
     {
-      "title": "AI Is Not Intelligent",
-      "title_zh": "AI Is Not Intelligent",
-      "url": "https://firstthings.com/ai-is-not-intelligent",
-      "source": "Hacker News",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "AI支付火了，稳定币龙头Circle只喝到了汤？",
+      "title_zh": "AI支付火了，稳定币龙头Circle只喝到了汤？",
+      "url": "https://www.huxiu.com/article/4913747.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-14T12:19:32Z"
+      "ts": "2026-12-15T11:09:25Z"
     },
     {
-      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "title_zh": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
+      "title": "AI时代，事业部制还成立吗？",
+      "title_zh": "AI时代，事业部制还成立吗？",
+      "url": "https://www.huxiu.com/article/4913755.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-14T12:20:10Z"
+      "ts": "2026-12-15T11:49:25Z"
     },
     {
-      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "title_zh": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "url": "https://news.ycombinator.com/item?id=50888828",
-      "source": "hackernews",
-      "_site": "NewsNow",
-      "tier": 5,
+      "title": "支撑AI扩张的钱，没那么好拿了",
+      "title_zh": "支撑AI扩张的钱，没那么好拿了",
+      "url": "https://www.huxiu.com/article/4913757.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-14T12:20:10Z"
+      "ts": "2026-12-15T11:52:42Z"
     },
     {
-      "title": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "title_zh": "Radio ga ga replaces screens with analog dials and e-ink display for AI audio",
-      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio",
-      "source": "Hacker News",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "In 2026, AI entertainment was still too sloppy for its own good",
+      "title_zh": "In 2026, AI entertainment was still too sloppy for its own good",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "source": "The Verge",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-14T12:20:10Z"
+      "ts": "2026-12-15T12:00:00Z"
     },
     {
-      "title": "Apple CEO John Ternus hit back at endless Siri criticism and claims it's behind in the AI race",
-      "title_zh": "Apple CEO John Ternus hit back at endless Siri criticism and claims it's behind in the AI race",
-      "url": "https://www.businessinsider.com/apple-ceo-siri-criticism-ai-john-ternus-chatgpt-claude-2026-12",
-      "source": "Business Insider",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "溢价753%收购慧科高新70%股权，天承科技豪赌AI PCB电镀添加剂｜并购一线",
+      "title_zh": "溢价753%收购慧科高新70%股权，天承科技豪赌AI PCB电镀添加剂｜并购一线",
+      "url": "https://www.tmtpost.com/8241782.html",
+      "source": "钛媒体 TMTPost",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-14T12:24:31Z"
+      "ts": "2026-12-15T12:22:11Z"
     },
     {
-      "title": "AI helps crack the code for 40-year-old Russian military radio station",
-      "title_zh": "AI helps crack the code for 40-year-old Russian military radio station",
-      "url": "https://www.techradar.com/ai-platforms-assistants/ai-helps-to-crack-russias-uvb-76-doomsday-radio-codebook-rebuilt-using-3-759-messages-recorded-by-radio-hobbyists-and-1986-soviet-manual",
-      "source": "TechRadar",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "title_zh": "Claude now lets you create widgets on iOS and Android",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
+      "source": "TechCrunch",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-14T12:29:01Z"
+      "ts": "2026-12-15T12:24:20Z"
     },
     {
-      "title": "Anthropic CEO Dario Amodei Says 'We Don't Know How' AI Models Work, But Believes It's Safer Than Predicted",
-      "title_zh": "Anthropic CEO Dario Amodei Says 'We Don't Know How' AI Models Work, But Believes It's Safer Than Predicted",
-      "url": "https://slashdot.org/story/26/12/14/0657203/anthropic-ceo-dario-amodei-says-we-dont-know-how-ai-models-work-but-believes-its-safer-than-predicted",
-      "source": "Slashdot",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "title_zh": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct",
+      "source": "TechCrunch",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-14T12:34:00Z"
-    },
-    {
-      "title": "Apple Reportedly Planning Major AI Server Upgrade in 2027",
-      "title_zh": "Apple Reportedly Planning Major AI Server Upgrade in 2027",
-      "url": "https://www.macrumors.com/2026/12/14/apple-planning-ai-server-upgrade",
-      "source": "Mac Rumors",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T12:35:39Z"
-    },
-    {
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "title_zh": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T12:40:17Z"
-    },
-    {
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "title_zh": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://news.ycombinator.com/item?id=50889013",
-      "source": "hackernews",
-      "_site": "NewsNow",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T12:40:17Z"
-    },
-    {
-      "title": "DeepSeek-v4.1-Flash-1214",
-      "title_zh": "DeepSeek-v4.1-Flash-1214",
-      "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "source": "Hacker News",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T12:40:17Z"
+      "ts": "2026-12-15T12:41:58Z"
     },
     {
       "title": "LG shows off its 'robot face' for humanoids ahead of CES 2027",
@@ -1844,6 +1494,16 @@
       "ts": "2026-12-14T13:32:39Z"
     },
     {
+      "title": "AI Graduated College for Me",
+      "title_zh": "AI Graduated College for Me",
+      "url": "https://www.nytimes.com/interactive/2026/12/14/opinion/ai-college-education.html",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-14T13:55:14Z"
+    },
+    {
       "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models (Interconnects AI)",
       "title_zh": "DeepSeek releases DeepSeek-V4.1-Flash-1214, an MIT-licensed 550B MoE model that shows rapid benchmark gains in coding and RSI tasks compared to frontier models (Interconnects AI)",
       "url": "https://www.techmeme.com/261214/p22",
@@ -1856,9 +1516,9 @@
     {
       "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
       "title_zh": "DeepSeek v4.1 Flash 1214 after an hour of use",
-      "url": "https://news.ycombinator.com/item?id=50890044",
-      "source": "hackernews",
-      "_site": "NewsNow",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
       "tier": 5,
       "ai": true,
       "ts": "2026-12-14T13:59:18Z"
@@ -1866,9 +1526,9 @@
     {
       "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
       "title_zh": "DeepSeek v4.1 Flash 1214 after an hour of use",
-      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
+      "url": "https://news.ycombinator.com/item?id=50890044",
+      "source": "hackernews",
+      "_site": "NewsNow",
       "tier": 5,
       "ai": true,
       "ts": "2026-12-14T13:59:18Z"
@@ -2114,29 +1774,9 @@
       "ts": "2026-12-14T15:48:39.623000Z"
     },
     {
-      "title": "Durable Runtime 深度解读：Agent 的持久执行层，如何让长任务扛住断线与崩溃",
-      "title_zh": "Durable Runtime 深度解读：Agent 的持久执行层，如何让长任务扛住断线与崩溃",
-      "url": "https://juejin.cn/post/7717879609461014591",
-      "source": "juejin",
-      "_site": "NewsNow",
-      "tier": 5,
-      "ai": false,
-      "ts": "2026-12-14T15:48:39.623000Z"
-    },
-    {
       "title": "Trae / Codex / WorkBuddy 时代，程序员的核心价值是什么",
       "title_zh": "Trae / Codex / WorkBuddy 时代，程序员的核心价值是什么",
       "url": "https://juejin.cn/post/7717965628796616723",
-      "source": "juejin",
-      "_site": "NewsNow",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T15:48:39.623000Z"
-    },
-    {
-      "title": "我给自己的 AI 办公台做了个减法：零后端、零登录，Key 只进系统密钥箱",
-      "title_zh": "我给自己的 AI 办公台做了个减法：零后端、零登录，Key 只进系统密钥箱",
-      "url": "https://juejin.cn/post/7717970112086999049",
       "source": "juejin",
       "_site": "NewsNow",
       "tier": 5,
@@ -2174,16 +1814,6 @@
       "ts": "2026-12-14T15:48:39.623000Z"
     },
     {
-      "title": "Python算账：AI成本差4.3倍，24小时更贵",
-      "title_zh": "Python算账：AI成本差4.3倍，24小时更贵",
-      "url": "https://juejin.cn/post/7717885604923637779",
-      "source": "juejin",
-      "_site": "NewsNow",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-14T15:48:39.623000Z"
-    },
-    {
       "title": "Qwen4-35B-A3B 和 Qwen3.6 比，到底改了哪四处？",
       "title_zh": "Qwen4-35B-A3B 和 Qwen3.6 比，到底改了哪四处？",
       "url": "https://juejin.cn/post/7718270425839812618",
@@ -2191,6 +1821,36 @@
       "_site": "NewsNow",
       "tier": 5,
       "ai": false,
+      "ts": "2026-12-14T15:48:39.623000Z"
+    },
+    {
+      "title": "Durable Runtime 深度解读：Agent 的持久执行层，如何让长任务扛住断线与崩溃",
+      "title_zh": "Durable Runtime 深度解读：Agent 的持久执行层，如何让长任务扛住断线与崩溃",
+      "url": "https://juejin.cn/post/7717879609461014591",
+      "source": "juejin",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": false,
+      "ts": "2026-12-14T15:48:39.623000Z"
+    },
+    {
+      "title": "我给自己的 AI 办公台做了个减法：零后端、零登录，Key 只进系统密钥箱",
+      "title_zh": "我给自己的 AI 办公台做了个减法：零后端、零登录，Key 只进系统密钥箱",
+      "url": "https://juejin.cn/post/7717970112086999049",
+      "source": "juejin",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-14T15:48:39.623000Z"
+    },
+    {
+      "title": "Python算账：AI成本差4.3倍，24小时更贵",
+      "title_zh": "Python算账：AI成本差4.3倍，24小时更贵",
+      "url": "https://juejin.cn/post/7717885604923637779",
+      "source": "juejin",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
       "ts": "2026-12-14T15:48:39.623000Z"
     },
     {
@@ -2427,8 +2087,8 @@
       "title": "3M open-weight models, and what's inside one",
       "title_zh": "3M open-weight models, and what's inside one",
       "url": "https://ngrok.com/blog/open-weight-models",
-      "source": "Hacker News",
-      "_site": "TechURLs",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
       "tier": 5,
       "ai": true,
       "ts": "2026-12-14T17:23:32Z"
@@ -2437,8 +2097,8 @@
       "title": "3M open-weight models, and what's inside one",
       "title_zh": "3M open-weight models, and what's inside one",
       "url": "https://ngrok.com/blog/open-weight-models",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
+      "source": "Hacker News",
+      "_site": "TechURLs",
       "tier": 5,
       "ai": true,
       "ts": "2026-12-14T17:23:32Z"
@@ -2627,8 +2287,8 @@
       "title": "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%",
       "title_zh": "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%",
       "url": "https://jobs.mobiusengine.ai/research/manager-jobs",
-      "source": "Hacker News",
-      "_site": "TechURLs",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
       "tier": 5,
       "ai": true,
       "ts": "2026-12-14T18:43:02Z"
@@ -2637,8 +2297,8 @@
       "title": "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%",
       "title_zh": "Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%",
       "url": "https://jobs.mobiusengine.ai/research/manager-jobs",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
+      "source": "Hacker News",
+      "_site": "TechURLs",
       "tier": 5,
       "ai": true,
       "ts": "2026-12-14T18:43:02Z"
@@ -2962,6 +2622,16 @@
       "tier": 5,
       "ai": true,
       "ts": "2026-12-14T21:22:58Z"
+    },
+    {
+      "title": "Cloudflare Announces $8.6B Agreement with Leading AI Company",
+      "title_zh": "Cloudflare Announces $8.6B Agreement with Leading AI Company",
+      "url": "https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-14T21:31:50Z"
     },
     {
       "title": "Gemini for iPhone Gets an Agent That Shops, Calls Businesses, and More",
@@ -3324,6 +2994,16 @@
       "ts": "2026-12-15T02:46:31.574000Z"
     },
     {
+      "title": "Make your own phone widgets with Claude",
+      "title_zh": "Make your own phone widgets with Claude",
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T03:05:37Z"
+    },
+    {
       "title": "Xboxs AI mod suspended GTA 6 players after they unlocked an achievement",
       "title_zh": "Xboxs AI mod suspended GTA 6 players after they unlocked an achievement",
       "url": "https://mashable.com/entertainment/gta-6-xbox-ban-achievement",
@@ -3422,6 +3102,426 @@
       "tier": 5,
       "ai": true,
       "ts": "2026-12-15T05:31:27.048000Z"
+    },
+    {
+      "title": "Cloudflare’s CEO says banks are facing ‘Y2K every single day’ as AI uncovers security flaws",
+      "title_zh": "Cloudflare’s CEO says banks are facing ‘Y2K every single day’ as AI uncovers security flaws",
+      "url": "https://www.businessinsider.com/cloudflare-ceo-matthew-prince-banks-y2k-cybersecurity-ai-safety-2026-12",
+      "source": "Business Insider",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T06:29:44Z"
+    },
+    {
+      "title": "OpenAI pledges to help Australia fight cyberattacks, offering its most advanced security models, and reviewing hackers' use of models from OpenAI and other labs (Gabrielle Ng/Bloomberg)",
+      "title_zh": "OpenAI pledges to help Australia fight cyberattacks, offering its most advanced security models, and reviewing hackers' use of models from OpenAI and other labs (Gabrielle Ng/Bloomberg)",
+      "url": "https://www.techmeme.com/261215/p6",
+      "source": "Techmeme",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T06:35:05Z"
+    },
+    {
+      "title": "A Chinese CEO dropped his ‘magic’ formula for getting people hooked on AI microdramas",
+      "title_zh": "A Chinese CEO dropped his ‘magic’ formula for getting people hooked on AI microdramas",
+      "url": "https://www.businessinsider.com/chinese-ceo-kunlun-tech-fang-han-formula-hooked-microdramas-2026-12",
+      "source": "Business Insider",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T06:50:27Z"
+    },
+    {
+      "title": "特朗普的强人朋友习近平和普京拒绝在G20峰会上采用他为AI起的新名称 - The Independent",
+      "title_zh": "特朗普的强人朋友习近平和普京拒绝在G20峰会上采用他为AI起的新名称 - The Independent",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS0QyMzJZOVU1Y0Mzd3RoQlpBY0RXOEprZXRFQkVocEVWMFNqQUVrWk5JWEZQSkZURjlpbXFYa0k5LWppSl9vaUVRUmZ3OXZfeVBsQWgtdE9TclNxS3NFazZOSlJzajk2RHUzbjBnMmV2ODBnS1FHMm5NZUQtS29IYXJOWFlRd3NoN2tHZFA3eW5mV0tRc3pVZkR4cUU4Y0ktcE94anhJVmlyYnJaSFAwVGhXZl9KVjQ?oc=5",
+      "source": "news.google.com",
+      "_site": "Buzzing",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T07:02:01.728000Z"
+    },
+    {
+      "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
+      "title_zh": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
+      "url": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T07:26:51Z"
+    },
+    {
+      "title": "OpenAI taps Chinese ad agencies like BlueMedia, Meetsocial, and Tec-Do, which place ads for Chinese companies abroad, to boost revenue ahead of its 2027 IPO (Newley Purnell/Bloomberg)",
+      "title_zh": "OpenAI taps Chinese ad agencies like BlueMedia, Meetsocial, and Tec-Do, which place ads for Chinese companies abroad, to boost revenue ahead of its 2027 IPO (Newley Purnell/Bloomberg)",
+      "url": "https://www.techmeme.com/261215/p7",
+      "source": "Techmeme",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T07:30:02Z"
+    },
+    {
+      "title": "LLM 内存计算器",
+      "title_zh": "LLM 内存计算器",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator",
+      "source": "sebastianraschka.com",
+      "_site": "Buzzing",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T07:49:20.384000Z"
+    },
+    {
+      "title": "Dangerous AI incident could be weeks aways, warns PM",
+      "title_zh": "Dangerous AI incident could be weeks aways, warns PM",
+      "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T07:53:54Z"
+    },
+    {
+      "title": "Gulf states face new US rule on remote access to AI chips as G20 meets",
+      "title_zh": "Gulf states face new US rule on remote access to AI chips as G20 meets",
+      "url": "https://thenextweb.com/news/us-remote-access-chip-rule-gulf-g20",
+      "source": "The Next Web",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T08:17:55Z"
+    },
+    {
+      "title": "对 Alpöge–Anonymous–Claude Lean 证明的验证",
+      "title_zh": "对 Alpöge–Anonymous–Claude Lean 证明的验证",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "source": "math.mit.edu",
+      "_site": "Buzzing",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T08:37:37.381000Z"
+    },
+    {
+      "title": "OpenAI reportedly offers Australia its security models after cyberattacks",
+      "title_zh": "OpenAI reportedly offers Australia its security models after cyberattacks",
+      "url": "https://thenextweb.com/news/openai-australia-cyberattacks-security-models",
+      "source": "The Next Web",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T08:51:08Z"
+    },
+    {
+      "title": "A comparison of Meta's Muse Ember 1.1 and Claude Haiku 5.5: Ember is not smarter than Haiku, but greater patience makes it more thorough at 20% of the cost (Jessica Wachtel/The New Stack)",
+      "title_zh": "A comparison of Meta's Muse Ember 1.1 and Claude Haiku 5.5: Ember is not smarter than Haiku, but greater patience makes it more thorough at 20% of the cost (Jessica Wachtel/The New Stack)",
+      "url": "https://www.techmeme.com/261215/p9",
+      "source": "Techmeme",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T09:05:03Z"
+    },
+    {
+      "title": "Anthropic signs 15-year lease on A$1.1bn Sydney data centre",
+      "title_zh": "Anthropic signs 15-year lease on A$1.1bn Sydney data centre",
+      "url": "https://thenextweb.com/news/anthropic-sydney-data-centre-lease-macquarie",
+      "source": "The Next Web",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T09:18:49Z"
+    },
+    {
+      "title": "Nvidia reportedly stops shipments of US-compliant AI chips to China",
+      "title_zh": "Nvidia reportedly stops shipments of US-compliant AI chips to China",
+      "url": "https://thenextweb.com/news/nvidia-stops-china-ai-chip-shipments",
+      "source": "The Next Web",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T09:25:36Z"
+    },
+    {
+      "title": "Why the next competitive advantage in AI won’t come from larger models",
+      "title_zh": "Why the next competitive advantage in AI won’t come from larger models",
+      "url": "https://www.techradar.com/pro/why-the-next-competitive-advantage-in-ai-wont-come-from-larger-models",
+      "source": "TechRadar",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T09:49:24Z"
+    },
+    {
+      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+      "title_zh": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down",
+      "source": "Wired",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T10:00:00Z"
+    },
+    {
+      "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+      "title_zh": "Karan Johar on ending 'Koffee', single parenting and AI",
+      "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T10:00:20Z"
+    },
+    {
+      "title": "播客：以色列10月7日调查、G20、AI黑客攻击美国机构（更新） - Reuters",
+      "title_zh": "播客：以色列10月7日调查、G20、AI黑客攻击美国机构（更新） - Reuters",
+      "url": "https://www.reuters.com/podcasts/g20-china-quake-serbia-blast-probe-israels-new-government-2026-12-14",
+      "source": "www.reuters.com",
+      "_site": "Buzzing",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T10:12:43.838000Z"
+    },
+    {
+      "title": "Florida subpoenas Meta over its Muse AI agent’s access to personal data",
+      "title_zh": "Florida subpoenas Meta over its Muse AI agent’s access to personal data",
+      "url": "https://thenextweb.com/news/florida-meta-muse-privacy-subpoena",
+      "source": "The Next Web",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T10:41:02Z"
+    },
+    {
+      "title": "Oracle says it completed a data center for OpenAI in Abilene, Texas, ahead of schedule; other OpenAI projects in New Mexico and Wisconsin are severely delayed (Rafe Rosner-Uddin/Financial Times)",
+      "title_zh": "Oracle says it completed a data center for OpenAI in Abilene, Texas, ahead of schedule; other OpenAI projects in New Mexico and Wisconsin are severely delayed (Rafe Rosner-Uddin/Financial Times)",
+      "url": "https://www.techmeme.com/261215/p11",
+      "source": "Techmeme",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T10:50:00Z"
+    },
+    {
+      "title": "Scammers bypassed X’s ad checks again with Laura Kuenssberg AI deepfakes and a fake Guardian article — and an independent bookstore was bizarrely caught in the crossfire",
+      "title_zh": "Scammers bypassed X’s ad checks again with Laura Kuenssberg AI deepfakes and a fake Guardian article — and an independent bookstore was bizarrely caught in the crossfire",
+      "url": "https://www.techradar.com/computing/computing-security/scammers-bypassed-xs-ad-checks-again-with-laura-kuenssberg-ai-deepfake",
+      "source": "TechRadar",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T10:56:31Z"
+    },
+    {
+      "title": "I ditched Gboard for an offline AI dictation app; I'm typing less than ever",
+      "title_zh": "I ditched Gboard for an offline AI dictation app; I'm typing less than ever",
+      "url": "https://www.androidpolice.com/i-ditched-gboard-for-offline-ai-dictation-app-im-typing-less-than-ever",
+      "source": "Android Police",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T11:00:10Z"
+    },
+    {
+      "title": "Building the factory floor for AI agents",
+      "title_zh": "Building the factory floor for AI agents",
+      "url": "https://www.techradar.com/pro/building-the-factory-floor-for-ai-agents",
+      "source": "TechRadar",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T11:02:24Z"
+    },
+    {
+      "title": "Apple delays two of the Apple Watch’s most intriguing AI features",
+      "title_zh": "Apple delays two of the Apple Watch’s most intriguing AI features",
+      "url": "https://www.techradar.com/ai-platforms-assistants/apple-intelligence/apple-delays-two-of-the-apple-watchs-most-intriguing-ai-features-siri-recap-and-live-rewind-will-stay-in-beta-for-now",
+      "source": "TechRadar",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T11:03:40Z"
+    },
+    {
+      "title": "Mistral raises €229M in state-backed debt for AI compute near Paris",
+      "title_zh": "Mistral raises €229M in state-backed debt for AI compute near Paris",
+      "url": "https://thenextweb.com/news/mistral-229m-les-ulis-compute-financing",
+      "source": "The Next Web",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T11:06:57Z"
+    },
+    {
+      "title": "Nvidia gives Amazon up to a year to pay for AI chips, FT reports",
+      "title_zh": "Nvidia gives Amazon up to a year to pay for AI chips, FT reports",
+      "url": "https://thenextweb.com/news/nvidia-amazon-year-payment-terms",
+      "source": "The Next Web",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T11:12:53Z"
+    },
+    {
+      "title": "OpenAI warns that delegating decisions to increasingly capable AI models risks eroding human judgment and agency; preserving human comprehension is paramount (Kai Chen/OpenAI)",
+      "title_zh": "OpenAI warns that delegating decisions to increasingly capable AI models risks eroding human judgment and agency; preserving human comprehension is paramount (Kai Chen/OpenAI)",
+      "url": "https://www.techmeme.com/261215/p15",
+      "source": "Techmeme",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T11:40:01Z"
+    },
+    {
+      "title": "The deadline for the EU AI Act has been extended. That’s no excuse to pause compliance",
+      "title_zh": "The deadline for the EU AI Act has been extended. That’s no excuse to pause compliance",
+      "url": "https://www.techradar.com/pro/the-deadline-for-the-eu-ai-act-has-been-extended-thats-no-excuse-to-pause-compliance",
+      "source": "TechRadar",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T11:58:55Z"
+    },
+    {
+      "title": "Gemini paints my photos for my Samsung Frame, so I skipped the Art Store subscription",
+      "title_zh": "Gemini paints my photos for my Samsung Frame, so I skipped the Art Store subscription",
+      "url": "https://www.androidpolice.com/gemini-painted-my-frame-art",
+      "source": "Android Police",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T12:00:10Z"
+    },
+    {
+      "title": "Former PM Tony Blair says the UK needs to build more AI data centers as 'a new national mission'",
+      "title_zh": "Former PM Tony Blair says the UK needs to build more AI data centers as 'a new national mission'",
+      "url": "https://www.techradar.com/pro/former-pm-tony-blair-says-the-uk-needs-to-build-more-ai-data-centers-as-a-new-national-mission",
+      "source": "TechRadar",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T12:05:00Z"
+    },
+    {
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "title_zh": "Claude now lets you create widgets on iOS and Android",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android",
+      "source": "TechCrunch",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T12:24:20Z"
+    },
+    {
+      "title": "OpenAI says Sam Altman and Greg Brockman are pitching Congress and the Trump administration on a federal agency alongside an international body for AI safety (Axios)",
+      "title_zh": "OpenAI says Sam Altman and Greg Brockman are pitching Congress and the Trump administration on a federal agency alongside an international body for AI safety (Axios)",
+      "url": "https://www.techmeme.com/261215/p19",
+      "source": "Techmeme",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T12:25:00Z"
+    },
+    {
+      "title": "openai /      plugins",
+      "title_zh": "openai /      plugins",
+      "url": "https://github.com/openai/plugins",
+      "source": "github",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T12:48:36.147000Z"
+    },
+    {
+      "title": "别再给 AI Agent 安排产品经理、技术总监和程序员了",
+      "title_zh": "别再给 AI Agent 安排产品经理、技术总监和程序员了",
+      "url": "https://juejin.cn/post/7719149243932852233",
+      "source": "juejin",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T12:48:36.147000Z"
+    },
+    {
+      "title": "3 分钟看懂 DeepSeek 1214：昇腾混训、耗时减半，但差距也确实存在",
+      "title_zh": "3 分钟看懂 DeepSeek 1214：昇腾混训、耗时减半，但差距也确实存在",
+      "url": "https://juejin.cn/post/7719089686044246050",
+      "source": "juejin",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T12:48:36.147000Z"
+    },
+    {
+      "title": "从 GPT-6.3 Astra 的“惨绝人寰”聊起：Java 工程师如何接住长任务、原生音视频与 Agent 洪流",
+      "title_zh": "从 GPT-6.3 Astra 的“惨绝人寰”聊起：Java 工程师如何接住长任务、原生音视频与 Agent 洪流",
+      "url": "https://juejin.cn/post/7719110819489841215",
+      "source": "juejin",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T12:48:36.147000Z"
+    },
+    {
+      "title": "GPT-6.3 Astra 怎么配，才能花更少的钱拿到更好的结果？",
+      "title_zh": "GPT-6.3 Astra 怎么配，才能花更少的钱拿到更好的结果？",
+      "url": "https://juejin.cn/post/7719326543907241994",
+      "source": "juejin",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T12:48:36.147000Z"
+    },
+    {
+      "title": "tiun Revenue Agent",
+      "title_zh": "tiun Revenue Agent",
+      "url": "https://www.producthunt.com/products/tiun-2",
+      "source": "producthunt",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": false,
+      "ts": "2026-12-15T12:48:36.147000Z"
+    },
+    {
+      "title": "Agent Max by Animaker",
+      "title_zh": "Agent Max by Animaker",
+      "url": "https://www.producthunt.com/products/animaker",
+      "source": "producthunt",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": false,
+      "ts": "2026-12-15T12:48:36.147000Z"
+    },
+    {
+      "title": "Skydive in ChatGPT",
+      "title_zh": "Skydive in ChatGPT",
+      "url": "https://www.producthunt.com/products/openai",
+      "source": "producthunt",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T12:48:36.147000Z"
+    },
+    {
+      "title": "Stack Overflow for Agents",
+      "title_zh": "Stack Overflow for Agents",
+      "url": "https://www.producthunt.com/products/stack-overflow",
+      "source": "producthunt",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T12:48:36.147000Z"
+    },
+    {
+      "title": "Claude Widgets",
+      "title_zh": "Claude Widgets",
+      "url": "https://www.producthunt.com/products/claude",
+      "source": "producthunt",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-15T12:48:36.147000Z"
     }
   ]
 }
