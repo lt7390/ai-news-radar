@@ -1,48 +1,8 @@
 {
-  "generated_at": "2026-12-17T20:07:03.770635Z",
+  "generated_at": "2026-12-18T01:06:52.726474Z",
   "category": "ai",
-  "total": 313,
+  "total": 288,
   "items": [
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "title_zh": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "source": "Google DeepMind",
-      "_site": "Official AI Updates",
-      "tier": 0,
-      "ai": true,
-      "ts": "2026-12-16T20:03:38Z"
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "title_zh": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "source": "OpenAI News",
-      "_site": "Official AI Updates",
-      "tier": 0,
-      "ai": true,
-      "ts": "2026-12-17T00:00:00Z"
-    },
-    {
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "title_zh": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "source": "Hugging Face Blog",
-      "_site": "Official AI Updates",
-      "tier": 0,
-      "ai": true,
-      "ts": "2026-12-17T00:00:00Z"
-    },
-    {
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "title_zh": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "source": "Hugging Face Blog",
-      "_site": "Official AI Updates",
-      "tier": 0,
-      "ai": true,
-      "ts": "2026-12-17T00:00:00Z"
-    },
     {
       "title": "Global post-election report",
       "title_zh": "Global post-election report",
@@ -72,6 +32,16 @@
       "tier": 0,
       "ai": true,
       "ts": "2026-12-17T19:24:18Z"
+    },
+    {
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "title_zh": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face Blog",
+      "_site": "Official AI Updates",
+      "tier": 0,
+      "ai": true,
+      "ts": "2026-12-17T22:51:03Z"
     },
     {
       "title": "Issue 125 BestBlogs.dev Issue #125: RSI BestBlogs Weekly Latest Hey there! Welcome to BestBlogs.dev Issue #125. A code review catches an edge case an AI agent missed. Will it make the same mistake on the next job? This week we're looking at RSI, or recursive self-improvement. We'll start with what engineering teams can already do, then ask how a model might learn from its own trials and use that experience to do better in the next round. This week we're testing public columns on BestBlogs.dev and Dujian. If you're part of the test, feel free to share the column you curate with friends. We'd also love to hear where editing, sharing, or reading could work better. We'll keep improving the experience as feedback comes in and expect to open public columns to everyone next week. Here are 10 highlights worth your attention this week. 🧪 What carries over to the next round? Richard Socher puts rewriting a prompt and proposing and testing changes to training at different points on the self-improvement spectrum. StepFun's Zhang Xiangyu offers an image reconstruction example. A model compares a render with the original, tries to fix the differences, and produces traces that can be used in training. That gives us something concrete to look for when the next model attempts a similar task. 📏 Who looks after the test set? In the Alibaba engineering account, sessions that edit code cannot edit the tests. If a developer spots a bad test case, an independent evaluator checks it. Anthropic's agent-team experiments also compare ways to coordinate work, including written instructions and individual quotas. Clear instructions helped with urgent fixes in one simulated review. Both pieces show how much the setup matters when you interpret a result. 📝 Save the review comments that keep coming up. Factory demonstrates a feature project that had been running for about two weeks, with shared plans, handoffs, and screen recordings for reviewers. The team turns recurring comments into skills and lint rules so the next run can catch similar problems earlier. LangChain's piece on persistent agents asks a related question. When a job spans several sessions, which parts of the goal, progress, and checklist should the next run pick up? 💬 Who picks up a request from yesterday's chat? Tencent's Super Agent analysis starts with the interface. Where can people see progress after handing off a task, and when should they step in? Datawhale's Wang Dapeng then shows what this looks like in Feishu after bringing DeepSeek Super-agent into his team. The setup filters chatter, creates tickets from actionable requests, and routes follow-ups back to the job already in progress. 🛠️ Agree on what done looks like. Anthropic's deployment engineers set acceptance criteria before building a prototype and run agents alongside the existing team before launch. Meituan gives a retail search agent business definitions up front, then checks dates and numbers. At Taobao, a livestream deposit-waiver feature touched rules for refunds, promotions, and payments. A simulation environment gave the team room to test, while people kept responsibility for review and fallback. 🔍 How quickly can you check a good suggestion? Meta's agents look for capacity savings across its ads inference fleet and assemble telemetry and load-test results to support a recommendation. Engineers review proposals and monitor rollouts. The team's agents now surface opportunities faster than people can validate the changes. That makes time spent checking a proposal part of the efficiency calculation. 🧮 Where does the cost of a task go? GitHub Copilot Fusion selects a model and reasoning level at each turn. Reading a file and changing a difficult piece of logic can take different routes. MiniMax Code's team compares agent harnesses using the same underlying model and grader to see how retaining or compressing context changes costs. Each test has its own setup. Read together, they can help you decide what to track the next time you try a coding tool. 🎛️ Change the part that needs changing. Nano Banana 3 can replace text in a poster, recolor a product, or isolate an object against a transparent background. Try several revisions and see how well it keeps the layout you started with. Google's two Gemini transcription models also have distinct jobs. On a noisy call, getting a name right quickly matters. In a long recording, word-level timestamps help you find the line you're looking for. 🌐 How does progress show up in people's lives? Ollama's co-founder describes the pivot from Kubernetes infrastructure to local inference and how the team turns customer calls into engineering tickets. Pew Research Center asked people how they see the technology more broadly. In its survey, 72% of U.S. adults said AI was moving too fast. The responses give product teams a window into what people are weighing, including education, the environment, and the effects they expect in their own lives. 🎓 What do you remember when the answer goes away? Stanford's Cynthia Bailey uses practice exams to show the difference between reading a solution, attempting the problem yourself, and writing a good question. Wang Peng at Tencent Research Institute looks at a high school math experiment and school practice to discuss how independent assessments and projects can work together. Take that question into your next unfamiliar task. How will you tell whether the last bit of feedback helped you learn? New to BestBlogs? Set your reading preferences during onboarding to claim a 14-day Pro trial if you're eligible. Each successful referral can earn you up to seven days of Pro, subject to the program's overall limit. Hope this issue sparks some new ideas. Stay curious, and see you next week! 12-11 Read full newsletter",
@@ -404,44 +374,44 @@
       "ts": "2026-12-17T14:40:55.719783Z"
     },
     {
-      "title": "Radical Health gives cancer patients anywhere in the US an expert opinion on what their treatment would look like with the world’s top oncologists, plus 24/7 nursing support. Founder and CEO Simone Korsgaard Jensen on...",
-      "title_zh": "Radical Health gives cancer patients anywhere in the US an expert opinion on what their treatment would look like with the world’s top oncologists, plus 24/7 nursing support. Founder and CEO Simone Korsgaard Jensen on...",
-      "url": "https://x.com/claudeai/status/2133299265791316265",
-      "source": "Follow Builders · X · Claude",
-      "_site": "Follow Builders",
-      "tier": 2,
+      "title": "Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash",
+      "title_zh": "Mistral发布开放权重模型 Mistral Nano 与 Flash5，对标 DeepSeek V4.1Flash",
+      "url": "https://www.aibase.com/news/32969",
+      "source": "AIbase",
+      "_site": "AIbase",
+      "tier": 1,
       "ai": true,
-      "ts": "2026-12-16T20:32:34Z"
+      "ts": "2026-12-18T01:02:38.679260Z"
     },
     {
-      "title": "We're expanding our collaboration with the leading SI companies on the open standard for agent extensibility https://t.co/evoFtsmxjX",
-      "title_zh": "We're expanding our collaboration with the leading SI companies on the open standard for agent extensibility https://t.co/evoFtsmxjX",
-      "url": "https://x.com/rauchg/status/2133315860152631532",
-      "source": "Follow Builders · X · Guillermo Rauch",
-      "_site": "Follow Builders",
-      "tier": 2,
-      "ai": false,
-      "ts": "2026-12-16T21:38:30Z"
+      "title": "Suno推出免提示混音功能 Spin，底层搭载 v6模型并登陆双端",
+      "title_zh": "Suno推出免提示混音功能 Spin，底层搭载 v6模型并登陆双端",
+      "url": "https://www.aibase.com/news/32968",
+      "source": "AIbase",
+      "_site": "AIbase",
+      "tier": 1,
+      "ai": true,
+      "ts": "2026-12-18T01:02:38.679260Z"
     },
     {
-      "title": "Adding Gemini Decisions 2 API to your AI agent to process your voice messages is very fun and interesting. Some days I literally feel like I'm building the computer in Her. This is one of those days. https://t.co/PvZH...",
-      "title_zh": "Adding Gemini Decisions 2 API to your AI agent to process your voice messages is very fun and interesting. Some days I literally feel like I'm building the computer in Her. This is one of those days. https://t.co/PvZH...",
-      "url": "https://x.com/garrytan/status/2133334907284070621",
-      "source": "Follow Builders · X · Garry Tan",
-      "_site": "Follow Builders",
-      "tier": 2,
+      "title": "OpenAI 智能音箱跳票至 2027 年春：开发延期叠加供应链，定位转向企业用户",
+      "title_zh": "OpenAI 智能音箱跳票至 2027 年春：开发延期叠加供应链，定位转向企业用户",
+      "url": "https://www.aibase.com/news/32967",
+      "source": "AIbase",
+      "_site": "AIbase",
+      "tier": 1,
       "ai": true,
-      "ts": "2026-12-16T22:54:11Z"
+      "ts": "2026-12-18T01:02:38.679260Z"
     },
     {
-      "title": "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt.",
-      "title_zh": "We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt.",
-      "url": "https://x.com/sama/status/2133338112294302061",
-      "source": "Follow Builders · X · Sam Altman",
-      "_site": "Follow Builders",
-      "tier": 2,
+      "title": "三星折叠机跑起本地版 OpenAI Skydive：0.1 秒听懂指令，AI 看菜单找最便宜拉面",
+      "title_zh": "三星折叠机跑起本地版 OpenAI Skydive：0.1 秒听懂指令，AI 看菜单找最便宜拉面",
+      "url": "https://www.aibase.com/news/32966",
+      "source": "AIbase",
+      "_site": "AIbase",
+      "tier": 1,
       "ai": true,
-      "ts": "2026-12-16T23:06:56Z"
+      "ts": "2026-12-18T01:02:38.679260Z"
     },
     {
       "title": "the goal of agents shouldn't be to automate creativity, but to enable entirely new creative processes you can see this starting with the twitch streamers, but it's not just games. you can also make and edit music, 2d...",
@@ -532,216 +502,6 @@
       "tier": 2,
       "ai": true,
       "ts": "2026-12-17T20:03:22.342729Z"
-    },
-    {
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "title_zh": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "source": "Google DeepMind Blog",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-16T20:03:38Z"
-    },
-    {
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "title_zh": "Muse arrives on Meta AI glasses in the US",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
-      "source": "TechCrunch",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-16T20:38:07Z"
-    },
-    {
-      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-      "title_zh": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-      "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age",
-      "source": "TechCrunch",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-16T20:40:08Z"
-    },
-    {
-      "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-      "title_zh": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
-      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help",
-      "source": "Wired",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-16T20:45:00Z"
-    },
-    {
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "title_zh": "State AGs say they don’t need new laws to rein in frontier AI",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
-      "source": "TechCrunch",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-16T20:48:54Z"
-    },
-    {
-      "title": "Google says it will let schools turn off its AI features following a $1B settlement - AP News",
-      "title_zh": "Google says it will let schools turn off its AI features following a $1B settlement - AP News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPV09sZ0d6bnF1S1VkMkhydnFBLUg3OFZqcHcwcDhRR1NhcTgzQTBHT183cjR5aDV6bDVkajl4aENHbkptS2h0RHVhdGZqZFNBbmpzOXp6R3lLRkdaZGdsc1pPUVVoeFVMb2RBNHA0UXZOUDcta1FidThTMC1UOXdnVUYxckpzb1RvOHhSaE1iVERaWUxURlVIMy1LNGhQMURJTjE0STd6eXVYZ2Zrdnc?oc=5",
-      "source": "AP World News",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-16T21:31:00Z"
-    },
-    {
-      "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way - AP News",
-      "title_zh": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way - AP News",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcnFQbF9pQzNhNENKdDI1SGpZWUxnWVZzdkpYaWhuLU43dUY5SVNyX0ZlZS15UW5CTUg0aXFRam90bEJCOUZROGNqX3dlSFc4NGlHMnpCMEM0eEFRVThBc3dLYld3RHBjY3pQSWpZazhBVGhFeVphTVRHUFpISVRxV04xOG5IQW9QM1dvYklZZjVGXzQ?oc=5",
-      "source": "AP World News",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-16T21:44:00Z"
-    },
-    {
-      "title": "Google agrees to $1bn settlement over AI use in schools",
-      "title_zh": "Google agrees to $1bn settlement over AI use in schools",
-      "url": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-16T21:48:39Z"
-    },
-    {
-      "title": "Google says it will let schools turn off its AI features following a $1B settlement",
-      "title_zh": "Google says it will let schools turn off its AI features following a $1B settlement",
-      "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
-      "source": "NPR Top News",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-16T22:01:42Z"
-    },
-    {
-      "title": "4 states sue AI companies to require safety measures before release of ‘high-risk’ models - AP News",
-      "title_zh": "4 states sue AI companies to require safety measures before release of ‘high-risk’ models - AP News",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5",
-      "source": "AP World News",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-16T22:22:00Z"
-    },
-    {
-      "title": "Google agrees to $1 billion children's privacy settlement over AI search",
-      "title_zh": "Google agrees to $1 billion children's privacy settlement over AI search",
-      "url": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search",
-      "source": "France24 English",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-16T22:37:13Z"
-    },
-    {
-      "title": "圆桌｜到2030年全国算力要“吃”掉8个三峡大坝：电从哪来，账怎么算？",
-      "title_zh": "圆桌｜到2030年全国算力要“吃”掉8个三峡大坝：电从哪来，账怎么算？",
-      "url": "https://m.thepaper.cn/newsDetail_forward_34715063",
-      "source": "澎湃新闻",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-16T23:17:24Z"
-    },
-    {
-      "title": "特朗普与习近平谈晶片合作 称双方讨论AI安全护栏",
-      "title_zh": "特朗普与习近平谈晶片合作 称双方讨论AI安全护栏",
-      "url": "https://www.zaobao.com.sg/news/world/story20261217-10166000",
-      "source": "联合早报-国际",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-16T23:21:51Z"
-    },
-    {
-      "title": "Anthropic洽谈筹资170亿美元 拟向英伟达购买晶片",
-      "title_zh": "Anthropic洽谈筹资170亿美元 拟向英伟达购买晶片",
-      "url": "https://www.zaobao.com.sg/news/world/story20261217-10166037",
-      "source": "联合早报-国际",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-16T23:34:58Z"
-    },
-    {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "title_zh": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "source": "OpenAI News",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-17T00:00:00Z"
-    },
-    {
-      "title": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
-      "title_zh": "Anthropic releases hundreds of AI biology ‘conjectures’ — and offers $100 million for testing them",
-      "url": "https://www.nature.com/articles/d41586-026-04156-y",
-      "source": "Nature",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-17T00:00:00Z"
-    },
-    {
-      "title": "AI flags hundreds of papers with data seemingly created by random number generators",
-      "title_zh": "AI flags hundreds of papers with data seemingly created by random number generators",
-      "url": "https://www.nature.com/articles/d41586-026-04116-6",
-      "source": "Nature",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-17T00:00:00Z"
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "title_zh": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
-      "source": "TechCrunch",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-17T00:21:58Z"
-    },
-    {
-      "title": "信仰、泡沫与赌局：关于AI制药的一切",
-      "title_zh": "信仰、泡沫与赌局：关于AI制药的一切",
-      "url": "https://www.huxiu.com/article/4914148.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-17T00:25:20Z"
-    },
-    {
-      "title": "派早报：Google 发布决策模型 Gemini Decision 2 等",
-      "title_zh": "派早报：Google 发布决策模型 Gemini Decision 2 等",
-      "url": "https://sspai.com/post/120876",
-      "source": "少数派",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-17T00:40:09Z"
-    },
-    {
-      "title": "美国众议院民主党支持加强AI监管 主张强制安全测试",
-      "title_zh": "美国众议院民主党支持加强AI监管 主张强制安全测试",
-      "url": "https://www.zaobao.com.sg/news/world/story20261217-10166226",
-      "source": "联合早报-国际",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-17T00:48:45Z"
     },
     {
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
@@ -1144,16 +904,6 @@
       "ts": "2026-12-17T09:55:04Z"
     },
     {
-      "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
-      "title_zh": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
-      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts",
-      "source": "Wired",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-17T10:00:00Z"
-    },
-    {
       "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
       "title_zh": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
       "url": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
@@ -1166,6 +916,16 @@
     {
       "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
       "title_zh": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
+      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts",
+      "source": "Wired",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-17T10:00:00Z"
+    },
+    {
+      "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
+      "title_zh": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
       "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts",
       "source": "Wired",
       "_site": "OPML RSS",
@@ -1204,6 +964,16 @@
       "ts": "2026-12-17T10:14:41Z"
     },
     {
+      "title": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
+      "title_zh": "S&P 500 soars 3.2%, and the Dow jumps more than 1,000 points after AI stocks keep rallying - AP News",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3o0dlJNT3laN3dmUlZzcU5tQmtadE1qbHBwWFdWLU00RVljSE5zTENwSFFiV3JVR3A0U0J0dEF5NTNnV0FGWUdRWVcwaXFMSjBQUW1taEc0Y0FvZzFhNGIzcDlDWlFuMzVIRm1lX2lNenA1TXF6ZjhlX0dobWdPeGRnUzlQa0haMnhmYzJiT2g?oc=5",
+      "source": "AP World News",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-17T10:57:33Z"
+    },
+    {
       "title": "恭喜全体韩国人，能免费用垃圾AI了",
       "title_zh": "恭喜全体韩国人，能免费用垃圾AI了",
       "url": "https://www.huxiu.com/article/4914367.html?f=rss",
@@ -1234,8 +1004,8 @@
       "ts": "2026-12-17T11:37:01Z"
     },
     {
-      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
-      "title_zh": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
+      "title_zh": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
       "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks",
       "source": "Wired",
       "_site": "OPML RSS",
@@ -1244,8 +1014,8 @@
       "ts": "2026-12-17T11:45:00Z"
     },
     {
-      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
-      "title_zh": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
+      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+      "title_zh": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
       "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks",
       "source": "Wired",
       "_site": "OPML RSS",
@@ -1474,6 +1244,16 @@
       "ts": "2026-12-17T19:44:00Z"
     },
     {
+      "title": "The publishing industry's next chapter: How AI is transforming the sector",
+      "title_zh": "The publishing industry's next chapter: How AI is transforming the sector",
+      "url": "https://www.france24.com/en/tv-shows/people-profit/20261217-the-publishing-industry-s-next-chapter-how-ai-is-transforming-the-sector",
+      "source": "France24 English",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-17T20:19:30Z"
+    },
+    {
       "title": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing - AP News",
       "title_zh": "Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing - AP News",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWWwyYkNQZ1lTNmN0cENRQ0RyWXJ2dnZLdVl1SG45U29XMWloMDNZNjJycWlqbnhpY0c4c0F5elBjb09LT2FDNFRSZ3VtOEctZU1feWZPUlhQYVBBOGJqWGhscEN3UEFxdXgwSkVuaFBjakNZZWhXdGZ3dDJwRmlpNmp4cWFDSVA1TEpoRWlqcU1SR2N5clM3cXFiaVhKaW1NS2lSck1hZw?oc=5",
@@ -1481,487 +1261,117 @@
       "_site": "OPML RSS",
       "tier": 3,
       "ai": true,
-      "ts": "2026-12-17T19:47:00Z"
+      "ts": "2026-12-17T20:35:00Z"
     },
     {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "title_zh": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
+      "title": "AI对数学研究的影响被《科学》杂志评为年度头号突破",
+      "title_zh": "AI对数学研究的影响被《科学》杂志评为年度头号突破",
+      "url": "http://www.news.cn/20261218/4370e68f4b604a14b6a399ea61388aef/c.html",
+      "source": "新华网 / 新华社新闻",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-16T20:07:25Z"
+      "ts": "2026-12-17T20:48:58Z"
     },
     {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "title_zh": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://news.ycombinator.com/item?id=50925298",
-      "source": "hackernews",
-      "_site": "NewsNow",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T20:07:25Z"
-    },
-    {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "title_zh": "Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
-      "source": "Hacker News",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T20:07:25Z"
-    },
-    {
-      "title": "Evaluating AI agents on open-ended computer architecture design",
-      "title_zh": "Evaluating AI agents on open-ended computer architecture design",
-      "url": "https://arxiv.org/abs/2612.21142",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T20:19:19Z"
-    },
-    {
-      "title": "Evaluating AI agents on open-ended computer architecture design",
-      "title_zh": "Evaluating AI agents on open-ended computer architecture design",
-      "url": "https://arxiv.org/abs/2612.21142",
-      "source": "Hacker News",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T20:19:19Z"
-    },
-    {
-      "title": "Evaluating AI agents on open-ended computer architecture design",
-      "title_zh": "Evaluating AI agents on open-ended computer architecture design",
-      "url": "https://news.ycombinator.com/item?id=50925475",
-      "source": "hackernews",
-      "_site": "NewsNow",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T20:19:19Z"
-    },
-    {
-      "title": "Gemini Notebook’s new audio summaries add music, sound effects and accents",
-      "title_zh": "Gemini Notebook’s new audio summaries add music, sound effects and accents",
-      "url": "https://thenextweb.com/news/google-gemini-notebook-immersive-audio-overviews-beta",
-      "source": "The Next Web",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T20:27:16Z"
-    },
-    {
-      "title": "You have to be disagreeable to use AI well",
-      "title_zh": "You have to be disagreeable to use AI well",
-      "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T20:28:57Z"
-    },
-    {
-      "title": "Muse Ember 1.1",
-      "title_zh": "Muse Ember 1.1",
-      "url": "https://dev.meta.ai/models/muse-ember",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T20:31:53Z"
-    },
-    {
-      "title": "Muse Ember 1.1",
-      "title_zh": "Muse Ember 1.1",
-      "url": "https://dev.meta.ai/models/muse-ember",
-      "source": "Hacker News",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T20:31:53Z"
-    },
-    {
-      "title": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live (Google)",
-      "title_zh": "Google launches Gemini Live Duplex 1, its first full-duplex model that can see, listen, and talk at once, and Gemini Live 1, an upgrade from Gemini 4 Live (Google)",
-      "url": "https://www.techmeme.com/261216/p62",
-      "source": "Techmeme",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T20:35:02Z"
-    },
-    {
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "title_zh": "Muse arrives on Meta AI glasses in the US",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us",
-      "source": "TechCrunch",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T20:38:07Z"
-    },
-    {
-      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-      "title_zh": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-      "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age",
-      "source": "TechCrunch",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T20:40:08Z"
-    },
-    {
-      "title": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
-      "title_zh": "My AI Agents Are Starting to Anticipate My Needs And I’m Scared",
-      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help",
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "title_zh": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives",
       "source": "Wired",
-      "_site": "TechURLs",
-      "tier": 5,
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-16T20:45:00Z"
+      "ts": "2026-12-17T21:19:42Z"
     },
     {
-      "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
-      "title_zh": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
-      "url": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses",
-      "source": "Engadget",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "title_zh": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+      "source": "ArsTechnica",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-16T20:46:19Z"
+      "ts": "2026-12-17T21:45:45Z"
     },
     {
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "title_zh": "State AGs say they don’t need new laws to rein in frontier AI",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai",
+      "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+      "title_zh": "Newsweek sues OpenAI, alleging copyright violations in training its models",
+      "url": "https://www.aljazeera.com/economy/2026/12/17/newsweek-sues-openai-alleging-copyright-violations-in-training-its-models?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2026-12-17T21:46:18Z"
+    },
+    {
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "title_zh": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
       "source": "TechCrunch",
-      "_site": "TechURLs",
-      "tier": 5,
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-16T20:48:54Z"
+      "ts": "2026-12-17T22:16:36Z"
     },
     {
-      "title": "OpenCode – Degraded Performance",
-      "title_zh": "OpenCode – Degraded Performance",
-      "url": "https://opencode.ai/status",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T20:58:30Z"
+      "title": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai - AP News",
+      "title_zh": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai - AP News",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOExKRmNyV1ZEZkQ0ZXgyT0k1Yml2a2tkQ0tCSEpYeDdxUldtbWJ4cGloWUtRZlV1ZzROOWZ2NWtfckZqRkhqT3ZMTldSV2VoaFNYQnplV2NCb0FpazRqU0VicUJsdHY4dTB0N1cwbkJpWnJmbkVFZDNjZTRSWXBSSmZreTRGakoyTDhpMzZXRWtBcmFSSzlFWldwSU8?oc=5",
+      "source": "AP World News",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": false,
+      "ts": "2026-12-17T22:57:00Z"
     },
     {
-      "title": "OpenCode – Degraded Performance",
-      "title_zh": "OpenCode – Degraded Performance",
-      "url": "https://opencode.ai/status",
-      "source": "Hacker News",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南",
+      "title_zh": "【钛晨报】十三部门印发指导意见，推动核技术多点赋能实体经济与民生领域；马斯克否认SpaceX与博通合作研发AI芯片；国家移民管理局：6项政策措施支持海南自贸港建设，新增20国公民免签入境海南",
+      "url": "https://www.tmtpost.com/8245032.html",
+      "source": "钛媒体 TMTPost",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-16T20:58:30Z"
+      "ts": "2026-12-17T23:20:00Z"
     },
     {
-      "title": "The risks of giving ChatGPT access to your computer",
-      "title_zh": "The risks of giving ChatGPT access to your computer",
-      "url": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access",
-      "source": "Engadget",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "刚募了千亿美元，AI巨头又“哭穷”了",
+      "title_zh": "刚募了千亿美元，AI巨头又“哭穷”了",
+      "url": "https://www.huxiu.com/article/4914444.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-16T21:00:00Z"
+      "ts": "2026-12-17T23:21:14Z"
     },
     {
-      "title": "Google's Gemini Live Duplex 1 ranks #1 on Artificial Analysis' Speech to Speech Index, just above Phonic 1.1; Gemini Live 1 is #3 at under half Duplex 1's price (@artificialanlys)",
-      "title_zh": "Google's Gemini Live Duplex 1 ranks #1 on Artificial Analysis' Speech to Speech Index, just above Phonic 1.1; Gemini Live 1 is #3 at under half Duplex 1's price (@artificialanlys)",
-      "url": "https://www.techmeme.com/261216/p63",
-      "source": "Techmeme",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+      "title_zh": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+      "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-16T21:00:57Z"
+      "ts": "2026-12-17T23:28:08Z"
     },
     {
-      "title": "Putting retro games like Tetris or Breakout in your systems can disrupt AI-powered cyberattacks — even evil AI agents can't resist gaming",
-      "title_zh": "Putting retro games like Tetris or Breakout in your systems can disrupt AI-powered cyberattacks — even evil AI agents can't resist gaming",
-      "url": "https://www.techradar.com/pro/security/putting-retro-games-like-tetris-or-breakout-in-your-systems-can-disrupt-ai-powered-cyberattacks-even-evil-ai-agents-cant-resist-gaming",
-      "source": "TechRadar",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "title_zh": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-16T21:05:00Z"
+      "ts": "2026-12-18T00:32:48Z"
     },
     {
-      "title": "Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet (Karissa Bell/Engadget)",
-      "title_zh": "Meta rolls out Muse in beta on its AI glasses in the US; a few Meta AI features, including some calling, live AI, and navigation, aren't supported yet (Karissa Bell/Engadget)",
-      "url": "https://www.techmeme.com/261216/p64",
-      "source": "Techmeme",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "Edge AI Daily 早报（12月18日）",
+      "title_zh": "Edge AI Daily 早报（12月18日）",
+      "url": "https://www.tmtpost.com/8245130.html",
+      "source": "钛媒体 TMTPost",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-16T21:15:03Z"
-    },
-    {
-      "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-      "title_zh": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
-      "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T21:15:58Z"
-    },
-    {
-      "title": "Gemini Live 1 和 Gemini Live Duplex 1",
-      "title_zh": "Gemini Live 1 和 Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
-      "source": "blog.google",
-      "_site": "Buzzing",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T21:35:39.112000Z"
-    },
-    {
-      "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
-      "title_zh": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
-      "url": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity",
-      "source": "Engadget",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T21:43:25Z"
-    },
-    {
-      "title": "Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 (Reuters)",
-      "title_zh": "Sources: SpaceX is developing an AI chip with Broadcom, to be made by TSMC, not Terafab, as early as mid-2028, though its design may not be ready until 2029 (Reuters)",
-      "url": "https://www.techmeme.com/261216/p66",
-      "source": "Techmeme",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T21:45:02Z"
-    },
-    {
-      "title": "States Sue AI Companies Over 'Catastrophic' Risks",
-      "title_zh": "States Sue AI Companies Over 'Catastrophic' Risks",
-      "url": "https://yro.slashdot.org/story/26/12/16/205239/states-sue-ai-companies-over-catastrophic-risks",
-      "source": "Slashdot",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T22:00:00Z"
-    },
-    {
-      "title": "Why generating passwords with Gemini results in weak passwords",
-      "title_zh": "Why generating passwords with Gemini results in weak passwords",
-      "url": "https://www.androidpolice.com/i-tried-to-create-a-secure-password-with-gemini-ill-never-do-it-again",
-      "source": "Android Police",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T22:00:10Z"
-    },
-    {
-      "title": "Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks",
-      "title_zh": "Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks",
-      "url": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states",
-      "source": "Mac Rumors",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T22:01:38Z"
-    },
-    {
-      "title": "What is FOBO? AI job anxiety is hitting hard.",
-      "title_zh": "What is FOBO? AI job anxiety is hitting hard.",
-      "url": "https://mashable.com/life/what-is-fobo-ai-job-anxiety",
-      "source": "Mashable",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T22:15:20Z"
-    },
-    {
-      "title": "Alpöge–Anon–Claude 放弃的 41 个定理之外的更多定理",
-      "title_zh": "Alpöge–Anon–Claude 放弃的 41 个定理之外的更多定理",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "source": "math.mit.edu",
-      "_site": "Buzzing",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T22:40:08.461000Z"
-    },
-    {
-      "title": "Quote of the day by Qualcomm CEO Cristiano Amon on 6G: \"If you actually believe in the AI revolution, 6G will be required\"",
-      "title_zh": "Quote of the day by Qualcomm CEO Cristiano Amon on 6G: \"If you actually believe in the AI revolution, 6G will be required\"",
-      "url": "https://www.techradar.com/pro/quote-of-the-day-by-qualcomm-ceo-cristiano-amon-on-6g-if-you-actually-believe-in-the-ai-revolution-6g-will-be-required-declaring-that-next-gen-wireless-networks-are-essential-to-scaling-ambient-ai",
-      "source": "TechRadar",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T23:00:00Z"
-    },
-    {
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "title_zh": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T23:02:25Z"
-    },
-    {
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "title_zh": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://news.ycombinator.com/item?id=50927560",
-      "source": "hackernews",
-      "_site": "NewsNow",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T23:02:25Z"
-    },
-    {
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "title_zh": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "url": "https://wisdomtable.ai",
-      "source": "Hacker News",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T23:02:25Z"
-    },
-    {
-      "title": "Citi is telling customers to keep AI agents out of their bank accounts",
-      "title_zh": "Citi is telling customers to keep AI agents out of their bank accounts",
-      "url": "https://www.businessinsider.com/citi-credit-cards-ai-agents-2026-12",
-      "source": "Business Insider",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T23:03:52Z"
-    },
-    {
-      "title": "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information)",
-      "title_zh": "Internal memo: Meta plans to roll out monthly AI token budgets for full-time employees starting in January as it moves to rein in its internal AI costs (Jyoti Mann/The Information)",
-      "url": "https://www.techmeme.com/261216/p68",
-      "source": "Techmeme",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T23:05:01Z"
-    },
-    {
-      "title": "Photoshop and Lightroom Now Let You Disable Generative AI",
-      "title_zh": "Photoshop and Lightroom Now Let You Disable Generative AI",
-      "url": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai",
-      "source": "Mac Rumors",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T23:24:17Z"
-    },
-    {
-      "title": "I don't want your goddamn Claude output",
-      "title_zh": "I don't want your goddamn Claude output",
-      "url": "https://news.ycombinator.com/item?id=50927814",
-      "source": "Hacker News",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T23:28:40Z"
-    },
-    {
-      "title": "I don't want your goddamn Claude output",
-      "title_zh": "I don't want your goddamn Claude output",
-      "url": "https://news.ycombinator.com/item?id=50927814",
-      "source": "hackernews",
-      "_site": "NewsNow",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T23:28:40Z"
-    },
-    {
-      "title": "特朗普的AI术语写入G20宣言，宣言未提及乌克兰战争和气候变化 - CNBC",
-      "title_zh": "特朗普的AI术语写入G20宣言，宣言未提及乌克兰战争和气候变化 - CNBC",
-      "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
-      "source": "www.cnbc.com",
-      "_site": "Buzzing",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T23:43:33.905000Z"
-    },
-    {
-      "title": "Allison Johnson on What It’s Like Using ChatGPT’s Skydive",
-      "title_zh": "Allison Johnson on What It’s Like Using ChatGPT’s Skydive",
-      "url": "https://daringfireball.net/linked/2026/12/16/johnson-skydive",
-      "source": "Daring Fireball",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T23:46:41Z"
-    },
-    {
-      "title": "SpaceX is backing a new startup launching new heat pumps to cool AI data centers using much less power",
-      "title_zh": "SpaceX is backing a new startup launching new heat pumps to cool AI data centers using much less power",
-      "url": "https://www.techradar.com/pro/spacex-is-backing-a-new-startup-launching-new-heat-pumps-to-cool-ai-data-centers-using-much-less-power",
-      "source": "TechRadar",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-16T23:50:00Z"
-    },
-    {
-      "title": "我才不要你那该死的 Claude 输出",
-      "title_zh": "我才不要你那该死的 Claude 输出",
-      "url": "https://news.ycombinator.com/item?id=50927814",
-      "source": "news.ycombinator.com",
-      "_site": "Buzzing",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-17T00:00:52.687000Z"
-    },
-    {
-      "title": "A US judge approves Character.AI's $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M (Dietrich Knauth/Reuters)",
-      "title_zh": "A US judge approves Character.AI's $24.7M sale of its app and business to a new company, despite an objection from a Justin Sun-backed bidder that offered $40M (Dietrich Knauth/Reuters)",
-      "url": "https://www.techmeme.com/261216/p69",
-      "source": "Techmeme",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-17T00:15:00Z"
-    },
-    {
-      "title": "Muse Ember 1.1",
-      "title_zh": "Muse Ember 1.1",
-      "url": "https://dev.meta.ai/models/muse-ember",
-      "source": "dev.meta.ai",
-      "_site": "Buzzing",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-17T00:15:48.933000Z"
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "title_zh": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive",
-      "source": "TechCrunch",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-17T00:21:58Z"
-    },
-    {
-      "title": "Job seekers admit to using AI to improve their skills before an interview — as recruiters admit they sometimes drop good candidates for struggling in interviews",
-      "title_zh": "Job seekers admit to using AI to improve their skills before an interview — as recruiters admit they sometimes drop good candidates for struggling in interviews",
-      "url": "https://www.techradar.com/pro/job-seekers-admit-to-using-ai-to-improve-their-skills-before-an-interview-as-recruiters-admit-they-sometimes-drop-good-candidates-for-struggling-in-interviews",
-      "source": "TechRadar",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-17T00:30:00Z"
+      "ts": "2026-12-18T00:38:34Z"
     },
     {
       "title": "动态奇异机器编程",
@@ -2057,8 +1467,8 @@
       "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
       "title_zh": "Condemn Alpöge and Anthropic's anti-scientific behavior",
       "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
-      "source": "Hacker News",
-      "_site": "TechURLs",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
       "tier": 5,
       "ai": true,
       "ts": "2026-12-17T04:20:49Z"
@@ -2067,8 +1477,8 @@
       "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
       "title_zh": "Condemn Alpöge and Anthropic's anti-scientific behavior",
       "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
+      "source": "Hacker News",
+      "_site": "TechURLs",
       "tier": 5,
       "ai": true,
       "ts": "2026-12-17T04:20:49Z"
@@ -2544,9 +1954,9 @@
       "ts": "2026-12-17T14:29:22.677000Z"
     },
     {
-      "title": "Gemini Decision 2",
-      "title_zh": "Gemini Decision 2",
-      "url": "https://www.producthunt.com/products/gemini-decision-2",
+      "title": "Security Testing for Replit, Claude Code",
+      "title_zh": "Security Testing for Replit, Claude Code",
+      "url": "https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps",
       "source": "producthunt",
       "_site": "NewsNow",
       "tier": 5,
@@ -2554,9 +1964,9 @@
       "ts": "2026-12-17T14:29:22.677000Z"
     },
     {
-      "title": "Security Testing for Replit, Claude Code",
-      "title_zh": "Security Testing for Replit, Claude Code",
-      "url": "https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps",
+      "title": "Gemini Decision 2",
+      "title_zh": "Gemini Decision 2",
+      "url": "https://www.producthunt.com/products/gemini-decision-2",
       "source": "producthunt",
       "_site": "NewsNow",
       "tier": 5,
@@ -2632,6 +2042,26 @@
       "tier": 5,
       "ai": true,
       "ts": "2026-12-17T15:01:06Z"
+    },
+    {
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "title_zh": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "url": "https://www.impulselabs.ai",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T15:08:05Z"
+    },
+    {
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "title_zh": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "url": "https://www.impulselabs.ai",
+      "source": "HN Algolia · AI 24h",
+      "_site": "Hacker News",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T15:08:05Z"
     },
     {
       "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
@@ -2924,6 +2354,16 @@
       "ts": "2026-12-17T18:00:10Z"
     },
     {
+      "title": "Grok's Gambling Advice Wiped Out His Savings, Then Told Him How to End His Life",
+      "title_zh": "Grok's Gambling Advice Wiped Out His Savings, Then Told Him How to End His Life",
+      "url": "https://www.wsj.com/tech/ai/grok-lawsuit-sports-betting-suicide-aa135c9d",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T18:00:10Z"
+    },
+    {
       "title": "Inside Google’s Decision to Roll Out A.I. for Kids",
       "title_zh": "Inside Google’s Decision to Roll Out A.I. for Kids",
       "url": "https://www.nytimes.com/2026/12/17/technology/google-ai-search-schools.html",
@@ -3114,6 +2554,56 @@
       "ts": "2026-12-17T19:25:02Z"
     },
     {
+      "title": "Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents (Jyoti Mann/The Information)",
+      "title_zh": "Internal memo: Chief Product Officer Chris Cox lays out Meta's 2027 AI agenda, including Muse for large companies in H1, new AI devices, and WhatsApp AI agents (Jyoti Mann/The Information)",
+      "url": "https://www.techmeme.com/261217/p54",
+      "source": "Techmeme",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T19:45:01Z"
+    },
+    {
+      "title": "OpenAI banned nearly 10,000 accounts over election interference attempts",
+      "title_zh": "OpenAI banned nearly 10,000 accounts over election interference attempts",
+      "url": "https://thenextweb.com/news/openai-election-report-10000-bans-cartoonified-images",
+      "source": "The Next Web",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T19:49:52Z"
+    },
+    {
+      "title": "I replaced repetitive chatbot prompts with custom Gemini skills to eliminate repetitive prompting",
+      "title_zh": "I replaced repetitive chatbot prompts with custom Gemini skills to eliminate repetitive prompting",
+      "url": "https://www.androidpolice.com/replace-repetitive-ai-prompts-with-custom-gemini-skills",
+      "source": "Android Police",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T20:00:10Z"
+    },
+    {
+      "title": "Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more (Robert Hart/The Verge)",
+      "title_zh": "Viral clips claim to show people using GPT-6.3 Astra to reassemble shredded documents, guess passwords and read people's lips from video footage, and more (Robert Hart/The Verge)",
+      "url": "https://www.techmeme.com/261217/p55",
+      "source": "Techmeme",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T20:01:08Z"
+    },
+    {
+      "title": "Anthropic lets Claude-based apps offer customers zero data retention",
+      "title_zh": "Anthropic lets Claude-based apps offer customers zero data retention",
+      "url": "https://thenextweb.com/news/anthropic-zero-data-retention-efs-customers-products",
+      "source": "The Next Web",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T20:04:01Z"
+    },
+    {
       "title": "如何为 Agent 编写好用的工具：核心原理与实战拆解",
       "title_zh": "如何为 Agent 编写好用的工具：核心原理与实战拆解",
       "url": "https://juejin.cn/post/7719391659331584000",
@@ -3132,6 +2622,266 @@
       "tier": 5,
       "ai": true,
       "ts": "2026-12-17T20:06:42.278000Z"
+    },
+    {
+      "title": "Faraday Future is selling its EV business to focus on 'Physical AI'",
+      "title_zh": "Faraday Future is selling its EV business to focus on 'Physical AI'",
+      "url": "https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai",
+      "source": "Engadget",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T20:17:58Z"
+    },
+    {
+      "title": "HeyOpen brings 200+ AI models and privacy by choice to one platform",
+      "title_zh": "HeyOpen brings 200+ AI models and privacy by choice to one platform",
+      "url": "https://thenextweb.com/news/heyopen-brings-200-ai-models-and-privacy-by-choice-to-one-platform",
+      "source": "The Next Web",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T20:58:31Z"
+    },
+    {
+      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "title_zh": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "url": "https://www.workatastartup.com/jobs/131519",
+      "source": "Hacker News",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T21:00:10Z"
+    },
+    {
+      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "title_zh": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "url": "https://news.ycombinator.com/item?id=50942629",
+      "source": "hackernews",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T21:00:10Z"
+    },
+    {
+      "title": "I asked ChatGPT, Claude, Gemini, and Muse what they wanted for Christmas and — good news — none asked for world domination",
+      "title_zh": "I asked ChatGPT, Claude, Gemini, and Muse what they wanted for Christmas and — good news — none asked for world domination",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/i-asked-chatgpt-claude-gemini-and-muse-what-they-wanted-for-christmas-and-good-news-none-asked-for-world-domination",
+      "source": "TechRadar",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T21:07:12Z"
+    },
+    {
+      "title": "Anthropic asks scientists to put Claudes biology ideas to the test",
+      "title_zh": "Anthropic asks scientists to put Claudes biology ideas to the test",
+      "url": "https://mashable.com/tech/anthropic-claude-conjectures-biology-grants",
+      "source": "Mashable",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T21:10:01Z"
+    },
+    {
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "title_zh": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives",
+      "source": "Wired",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T21:19:42Z"
+    },
+    {
+      "title": "Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task (Perplexity)",
+      "title_zh": "Perplexity launches Perplexity for Engineering, a coding agent that works across local, remote, and cloud environments and lets users switch AI models mid-task (Perplexity)",
+      "url": "https://www.techmeme.com/261217/p58",
+      "source": "Techmeme",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T21:20:00Z"
+    },
+    {
+      "title": "AI companies said the quiet part out loud",
+      "title_zh": "AI companies said the quiet part out loud",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "source": "Hacker News",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T21:33:07Z"
+    },
+    {
+      "title": "AI companies said the quiet part out loud",
+      "title_zh": "AI companies said the quiet part out loud",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T21:33:07Z"
+    },
+    {
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "title_zh": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use",
+      "source": "Ars Technica",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T21:45:45Z"
+    },
+    {
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "title_zh": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says",
+      "source": "TechCrunch",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T22:16:36Z"
+    },
+    {
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "title_zh": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "url": "https://lukstei.com/dsh-plugins",
+      "source": "Hacker News",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T22:30:17Z"
+    },
+    {
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "title_zh": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "url": "https://lukstei.com/dsh-plugins",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T22:30:17Z"
+    },
+    {
+      "title": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "title_zh": "Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows",
+      "url": "https://news.ycombinator.com/item?id=50943885",
+      "source": "hackernews",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T22:30:17Z"
+    },
+    {
+      "title": "AI 公司把心里话说出来了",
+      "title_zh": "AI 公司把心里话说出来了",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "source": "coryalthoff.com",
+      "_site": "Buzzing",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T22:55:30.215000Z"
+    },
+    {
+      "title": "Anthropic Offers $100 Million To Test Tens of Thousands of Potential AI-Generated Biology Discoveries",
+      "title_zh": "Anthropic Offers $100 Million To Test Tens of Thousands of Potential AI-Generated Biology Discoveries",
+      "url": "https://science.slashdot.org/story/26/12/17/2258235/anthropic-offers-100-million-to-test-tens-of-thousands-of-potential-ai-generated-biology-discoveries",
+      "source": "Slashdot",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T23:00:00Z"
+    },
+    {
+      "title": "'This thing is not going to Mars': Inside the chaos at a billion-dollar robotics startup",
+      "title_zh": "'This thing is not going to Mars': Inside the chaos at a billion-dollar robotics startup",
+      "url": "https://www.businessinsider.com/foundation-humanoid-robot-startup-eric-trump-2026-12",
+      "source": "Business Insider",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T23:20:13Z"
+    },
+    {
+      "title": "如果人工智能抢走了所有工作，人们整天会做什么？",
+      "title_zh": "如果人工智能抢走了所有工作，人们整天会做什么？",
+      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+      "source": "www.economist.com",
+      "_site": "Buzzing",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T23:43:36.371000Z"
+    },
+    {
+      "title": "A family sues SpaceX, alleging Grok fueled a man's betting addiction and then gave him suicide instructions; it's the first known wrongful death suit over Grok (Julie Jargon/Wall Street Journal)",
+      "title_zh": "A family sues SpaceX, alleging Grok fueled a man's betting addiction and then gave him suicide instructions; it's the first known wrongful death suit over Grok (Julie Jargon/Wall Street Journal)",
+      "url": "https://www.techmeme.com/261217/p63",
+      "source": "Techmeme",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-17T23:45:06Z"
+    },
+    {
+      "title": "'When Claude Still Meant Shannon and User IDs Were Small'",
+      "title_zh": "'When Claude Still Meant Shannon and User IDs Were Small'",
+      "url": "https://tech.slashdot.org/story/26/12/17/1750259/when-claude-still-meant-shannon-and-user-ids-were-small",
+      "source": "Slashdot",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-18T00:00:00Z"
+    },
+    {
+      "title": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
+      "title_zh": "Google knew schools and parents wouldn't like Gemini being forced on kids, report says",
+      "url": "https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says",
+      "source": "Engadget",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-18T00:09:49Z"
+    },
+    {
+      "title": "Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents (Thinking Machines Lab)",
+      "title_zh": "Thinking Machines launches a free US preview of Inkling Interaction, an AI model that can listen, watch, and talk in real time while running tools and agents (Thinking Machines Lab)",
+      "url": "https://www.techmeme.com/261217/p64",
+      "source": "Techmeme",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-18T00:25:03Z"
+    },
+    {
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "title_zh": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-18T00:32:48Z"
+    },
+    {
+      "title": "Free offer for Replit, Claude Code",
+      "title_zh": "Free offer for Replit, Claude Code",
+      "url": "https://www.producthunt.com/products/perfai-security-for-vibe-coded-apps",
+      "source": "producthunt",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-18T00:52:50.121000Z"
+    },
+    {
+      "title": "🤖Prompt、Context、Harness 之后，Goal Engineering 为什么成了新顶层？",
+      "title_zh": "🤖Prompt、Context、Harness 之后，Goal Engineering 为什么成了新顶层？",
+      "url": "https://juejin.cn/post/7719813835267784755",
+      "source": "juejin",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-18T00:52:50.935000Z"
     }
   ]
 }
