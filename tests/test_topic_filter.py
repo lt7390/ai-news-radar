@@ -350,11 +350,15 @@ class TopicFilterTests(unittest.TestCase):
                 {
                     "id": "high",
                     "title": "高分条目",
-                    "title_en": "High score item",
-                    "url": "https://example.com/high",
-                    "source": "OpenAI Blog",
-                    "publishedAt": "2026-06-16T19:35:22.252Z",
+                    "originalTitle": "High score item",
                     "summary": "Worth reading",
+                    "source": {"name": "OpenAI Blog"},
+                    "links": {
+                        "aihot": "https://aihot.news/items/high",
+                        "original": "https://example.com/high",
+                    },
+                    "publishedAt": "2026-06-16T19:35:22.252Z",
+                    "discoveredAt": "2026-06-16T19:36:00.000Z",
                     "category": "ai-models",
                     "score": 60,
                     "selected": True,
@@ -362,18 +366,26 @@ class TopicFilterTests(unittest.TestCase):
                 {
                     "id": "low",
                     "title": "Low score item",
-                    "url": "https://example.com/low",
-                    "source": "Blog",
+                    "originalTitle": "Low score item",
+                    "summary": None,
+                    "source": {"name": "Blog"},
+                    "links": {"aihot": "https://aihot.news/items/low", "original": "https://example.com/low"},
                     "publishedAt": "2026-06-16T18:00:00.000Z",
+                    "discoveredAt": "2026-06-16T18:01:00.000Z",
+                    "category": "opinion",
                     "score": 59,
                     "selected": True,
                 },
                 {
                     "id": "missing",
                     "title": "Missing score item",
-                    "url": "https://example.com/missing",
-                    "source": "Blog",
+                    "originalTitle": None,
+                    "summary": None,
+                    "source": {"name": "Blog"},
+                    "links": {"aihot": "https://aihot.news/items/missing", "original": "https://example.com/missing"},
                     "publishedAt": "2026-06-16T18:00:00.000Z",
+                    "discoveredAt": "2026-06-16T18:01:00.000Z",
+                    "category": "opinion",
                     "score": None,
                     "selected": True,
                 },
@@ -383,6 +395,7 @@ class TopicFilterTests(unittest.TestCase):
         items = parse_aihot_api_items(payload, now=datetime(2026, 6, 16, tzinfo=timezone.utc))
         self.assertEqual(len(items), 1)
         self.assertEqual(items[0].title, "高分条目")
+        self.assertEqual(items[0].url, "https://example.com/high")
         self.assertEqual(items[0].source, "OpenAI Blog")
         self.assertEqual(items[0].meta["aihot_score"], 60)
         self.assertEqual(items[0].meta["aihot_category"], "ai-models")
@@ -428,14 +441,19 @@ class TopicFilterTests(unittest.TestCase):
             "GPT-5.5 生物安全漏洞悬赏",
         )
 
-    def test_fetch_aihot_uses_public_items_api_with_score_filter(self):
+    def test_fetch_aihot_uses_v1_items_api_with_score_filter(self):
         page_1 = {
+            "schemaVersion": 1,
             "items": [
                 {
                     "id": "page1",
                     "title": "Page one strong item",
-                    "url": "https://example.com/page-1",
-                    "source": "AI HOT Source",
+                    "originalTitle": "Page one strong item",
+                    "source": {"name": "AI HOT Source"},
+                    "links": {
+                        "aihot": "https://aihot.news/items/page1",
+                        "original": "https://example.com/page-1",
+                    },
                     "publishedAt": "2026-06-16T19:35:22.252Z",
                     "score": 88,
                     "selected": True,
@@ -443,30 +461,37 @@ class TopicFilterTests(unittest.TestCase):
                 {
                     "id": "page1-low",
                     "title": "Page one low item",
-                    "url": "https://example.com/page-1-low",
-                    "source": "AI HOT Source",
+                    "originalTitle": "Page one low item",
+                    "source": {"name": "AI HOT Source"},
+                    "links": {
+                        "aihot": "https://aihot.news/items/page1-low",
+                        "original": "https://example.com/page-1-low",
+                    },
                     "publishedAt": "2026-06-16T19:35:22.252Z",
                     "score": 40,
                     "selected": True,
                 },
             ],
-            "hasNext": True,
-            "nextCursor": "cursor-2",
+            "page": {"count": 2, "hasMore": True, "nextCursor": "cursor-2"},
         }
         page_2 = {
+            "schemaVersion": 1,
             "items": [
                 {
                     "id": "page2",
                     "title": "Page two boundary item",
-                    "url": "https://example.com/page-2",
-                    "source": "AI HOT Source",
+                    "originalTitle": "Page two boundary item",
+                    "source": {"name": "AI HOT Source"},
+                    "links": {
+                        "aihot": "https://aihot.news/items/page2",
+                        "original": "https://example.com/page-2",
+                    },
                     "publishedAt": "2026-06-16T19:36:22.252Z",
                     "score": 60,
                     "selected": True,
                 }
             ],
-            "hasNext": False,
-            "nextCursor": None,
+            "page": {"count": 1, "hasMore": False, "nextCursor": None},
         }
 
         class FakeResponse:
@@ -490,10 +515,16 @@ class TopicFilterTests(unittest.TestCase):
         session = FakeSession()
         items = fetch_aihot(session, now=datetime(2026, 6, 16, tzinfo=timezone.utc))
         self.assertEqual([item.title for item in items], ["Page one strong item", "Page two boundary item"])
-        self.assertEqual(session.calls[0][0], "https://aihot.virxact.com/api/public/items")
-        self.assertEqual(session.calls[0][1]["params"], {"mode": "selected", "take": 100})
-        self.assertEqual(session.calls[1][1]["params"], {"mode": "selected", "take": 100, "cursor": "cursor-2"})
-        self.assertIn("aihot-skill/0.2.0", session.calls[0][1]["headers"]["User-Agent"])
+        self.assertEqual(session.calls[0][0], "https://aihot.news/api/v1/items")
+        self.assertEqual(
+            session.calls[0][1]["params"],
+            {"mode": "selected", "window": "24h", "limit": 100},
+        )
+        self.assertEqual(
+            session.calls[1][1]["params"],
+            {"mode": "selected", "window": "24h", "limit": 100, "cursor": "cursor-2"},
+        )
+        self.assertIn("AI-News-Radar/0.8", session.calls[0][1]["headers"]["User-Agent"])
 
     def test_parse_curated_media_feed_applies_strict_title_filter_and_cap(self):
         xml = """<?xml version='1.0' encoding='UTF-8'?>

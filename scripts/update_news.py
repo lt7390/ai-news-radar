@@ -100,7 +100,7 @@ OFFICIAL_AI_FEEDS: tuple[dict[str, str], ...] = (
 )
 OFFICIAL_AI_MAX_AGE_DAYS = 45
 CURATED_AI_MEDIA_MAX_AGE_DAYS = 30
-# Per-fetch item cap for wide discussion-tier aggregators (buzzing/iris).
+# Per-fetch item cap for wide discussion-tier aggregators (buzzing).
 # They dominate raw volume with very low AI keep rates (see
 # reports/source-quality/v0.8-audit.md); cap them at the fetch layer so a
 # single round cannot flood the archive. Override via env for experiments.
@@ -109,16 +109,17 @@ CURATED_AI_MEDIA_FEEDS: tuple[dict[str, Any], ...] = (
     # 通用热点雷达：精简 AI 媒体源，以 OPML 自定义源为主
 )
 AIBREAKFAST_JINA_URL = "https://r.jina.ai/https://aibreakfast.beehiiv.com/"
-AIHOT_ITEMS_API_URL = "https://aihot.virxact.com/api/public/items"
+AIHOT_ITEMS_API_URL = "https://aihot.news/api/v1/items"
+AIHOT_API_WINDOW = "24h"
 AIHOT_MIN_SCORE = 60
 AIHOT_API_TAKE = 100
 AIHOT_API_MAX_PAGES = 5
-AIHOT_API_UA = f"{BROWSER_UA} aihot-skill/0.2.0 AI-News-Radar/0.7"
-AIHOT_FEED_URL = "https://aihot.virxact.com/feed.xml"
+AIHOT_API_UA = f"{BROWSER_UA} AI-News-Radar/0.8"
+AIHOT_FEED_URL = "https://aihot.news/feed.xml"
 AIHOT_FALLBACK_FEED_URLS = (
-    "https://aihot.virxact.com/rss.xml",
-    "https://aihot.virxact.com/feed",
-    "https://aihot.virxact.com/feed/daily.xml",
+    "https://aihot.news/rss.xml",
+    "https://aihot.news/feed",
+    "https://aihot.news/feed/daily.xml",
 )
 FOLLOW_BUILDERS_FEED_BASE = "https://raw.githubusercontent.com/zarazhangrui/follow-builders/main"
 HN_ALGOLIA_URL = "https://hn.algolia.com/api/v1/search_by_date"
@@ -1142,87 +1143,6 @@ def fetch_buzzing(session: requests.Session, now: datetime) -> list[RawItem]:
     return out
 
 
-def fetch_iris(session: requests.Session, now: datetime) -> list[RawItem]:
-    site_id = "iris"
-    site_name = "Info Flow"
-
-    r = session.get("https://iris.findtruman.io/web/info_flow", timeout=30)
-    r.raise_for_status()
-    html = r.text
-
-    m = re.search(r"const\s+feeds\s*=\s*\[(.*?)\]\s*;", html, re.S)
-    if not m:
-        return []
-
-    section = m.group(1)
-    feeds = re.findall(
-        r"\{\s*name:\s*'([^']+)'\s*,\s*url:\s*'([^']+)'\s*\}",
-        section,
-        re.S,
-    )
-
-    out: list[RawItem] = []
-    for feed_name, feed_url in feeds:
-        if len(out) >= DISCUSSION_FETCH_CAP:
-            break
-        try:
-            if feedparser is not None:
-                # A6（2026-09-11）：feedparser 直传 URL 会自行发起无超时请求，
-                # 挂死的子 feed 可拖到 OS TCP 超时，是 40 分钟级尾延迟隐患。
-                # 改为先用 session 带超时取回内容，再交给 feedparser 解析。
-                feed_resp = session.get(feed_url, timeout=20)
-                feed_resp.raise_for_status()
-                parsed = feedparser.parse(feed_resp.content)
-                source_name = str(feed_name or getattr(parsed, "feed", {}).get("title") or "Iris Feed")
-                for entry in parsed.entries:
-                    if len(out) >= DISCUSSION_FETCH_CAP:
-                        break
-                    title = str(entry.get("title", "")).strip()
-                    url = str(entry.get("link", "")).strip()
-                    if not title or not url:
-                        continue
-                    published = (
-                        parse_date_any(entry.get("published"), now)
-                        or parse_date_any(entry.get("updated"), now)
-                        or parse_date_any(entry.get("pubDate"), now)
-                    )
-                    out.append(
-                        RawItem(
-                            site_id=site_id,
-                            site_name=site_name,
-                            source=source_name,
-                            title=title,
-                            url=url,
-                            published_at=published,
-                            meta={"feed_url": feed_url},
-                        )
-                    )
-                continue
-
-            feed_resp = session.get(feed_url, timeout=30)
-            feed_resp.raise_for_status()
-            entries = parse_feed_entries_via_xml(feed_resp.content)
-            source_name = str(feed_name or "Iris Feed")
-            for entry in entries:
-                if len(out) >= DISCUSSION_FETCH_CAP:
-                    break
-                out.append(
-                    RawItem(
-                        site_id=site_id,
-                        site_name=site_name,
-                        source=source_name,
-                        title=entry["title"],
-                        url=entry["link"],
-                        published_at=parse_date_any(entry.get("published"), now),
-                        meta={"feed_url": feed_url},
-                    )
-                )
-        except Exception:
-            # Skip blocked/broken sub feeds and keep remaining feeds.
-            continue
-    return out
-
-
 def fetch_bestblogs(session: requests.Session, now: datetime) -> list[RawItem]:
     site_id = "bestblogs"
     site_name = "BestBlogs"
@@ -2097,8 +2017,11 @@ def parse_aihot_api_items(payload: dict[str, Any], now: datetime | None = None) 
         if score < AIHOT_MIN_SCORE:
             continue
 
-        title = maybe_fix_mojibake(str(first_non_empty(entry.get("title"), entry.get("title_en")) or "").strip())
-        link = str(entry.get("url") or "").strip()
+        title = maybe_fix_mojibake(
+            str(first_non_empty(entry.get("title"), entry.get("originalTitle"), entry.get("title_en")) or "").strip()
+        )
+        links = entry.get("links") if isinstance(entry.get("links"), dict) else {}
+        link = str(first_non_empty(links.get("original"), links.get("aihot"), entry.get("url")) or "").strip()
         if not title or not link:
             continue
         normalized_url = normalize_url(link)
@@ -2107,8 +2030,11 @@ def parse_aihot_api_items(payload: dict[str, Any], now: datetime | None = None) 
         seen_urls.add(normalized_url)
 
         published = parse_iso(str(entry.get("publishedAt") or "")) or parse_date_any(entry.get("publishedAt"), now)
-        source = maybe_fix_mojibake(str(first_non_empty(entry.get("source"), site_name)))
+        raw_source = entry.get("source")
+        source_text = raw_source.get("name") if isinstance(raw_source, dict) else raw_source
+        source = maybe_fix_mojibake(str(first_non_empty(source_text, site_name)))
         score_value: int | float = int(score) if score.is_integer() else score
+        original_title = first_non_empty(entry.get("originalTitle"), entry.get("title_en"))
         out.append(
             RawItem(
                 site_id=site_id,
@@ -2124,7 +2050,7 @@ def parse_aihot_api_items(payload: dict[str, Any], now: datetime | None = None) 
                     "aihot_category": entry.get("category"),
                     "aihot_selected": bool(entry.get("selected")),
                     "provided_title_zh": entry.get("title"),
-                    "provided_title_en": entry.get("title_en"),
+                    "provided_title_en": original_title,
                     "summary": entry.get("summary"),
                 },
             )
@@ -2137,7 +2063,11 @@ def fetch_aihot(session: requests.Session, now: datetime) -> list[RawItem]:
     out: list[RawItem] = []
     cursor = ""
     for _ in range(AIHOT_API_MAX_PAGES):
-        params: dict[str, Any] = {"mode": "selected", "take": AIHOT_API_TAKE}
+        params: dict[str, Any] = {
+            "mode": "selected",
+            "window": AIHOT_API_WINDOW,
+            "limit": AIHOT_API_TAKE,
+        }
         if cursor:
             params["cursor"] = cursor
         r = session.get(
@@ -2148,13 +2078,18 @@ def fetch_aihot(session: requests.Session, now: datetime) -> list[RawItem]:
                 "User-Agent": AIHOT_API_UA,
                 "Accept-Language": "zh-CN,zh;q=0.9,en;q=0.8",
                 "Accept": "application/json",
+                "Accept-Encoding": "gzip, deflate",
             },
         )
         r.raise_for_status()
         payload = r.json()
         out.extend(parse_aihot_api_items(payload, now))
-        cursor = str(payload.get("nextCursor") or "")
-        if not payload.get("hasNext") or not cursor:
+        page = payload.get("page") if isinstance(payload.get("page"), dict) else payload
+        cursor = str(page.get("nextCursor") or "")
+        has_more = page.get("hasMore")
+        if has_more is None:
+            has_more = page.get("hasNext")
+        if not has_more or not cursor:
             break
     return out
 
@@ -2403,7 +2338,6 @@ def collect_all(session: requests.Session, now: datetime) -> tuple[list[RawItem]
         ("followbuilders", "Follow Builders", fetch_follow_builders),
         ("techurls", "TechURLs", fetch_techurls),
         ("buzzing", "Buzzing", fetch_buzzing),
-        ("iris", "Info Flow", fetch_iris),
         ("bestblogs", "BestBlogs", fetch_bestblogs),
         ("zeli", "Zeli", fetch_zeli),
         ("hackernews", "Hacker News", fetch_hacker_news_algolia),
@@ -2883,7 +2817,6 @@ SOURCE_TIER_BY_SITE: dict[str, tuple[str, str, int]] = {
     "socialdata_x": ("advanced", "高级源", 4),
     "techurls": ("discussion", "热议参考", 5),
     "buzzing": ("discussion", "热议参考", 5),
-    "iris": ("discussion", "热议参考", 5),
     "zeli": ("discussion", "热议参考", 5),
     "hackernews": ("discussion", "热议参考", 5),
     "newsnow": ("discussion", "热议参考", 5),
