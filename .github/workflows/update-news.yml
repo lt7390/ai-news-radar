@@ -29,7 +29,29 @@ jobs:
     timeout-minutes: 40
     runs-on: ubuntu-latest
     steps:
+      # 2026-12-19：GitHub 边缘偶发 503 曾在 checkout 阶段连挂三轮（run 50378697840）。
+      # actions/checkout 没有内置重试，用 continue-on-error 手动补两次并留退避间隔。
       - name: Checkout
+        id: checkout
+        uses: actions/checkout@v6
+        continue-on-error: true
+
+      - name: Wait before checkout retry 1
+        if: steps.checkout.outcome == 'failure'
+        run: sleep 20
+
+      - name: Checkout retry 1
+        id: checkout_retry1
+        if: steps.checkout.outcome == 'failure'
+        uses: actions/checkout@v6
+        continue-on-error: true
+
+      - name: Wait before checkout retry 2
+        if: steps.checkout.outcome == 'failure' && steps.checkout_retry1.outcome == 'failure'
+        run: sleep 40
+
+      - name: Checkout retry 2
+        if: steps.checkout.outcome == 'failure' && steps.checkout_retry1.outcome == 'failure'
         uses: actions/checkout@v6
 
       - name: Setup Python
