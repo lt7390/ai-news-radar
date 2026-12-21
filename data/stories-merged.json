@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-21T14:46:18.231236Z",
+  "generated_at": "2026-12-21T17:28:35.421606Z",
   "window_hours": 24,
-  "total_stories": 287,
+  "total_stories": 298,
   "stories": [
     {
-      "story_id": "story_0b22b90d",
-      "title": "OpenAI 发布 GPT‑Ada 模型并演示两款 AI 游戏开发案例",
-      "url": "https://openai.com/index/next-generation-game-development",
-      "primary_url": "https://openai.com/index/next-generation-game-development",
+      "story_id": "story_0c400399",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "primary_url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
       "source_count": 1,
       "source_names": [
-        "OpenAI News"
+        "Hugging Face Blog"
       ],
       "sources": [
         {
-          "id": "932467ef522da2f65a557d89ce6b8cc189964993",
-          "title": "The next generation of game development",
-          "url": "https://openai.com/index/next-generation-game-development",
-          "source": "OpenAI News",
+          "id": "d3fb1dfe4bab7ebf6333ad79a57672803a576973",
+          "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+          "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+          "source": "Hugging Face Blog",
           "site_id": "official_ai",
-          "published_at": "2026-12-21T05:44:00Z"
+          "published_at": "2026-12-21T17:08:49Z"
         }
       ],
       "item_count": 1,
@@ -30,10 +30,12 @@
       "title": "OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型",
       "url": "https://openai.com/index/voyager",
       "primary_url": "https://openai.com/index/voyager",
-      "source_count": 2,
+      "source_count": 4,
       "source_names": [
         "OpenAI 官网动态",
-        "Hacker News · 24h最热"
+        "openai.com",
+        "Hacker News · 24h最热",
+        "Hacker News"
       ],
       "sources": [
         {
@@ -45,16 +47,85 @@
           "published_at": "2026-12-21T14:00:00Z"
         },
         {
-          "id": "5a9742a4918e2b567680a0df9e901aa257a76ae4",
-          "title": "OpenAI Voyager announced",
+          "id": "b34a664f0ea7bab204b4904fd691148043f32074",
+          "title": "OpenAI Voyager 已发布",
+          "url": "https://openai.com/index/voyager",
+          "source": "openai.com",
+          "site_id": "buzzing",
+          "published_at": "2026-12-21T14:55:38.025000Z"
+        },
+        {
+          "id": "84c3d54faf60012a2c937c280b31efe1d9f025ec",
+          "title": "OpenAI Voyager",
           "url": "https://openai.com/index/voyager",
           "source": "Hacker News · 24h最热",
           "site_id": "zeli",
           "published_at": "2026-12-21T13:58:01Z"
+        },
+        {
+          "id": "3ddbec642dd310135c0752b4bf3b953dba0b092c",
+          "title": "OpenAI Voyager announced",
+          "url": "https://openai.com/index/voyager",
+          "source": "Hacker News",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T13:58:01Z"
+        }
+      ],
+      "item_count": 4,
+      "score": 9990
+    },
+    {
+      "story_id": "story_c4a0945d",
+      "title": "解读斯坦福HAI与Anthropic同天两份报告，AI进入算账时代并附两段可复用提示语",
+      "url": "https://mp.weixin.qq.com/s/s6UISwZMMDJ56gWQnW3QhA",
+      "primary_url": "https://mp.weixin.qq.com/s/s6UISwZMMDJ56gWQnW3QhA",
+      "source_count": 2,
+      "source_names": [
+        "公众号：卡尔的AI沃茨",
+        "社区更新 · 2026-12-21"
+      ],
+      "sources": [
+        {
+          "id": "02d71a3fc2c6096ca3c063f2c705ee2837482938",
+          "title": "解读斯坦福HAI与Anthropic同天两份报告，AI进入算账时代并附两段可复用提示语",
+          "url": "https://mp.weixin.qq.com/s/s6UISwZMMDJ56gWQnW3QhA",
+          "source": "公众号：卡尔的AI沃茨",
+          "site_id": "aihot",
+          "published_at": "2026-12-21T06:17:00Z"
+        },
+        {
+          "id": "9ed8878f888b1de027cadf850558292fe061bf78",
+          "title": "完整解读斯坦福和Anthropic同天发的两份报告，AI进入大算账时代。",
+          "url": "https://waytoagi.feishu.cn/wiki/HiLhwa03Ki0uIJkuRQacOkYenff?from=from_copylink",
+          "source": "社区更新 · 2026-12-21",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-21T17:27:54.338469Z"
         }
       ],
       "item_count": 2,
       "score": 9970
+    },
+    {
+      "story_id": "story_306049dc",
+      "title": "LangChain 报告：当前模型在真实 Agent 场景中的四类失当行为",
+      "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+      "primary_url": "https://www.langchain.com/blog/how-current-models-misbehave",
+      "source_count": 1,
+      "source_names": [
+        "LangChain：Blog（RSS）"
+      ],
+      "sources": [
+        {
+          "id": "b238be880553374d9788b5aa0f75302cd849801a",
+          "title": "LangChain 报告：当前模型在真实 Agent 场景中的四类失当行为",
+          "url": "https://www.langchain.com/blog/how-current-models-misbehave",
+          "source": "LangChain：Blog（RSS）",
+          "site_id": "aihot",
+          "published_at": "2026-12-21T16:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9920
     },
     {
       "story_id": "story_e90a2903",
@@ -607,28 +678,6 @@
       "score": 9920
     },
     {
-      "story_id": "story_c4a0945d",
-      "title": "解读斯坦福HAI与Anthropic同天两份报告，AI进入算账时代并附两段可复用提示语",
-      "url": "https://mp.weixin.qq.com/s/s6UISwZMMDJ56gWQnW3QhA",
-      "primary_url": "https://mp.weixin.qq.com/s/s6UISwZMMDJ56gWQnW3QhA",
-      "source_count": 1,
-      "source_names": [
-        "公众号：卡尔的AI沃茨"
-      ],
-      "sources": [
-        {
-          "id": "02d71a3fc2c6096ca3c063f2c705ee2837482938",
-          "title": "解读斯坦福HAI与Anthropic同天两份报告，AI进入算账时代并附两段可复用提示语",
-          "url": "https://mp.weixin.qq.com/s/s6UISwZMMDJ56gWQnW3QhA",
-          "source": "公众号：卡尔的AI沃茨",
-          "site_id": "aihot",
-          "published_at": "2026-12-21T06:17:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9920
-    },
-    {
       "story_id": "story_e6b53c7d",
       "title": "Similarweb 数据显示 ChatGPT 广告主八个月增长 300 倍至 18.1 万",
       "url": "https://x.com/gdb/status/2134862377690743031",
@@ -671,6 +720,191 @@
       ],
       "item_count": 1,
       "score": 9920
+    },
+    {
+      "story_id": "story_ab5e2960",
+      "title": "OpenHands 宣布加入 micro1 成为开源智能体团队",
+      "url": "https://www.openhands.dev/blog/openhands-joins-micro1",
+      "primary_url": "https://www.openhands.dev/blog/openhands-joins-micro1",
+      "source_count": 1,
+      "source_names": [
+        "OpenHands 官方博客"
+      ],
+      "sources": [
+        {
+          "id": "7be539fb6afa06a26dc677e832f4dda8e9429132",
+          "title": "OpenHands 宣布加入 micro1 成为开源智能体团队",
+          "url": "https://www.openhands.dev/blog/openhands-joins-micro1",
+          "source": "OpenHands 官方博客",
+          "site_id": "aihot",
+          "published_at": "2026-12-21T00:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9920
+    },
+    {
+      "story_id": "story_0768a832",
+      "title": "OpenRouter 推出 :tee 加密推理，支持 16 个模型防止提供商读取提示词",
+      "url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference",
+      "primary_url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference",
+      "source_count": 1,
+      "source_names": [
+        "OpenRouter：Announcements（RSS）"
+      ],
+      "sources": [
+        {
+          "id": "420f64f759e461c14c3232dd5b5aab2f5386771a",
+          "title": "OpenRouter 推出 :tee 加密推理，支持 16 个模型防止提供商读取提示词",
+          "url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference",
+          "source": "OpenRouter：Announcements（RSS）",
+          "site_id": "aihot",
+          "published_at": "2026-12-21T00:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9920
+    },
+    {
+      "story_id": "story_4ad56699",
+      "title": "World Labs 发布 Martel：基于 Atlas 微调的持久化 3D 世界生成器",
+      "url": "https://worldlabs.ai/blog/martel",
+      "primary_url": "https://worldlabs.ai/blog/martel",
+      "source_count": 1,
+      "source_names": [
+        "World Labs 官方博客"
+      ],
+      "sources": [
+        {
+          "id": "682e732134332cfb367f161656dbfc76bcabe5ee",
+          "title": "World Labs 发布 Martel：基于 Atlas 微调的持久化 3D 世界生成器",
+          "url": "https://worldlabs.ai/blog/martel",
+          "source": "World Labs 官方博客",
+          "site_id": "aihot",
+          "published_at": "2026-12-21T00:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9920
+    },
+    {
+      "story_id": "story_40d99ee0",
+      "title": "Super Input：下一代 AI 超级应用的机会",
+      "url": "https://waytoagi.feishu.cn/wiki/S3b8wHJJCiozNtkOIjMcaRFqnR8?from=from_copylink",
+      "primary_url": "https://waytoagi.feishu.cn/wiki/S3b8wHJJCiozNtkOIjMcaRFqnR8?from=from_copylink",
+      "source_count": 2,
+      "source_names": [
+        "社区更新 · 2026-12-21",
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "f5f82dc8cce9588e3496aec312dc4a5a8ae2285f",
+          "title": "Super Input：下一代 AI 超级应用的机会",
+          "url": "https://waytoagi.feishu.cn/wiki/S3b8wHJJCiozNtkOIjMcaRFqnR8?from=from_copylink",
+          "source": "社区更新 · 2026-12-21",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-21T17:27:54.338469Z"
+        },
+        {
+          "id": "de5c1011c2230a92d18df3244bde22cbdf811fd9",
+          "title": "Super Input 可能是下一代AI 超级应用的机会",
+          "url": "https://www.huxiu.com/article/4915188.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-21T01:46:45Z"
+        }
+      ],
+      "item_count": 2,
+      "score": 9870
+    },
+    {
+      "story_id": "story_6cb5408d",
+      "title": "AI音乐周刊 W.A 059",
+      "url": "https://waytoagi.feishu.cn/wiki/P4oiw8GvHiuGHwkLt7LcuJRJnXg?from=from_copylink",
+      "primary_url": "https://waytoagi.feishu.cn/wiki/P4oiw8GvHiuGHwkLt7LcuJRJnXg?from=from_copylink",
+      "source_count": 1,
+      "source_names": [
+        "社区更新 · 2026-12-21"
+      ],
+      "sources": [
+        {
+          "id": "28919e364b249ec1ff02c1561f7693beb6872e5c",
+          "title": "AI音乐周刊 W.A 059",
+          "url": "https://waytoagi.feishu.cn/wiki/P4oiw8GvHiuGHwkLt7LcuJRJnXg?from=from_copylink",
+          "source": "社区更新 · 2026-12-21",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-21T17:27:54.338469Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9820
+    },
+    {
+      "story_id": "story_10afb25c",
+      "title": "Claude Code 与平台负责人深度访谈：当 AI 写完 100% 代码之后",
+      "url": "https://waytoagi.feishu.cn/wiki/JjfPws8aUiZax1ko1fycWd1anLd?from=from_copylink",
+      "primary_url": "https://waytoagi.feishu.cn/wiki/JjfPws8aUiZax1ko1fycWd1anLd?from=from_copylink",
+      "source_count": 1,
+      "source_names": [
+        "社区更新 · 2026-12-21"
+      ],
+      "sources": [
+        {
+          "id": "6b51e959bd7a58b182806525b2d3c7cf511154b9",
+          "title": "Claude Code 与平台负责人深度访谈：当 AI 写完 100% 代码之后",
+          "url": "https://waytoagi.feishu.cn/wiki/JjfPws8aUiZax1ko1fycWd1anLd?from=from_copylink",
+          "source": "社区更新 · 2026-12-21",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-21T17:27:54.338469Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9820
+    },
+    {
+      "story_id": "story_d28bb197",
+      "title": "从 CLI 回到 MCP：今天我们该如何为 Agent 设计工具",
+      "url": "https://waytoagi.feishu.cn/wiki/ZHg5w206liJUNIkVAbIcCm0mnDd?from=from_copylink",
+      "primary_url": "https://waytoagi.feishu.cn/wiki/ZHg5w206liJUNIkVAbIcCm0mnDd?from=from_copylink",
+      "source_count": 1,
+      "source_names": [
+        "社区更新 · 2026-12-21"
+      ],
+      "sources": [
+        {
+          "id": "d38d90f29e463084421a1e8fb710902da8b82eb3",
+          "title": "从 CLI 回到 MCP：今天我们该如何为 Agent 设计工具",
+          "url": "https://waytoagi.feishu.cn/wiki/ZHg5w206liJUNIkVAbIcCm0mnDd?from=from_copylink",
+          "source": "社区更新 · 2026-12-21",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-21T17:27:54.338469Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9820
+    },
+    {
+      "story_id": "story_8ab1b0e9",
+      "title": "测了上亿条视频，B 站把选模型整明白了",
+      "url": "https://waytoagi.feishu.cn/wiki/ASfgwS58uiyfyCkp0GNcpxiWnPc?from=from_copylink",
+      "primary_url": "https://waytoagi.feishu.cn/wiki/ASfgwS58uiyfyCkp0GNcpxiWnPc?from=from_copylink",
+      "source_count": 1,
+      "source_names": [
+        "社区更新 · 2026-12-21"
+      ],
+      "sources": [
+        {
+          "id": "8d6cc11cae123f653d711a1a245d0d705b36bd0d",
+          "title": "测了上亿条视频，B 站把选模型整明白了",
+          "url": "https://waytoagi.feishu.cn/wiki/ASfgwS58uiyfyCkp0GNcpxiWnPc?from=from_copylink",
+          "source": "社区更新 · 2026-12-21",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-21T17:27:54.338469Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9820
     },
     {
       "story_id": "story_d1720189",
@@ -915,26 +1149,44 @@
       "score": 9820
     },
     {
-      "story_id": "story_20b20b40",
-      "title": "Is there even a discussion at this point that you should build and manage your own AI model (based on open weights), and build a resilient, hybrid multi-model strategy We've seen clear political risk (Washington) and...",
-      "url": "https://x.com/mattturck/status/2134685206544015410",
-      "primary_url": "https://x.com/mattturck/status/2134685206544015410",
-      "source_count": 1,
+      "story_id": "story_da1f2346",
+      "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "primary_url": "https://openai.com/index/gpt-ada-physics",
+      "source_count": 3,
       "source_names": [
-        "Follow Builders · X · Matt Turck"
+        "OpenAI News",
+        "openai.com",
+        "Hacker News"
       ],
       "sources": [
         {
-          "id": "233255534f76307bce6fef7dfb17828bf330a9ba",
-          "title": "Is there even a discussion at this point that you should build and manage your own AI model (based on open weights), and build a resilient, hybrid multi-model strategy We've seen clear political risk (Washington) and...",
-          "url": "https://x.com/mattturck/status/2134685206544015410",
-          "source": "Follow Builders · X · Matt Turck",
-          "site_id": "followbuilders",
-          "published_at": "2026-12-20T16:19:48Z"
+          "id": "88161317545879af2cb8eefb5618c342637029a1",
+          "title": "GPT-Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "OpenAI News",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-21T06:00:00Z"
+        },
+        {
+          "id": "626a54f90ababf42a9a8172fb4330834d73d8a6a",
+          "title": "GPT‑Ada 助力物理学家在数十年未解难题上取得进展",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "openai.com",
+          "site_id": "buzzing",
+          "published_at": "2026-12-21T15:59:46.243000Z"
+        },
+        {
+          "id": "d56bb0a61e26ca988daada6667d696f62f591bbb",
+          "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+          "url": "https://openai.com/index/gpt-ada-physics",
+          "source": "Hacker News",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T13:56:21Z"
         }
       ],
-      "item_count": 1,
-      "score": 9820
+      "item_count": 3,
+      "score": 9780
     },
     {
       "story_id": "story_09f5498a",
@@ -947,6 +1199,14 @@
         "BBC News"
       ],
       "sources": [
+        {
+          "id": "1d8cc24cacfa33e1dd3e5f5c26f31c5f7e9fefb5",
+          "title": "China vows measures against US laws to restrict AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC World",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-21T15:54:41Z"
+        },
         {
           "id": "5d8cab49bea796c6e88befa86e4807b4097ea080",
           "title": "China threatens measures against US laws to restrict AI chip exports",
@@ -964,7 +1224,7 @@
           "published_at": "2026-12-21T11:21:05Z"
         }
       ],
-      "item_count": 2,
+      "item_count": 3,
       "score": 9770
     },
     {
@@ -993,37 +1253,6 @@
           "source": "juejin",
           "site_id": "newsnow",
           "published_at": "2026-12-21T14:46:02.786000Z"
-        }
-      ],
-      "item_count": 2,
-      "score": 9770
-    },
-    {
-      "story_id": "story_da1f2346",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "primary_url": "https://openai.com/index/gpt-ada-physics",
-      "source_count": 2,
-      "source_names": [
-        "OpenAI News",
-        "Hacker News"
-      ],
-      "sources": [
-        {
-          "id": "88161317545879af2cb8eefb5618c342637029a1",
-          "title": "GPT-Ada helps physicists make progress on decades-old problems",
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "source": "OpenAI News",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-21T06:00:00Z"
-        },
-        {
-          "id": "d56bb0a61e26ca988daada6667d696f62f591bbb",
-          "title": "GPT‑Ada helps physicists make progress on decades-old problems",
-          "url": "https://openai.com/index/gpt-ada-physics",
-          "source": "Hacker News",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T13:56:21Z"
         }
       ],
       "item_count": 2,
@@ -1059,6 +1288,50 @@
       ],
       "item_count": 2,
       "score": 9770
+    },
+    {
+      "story_id": "story_51638120",
+      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "primary_url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+      "source_count": 1,
+      "source_names": [
+        "TechCrunch"
+      ],
+      "sources": [
+        {
+          "id": "e82dec731c99957325b1275d7d9a39e22104304b",
+          "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+          "source": "TechCrunch",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-21T17:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_c6eb2fab",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "primary_url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "source_count": 1,
+      "source_names": [
+        "The Verge"
+      ],
+      "sources": [
+        {
+          "id": "fd819a59242510de87b4f04e22f683a0457ba0bd",
+          "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+          "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+          "source": "The Verge",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-21T15:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
     },
     {
       "story_id": "story_59115f30",
@@ -1121,6 +1394,50 @@
           "source": "虎嗅",
           "site_id": "opmlrss",
           "published_at": "2026-12-21T14:03:53Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_95d29348",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "primary_url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "source_count": 1,
+      "source_names": [
+        "The Verge"
+      ],
+      "sources": [
+        {
+          "id": "d6d5c0ad6f18947bd46560c28a7946a3b44b116b",
+          "title": "Instinct is the first AI agent given access to Amazon listings",
+          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+          "source": "The Verge",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-21T14:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_64b935a9",
+      "title": "当代学生在校园的一天，AI含量有多高？",
+      "url": "http://www.news.cn/20261221/046ae342c6bb403ca9a94e5542a55a6a/c.html",
+      "primary_url": "http://www.news.cn/20261221/046ae342c6bb403ca9a94e5542a55a6a/c.html",
+      "source_count": 1,
+      "source_names": [
+        "新华网 / 新华社新闻"
+      ],
+      "sources": [
+        {
+          "id": "fbd5c86a88beff2ec275eca0c0ed68cc8b1b49c0",
+          "title": "当代学生在校园的一天，AI含量有多高？",
+          "url": "http://www.news.cn/20261221/046ae342c6bb403ca9a94e5542a55a6a/c.html",
+          "source": "新华网 / 新华社新闻",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-21T13:58:22Z"
         }
       ],
       "item_count": 1,
@@ -1833,28 +2150,6 @@
           "source": "钛媒体 TMTPost",
           "site_id": "opmlrss",
           "published_at": "2026-12-21T10:27:11Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_02ff3450",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "primary_url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-      "source_count": 1,
-      "source_names": [
-        "BBC World"
-      ],
-      "sources": [
-        {
-          "id": "d50a37ff31ef42f29a2b71f5ff693ddc069565bf",
-          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC World",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-21T10:22:56Z"
         }
       ],
       "item_count": 1,
@@ -2859,28 +3154,6 @@
       "score": 9720
     },
     {
-      "story_id": "story_946806d5",
-      "title": "Super Input 可能是下一代AI 超级应用的机会",
-      "url": "https://www.huxiu.com/article/4915188.html?f=rss",
-      "primary_url": "https://www.huxiu.com/article/4915188.html?f=rss",
-      "source_count": 1,
-      "source_names": [
-        "虎嗅"
-      ],
-      "sources": [
-        {
-          "id": "de5c1011c2230a92d18df3244bde22cbdf811fd9",
-          "title": "Super Input 可能是下一代AI 超级应用的机会",
-          "url": "https://www.huxiu.com/article/4915188.html?f=rss",
-          "source": "虎嗅",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-21T01:46:45Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
       "story_id": "story_f0fb67b6",
       "title": "奔着AGI去的“大Bench理论”，卷出了一批“衡水模型”",
       "url": "https://www.huxiu.com/article/4915181.html?f=rss",
@@ -2930,6 +3203,28 @@
         }
       ],
       "item_count": 2,
+      "score": 9720
+    },
+    {
+      "story_id": "story_f0593fa6",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+      "primary_url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+      "source_count": 1,
+      "source_names": [
+        "TechCrunch"
+      ],
+      "sources": [
+        {
+          "id": "87f313d524c8b4399d78df17c1fb152a570e609f",
+          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+          "source": "TechCrunch",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-21T01:00:00Z"
+        }
+      ],
+      "item_count": 1,
       "score": 9720
     },
     {
@@ -3175,50 +3470,6 @@
       "score": 9720
     },
     {
-      "story_id": "story_529ead59",
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
-      "primary_url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
-      "source_count": 1,
-      "source_names": [
-        "TechCrunch"
-      ],
-      "sources": [
-        {
-          "id": "169eeb76eacda91c1a76ed5c902f71f1775ea4f6",
-          "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
-          "source": "TechCrunch",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-20T16:10:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_4863ff6d",
-      "title": "Tops and flops: Which AI predictions came true in 2026?",
-      "url": "https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026",
-      "primary_url": "https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026",
-      "source_count": 1,
-      "source_names": [
-        "France24 English"
-      ],
-      "sources": [
-        {
-          "id": "1d7e3a2fd9bdf79eaa41d8ef50c683333991a95b",
-          "title": "Tops and flops: Which AI predictions came true in 2026?",
-          "url": "https://www.france24.com/en/tops-and-flops-which-ai-predictions-came-true-in-2026",
-          "source": "France24 English",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-20T14:58:21Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
       "story_id": "story_6e78b711",
       "title": "EY研究：58%的员工表示，检查AI智能体的输出需要付出更多努力",
       "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
@@ -3269,6 +3520,38 @@
         "news.ycombinator.com"
       ],
       "sources": [
+        {
+          "id": "e4358e7fcb77da138e7f91773aadd1675a167c01",
+          "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+          "url": "https://news.ycombinator.com/item?id=50992330",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-21T15:50:02Z"
+        },
+        {
+          "id": "12fb6ae00403c69bd648fed123f4835eb29a20c8",
+          "title": "The Psychological Operation of Sentient Artificial Intelligence",
+          "url": "https://news.ycombinator.com/item?id=50991354",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-21T14:47:59Z"
+        },
+        {
+          "id": "54229be2235ddcaf2ee23b56d2e25d09d61e022a",
+          "title": "Anthropic Wants to End Humanity's Good Fortunes",
+          "url": "https://news.ycombinator.com/item?id=50991352",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-21T14:47:45Z"
+        },
+        {
+          "id": "393f30c13a15c3462edb79eeef8507a2982256c8",
+          "title": "OpenAI Voyager",
+          "url": "https://news.ycombinator.com/item?id=50990681",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-21T13:58:01Z"
+        },
         {
           "id": "4eb7c62afb8adcf5575f8202f2c237a1c8257922",
           "title": "OpenAI Voyager announced",
@@ -3374,7 +3657,38 @@
           "published_at": "2026-12-20T19:52:05Z"
         }
       ],
-      "item_count": 13,
+      "item_count": 17,
+      "score": 9570
+    },
+    {
+      "story_id": "story_fc79a014",
+      "title": "Anthropic 想要终结人类的好运",
+      "url": "https://simmsreeve.com/blog/lucky",
+      "primary_url": "https://simmsreeve.com/blog/lucky",
+      "source_count": 2,
+      "source_names": [
+        "simmsreeve.com",
+        "Hacker News"
+      ],
+      "sources": [
+        {
+          "id": "1f1c301a9e69b4c8c00f066987d38b2baf971d90",
+          "title": "Anthropic 想要终结人类的好运",
+          "url": "https://simmsreeve.com/blog/lucky",
+          "source": "simmsreeve.com",
+          "site_id": "buzzing",
+          "published_at": "2026-12-21T15:43:37.312000Z"
+        },
+        {
+          "id": "6f748b9e96f34eced5618cda71bb8aee3960d371",
+          "title": "Anthropic Wants to End Humanity's Good Fortunes",
+          "url": "https://simmsreeve.com/blog/lucky",
+          "source": "Hacker News",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T14:47:45Z"
+        }
+      ],
+      "item_count": 2,
       "score": 9570
     },
     {
@@ -3478,7 +3792,7 @@
       "source_count": 2,
       "source_names": [
         "twitter.com",
-        "Hacker News · 24h最热"
+        "Hacker News"
       ],
       "sources": [
         {
@@ -3490,11 +3804,11 @@
           "published_at": "2026-12-21T05:03:35.890000Z"
         },
         {
-          "id": "59ee1e33bbc47943bb1c633dd2db86e6d1eb3747",
+          "id": "e1d376808401016f4988ec36ca0474374438de17",
           "title": "Anthropic designed Rattle to prevent ML research",
           "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
+          "source": "Hacker News",
+          "site_id": "techurls",
           "published_at": "2026-12-21T03:09:08Z"
         }
       ],
@@ -3602,7 +3916,7 @@
       "source_count": 2,
       "source_names": [
         "verne.sh",
-        "Hacker News"
+        "Hacker News · 24h最热"
       ],
       "sources": [
         {
@@ -3614,11 +3928,11 @@
           "published_at": "2026-12-21T02:39:34.866000Z"
         },
         {
-          "id": "c2b2d2f52e39e3ea1d0640541fbfc507f2de4640",
+          "id": "f52ee64ced470ce78fc17dcd00332b81b5ed3d5b",
           "title": "Goodbye, Anthropic",
           "url": "https://verne.sh/goodbye-anthropic",
-          "source": "Hacker News",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
           "published_at": "2026-12-20T23:50:36Z"
         }
       ],
@@ -3726,7 +4040,7 @@
       "source_count": 2,
       "source_names": [
         "paul.koeck.dev",
-        "Hacker News · 24h最热"
+        "Hacker News"
       ],
       "sources": [
         {
@@ -3738,16 +4052,368 @@
           "published_at": "2026-12-20T21:51:51.593000Z"
         },
         {
-          "id": "40abab945032c18d6541feb8ac7fbf0a67972531",
-          "title": "I got a live feed of everyone's Gemini chat titles",
+          "id": "38efe8c15fbe5157c50e20d92c2264600998b3b0",
+          "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
           "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
+          "source": "Hacker News",
+          "site_id": "techurls",
           "published_at": "2026-12-20T19:52:05Z"
         }
       ],
       "item_count": 2,
       "score": 9570
+    },
+    {
+      "story_id": "story_32b68d13",
+      "title": "腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）",
+      "url": "https://juejin.cn/post/7720565597180280866",
+      "primary_url": "https://juejin.cn/post/7720565597180280866",
+      "source_count": 1,
+      "source_names": [
+        "juejin"
+      ],
+      "sources": [
+        {
+          "id": "92a1ff5730ba7c683a66db2c2e2abd5d8af222a6",
+          "title": "腾讯版 Claude Code 正式更名 WorkBuddy Code（附实测）",
+          "url": "https://juejin.cn/post/7720565597180280866",
+          "source": "juejin",
+          "site_id": "newsnow",
+          "published_at": "2026-12-21T17:08:25.391000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_c5b09489",
+      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+      "primary_url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+      "source_count": 1,
+      "source_names": [
+        "TechCrunch"
+      ],
+      "sources": [
+        {
+          "id": "d55e77633e969552848c98ea12dbf95198e91d92",
+          "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+          "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence",
+          "source": "TechCrunch",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T16:42:11Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_d5ea58c6",
+      "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+      "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+      "primary_url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+      "source_count": 1,
+      "source_names": [
+        "New York Times"
+      ],
+      "sources": [
+        {
+          "id": "e2308dfbadc98cc071156aaaa9984424d7e7dde1",
+          "title": "Nvidia’s Political Problems Complicate a Drive to Make A.I. a Commodity",
+          "url": "https://www.nytimes.com/2026/12/21/technology/nvidia-ai-open-weight-models-openai-anthropic.html",
+          "source": "New York Times",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T16:37:33Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_9f08829a",
+      "title": "Stagwell will let brands buy ads meant to be read by AI agents",
+      "url": "https://thenextweb.com/news/stagwell-mobian-agent-ads-ai-agents-media-machine",
+      "primary_url": "https://thenextweb.com/news/stagwell-mobian-agent-ads-ai-agents-media-machine",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "d809f37dbc1821cdaa28acd5cb800277182cb27d",
+          "title": "Stagwell will let brands buy ads meant to be read by AI agents",
+          "url": "https://thenextweb.com/news/stagwell-mobian-agent-ads-ai-agents-media-machine",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T16:33:12Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_cde26339",
+      "title": "OpenAI says GPT-Ada scored 37.1 on GDPx's chip design tests vs. 15.6 for Claude Fable 5.2 and topped Higgsfield's new code-to-video benchmark (OpenAI)",
+      "url": "https://www.techmeme.com/261221/p28",
+      "primary_url": "https://www.techmeme.com/261221/p28",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "18167fa439af98df8e3be94e31b48edb4c285cc3",
+          "title": "OpenAI says GPT-Ada scored 37.1 on GDPx's chip design tests vs. 15.6 for Claude Fable 5.2 and topped Higgsfield's new code-to-video benchmark (OpenAI)",
+          "url": "https://www.techmeme.com/261221/p28",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T16:30:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_db6d89b6",
+      "title": "Instinct will use Amazon's Shopping MCP for product recommendations; Amazon says sponsored product listings may appear in Instinct's recommendations (Jason Del Rey/The Aisle)",
+      "url": "https://www.techmeme.com/261221/p27",
+      "primary_url": "https://www.techmeme.com/261221/p27",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "3525a92446927f39530a5ec07d1e57b42421dee2",
+          "title": "Instinct will use Amazon's Shopping MCP for product recommendations; Amazon says sponsored product listings may appear in Instinct's recommendations (Jason Del Rey/The Aisle)",
+          "url": "https://www.techmeme.com/261221/p27",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T16:15:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_6185e324",
+      "title": "OpenAI just released its most capable model yet, but you can't use it",
+      "url": "https://www.makeuseof.com/openai-built-its-best-ai-yet-and-you-cant-use-it",
+      "primary_url": "https://www.makeuseof.com/openai-built-its-best-ai-yet-and-you-cant-use-it",
+      "source_count": 1,
+      "source_names": [
+        "MakeUseOf"
+      ],
+      "sources": [
+        {
+          "id": "28d8b8294851700fb0070768857395427f99bb6d",
+          "title": "OpenAI just released its most capable model yet, but you can't use it",
+          "url": "https://www.makeuseof.com/openai-built-its-best-ai-yet-and-you-cant-use-it",
+          "source": "MakeUseOf",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T16:14:30Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_44780b6e",
+      "title": "Hackers are replying to OpenAI and Anthropic bug reports on GitHub with tailored fake fixes which trick users into running malware",
+      "url": "https://www.techradar.com/pro/security/hackers-are-replying-to-openai-and-anthropic-bug-reports-on-github-with-tailored-fake-fixes-which-trick-users-into-running-malware",
+      "primary_url": "https://www.techradar.com/pro/security/hackers-are-replying-to-openai-and-anthropic-bug-reports-on-github-with-tailored-fake-fixes-which-trick-users-into-running-malware",
+      "source_count": 1,
+      "source_names": [
+        "TechRadar"
+      ],
+      "sources": [
+        {
+          "id": "726c87560efb849dd813bc110805c4106a9975bc",
+          "title": "Hackers are replying to OpenAI and Anthropic bug reports on GitHub with tailored fake fixes which trick users into running malware",
+          "url": "https://www.techradar.com/pro/security/hackers-are-replying-to-openai-and-anthropic-bug-reports-on-github-with-tailored-fake-fixes-which-trick-users-into-running-malware",
+          "source": "TechRadar",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T16:00:39Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_2baeffea",
+      "title": "OpenAI Offers Select Firms Access To Powerful Internal AI Models",
+      "url": "https://tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models",
+      "primary_url": "https://tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models",
+      "source_count": 1,
+      "source_names": [
+        "Slashdot"
+      ],
+      "sources": [
+        {
+          "id": "d832b7970deb84cb81001a33f3a6f6afe48e26ce",
+          "title": "OpenAI Offers Select Firms Access To Powerful Internal AI Models",
+          "url": "https://tech.slashdot.org/story/26/12/21/1528224/openai-offers-select-firms-access-to-powerful-internal-ai-models",
+          "source": "Slashdot",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T16:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_7dfe0f26",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
+      "primary_url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "sources": [
+        {
+          "id": "f3d8545dd40cf81c8f11c633f9497d23bd56e331",
+          "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
+          "source": "Hacker News",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T15:50:02Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_b9ac25ac",
+      "title": "Anthropic's shares fall as much as 11%, the biggest intraday drop since November 24, as it joins the Nasdaq 100 Index, following a six-day rally for the stock (Ryan Vlastelica/Bloomberg)",
+      "url": "https://www.techmeme.com/261221/p26",
+      "primary_url": "https://www.techmeme.com/261221/p26",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "8081f0960996b84c57cce6895a8a4945c880abe5",
+          "title": "Anthropic's shares fall as much as 11%, the biggest intraday drop since November 24, as it joins the Nasdaq 100 Index, following a six-day rally for the stock (Ryan Vlastelica/Bloomberg)",
+          "url": "https://www.techmeme.com/261221/p26",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T15:45:12Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_b88387a5",
+      "title": "Amsterdam-based Desert Ant Labs, which builds compact on-device AI models for phones, laptops, and robotics, raised a €21M seed led by Plural and Relentless (Jeremy Kahn/Fortune)",
+      "url": "https://www.techmeme.com/261221/p25",
+      "primary_url": "https://www.techmeme.com/261221/p25",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "f3c7abb915a674512475c09d238fc942dd3c6e21",
+          "title": "Amsterdam-based Desert Ant Labs, which builds compact on-device AI models for phones, laptops, and robotics, raised a €21M seed led by Plural and Relentless (Jeremy Kahn/Fortune)",
+          "url": "https://www.techmeme.com/261221/p25",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T15:30:01Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_a312f861",
+      "title": "George Hotz criticizes Anthropic's safety and restriction messaging as fear-mongering and \"doom propaganda\", and predicts IP-heavy US business models will fail (George Hotz/the singularity is nearer)",
+      "url": "https://www.techmeme.com/261221/p24",
+      "primary_url": "https://www.techmeme.com/261221/p24",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "d9a0e0a58ef2633e2b5c25e002f116a1aea93e21",
+          "title": "George Hotz criticizes Anthropic's safety and restriction messaging as fear-mongering and \"doom propaganda\", and predicts IP-heavy US business models will fail (George Hotz/the singularity is nearer)",
+          "url": "https://www.techmeme.com/261221/p24",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T15:10:01Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_ba1dce15",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+      "primary_url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+      "source_count": 1,
+      "source_names": [
+        "TechCrunch"
+      ],
+      "sources": [
+        {
+          "id": "643da6c3d1dc14b526472f55b7c87bc5e137d8af",
+          "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+          "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out",
+          "source": "TechCrunch",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T14:52:36Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_c7f9432d",
+      "title": "Arctic Wolf to buy RAD Security to control how staff use AI agents",
+      "url": "https://thenextweb.com/news/arctic-wolf-rad-security-acquisition-agentkeeper-ai-agents",
+      "primary_url": "https://thenextweb.com/news/arctic-wolf-rad-security-acquisition-agentkeeper-ai-agents",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "dd5e71b4f7efc1405e95eb63b4a72dc2661f707e",
+          "title": "Arctic Wolf to buy RAD Security to control how staff use AI agents",
+          "url": "https://thenextweb.com/news/arctic-wolf-rad-security-acquisition-agentkeeper-ai-agents",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T14:48:28Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_c2c4a886",
+      "title": "The Psychological Operation of Sentient Artificial Intelligence",
+      "url": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence",
+      "primary_url": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "sources": [
+        {
+          "id": "a075f87cd92a3c94fd0739c37fb6f241d1311429",
+          "title": "The Psychological Operation of Sentient Artificial Intelligence",
+          "url": "https://sk500.online/tech/the-psychological-operation-of-sentient-artificial-intelligence",
+          "source": "Hacker News",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T14:47:59Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
     },
     {
       "story_id": "story_59adc026",
@@ -4036,6 +4702,50 @@
       "score": 7
     },
     {
+      "story_id": "story_0b22b90d",
+      "title": "OpenAI 发布 GPT‑Ada 模型并演示两款 AI 游戏开发案例",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "primary_url": "https://openai.com/index/next-generation-game-development",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "sources": [
+        {
+          "id": "355f820b2cf67ae88f61b47b22257acfbd60caa6",
+          "title": "The next generation of game development",
+          "url": "https://openai.com/index/next-generation-game-development",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
+          "published_at": "2026-12-21T14:21:10Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_3f479baf",
+      "title": "Google said AI had broken a 25-year-old contract with the web. Then the post disappeared.",
+      "url": "https://www.businessinsider.com/google-blog-post-ai-overviews-seo-web-crawlers-contract-2026-12",
+      "primary_url": "https://www.businessinsider.com/google-blog-post-ai-overviews-seo-web-crawlers-contract-2026-12",
+      "source_count": 1,
+      "source_names": [
+        "Business Insider"
+      ],
+      "sources": [
+        {
+          "id": "15165162d484426ab78be35bc388c1eb4d8893ae",
+          "title": "Google said AI had broken a 25-year-old contract with the web. Then the post disappeared.",
+          "url": "https://www.businessinsider.com/google-blog-post-ai-overviews-seo-web-crawlers-contract-2026-12",
+          "source": "Business Insider",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T14:18:44Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
       "story_id": "story_f39af21b",
       "title": "Amazon lets Instinct’s AI agent recommend its products, but not buy them",
       "url": "https://thenextweb.com/news/instinct-amazon-ai-agent-shopping-alexa-for-shopping",
@@ -4118,28 +4828,6 @@
           "source": "Techmeme",
           "site_id": "techurls",
           "published_at": "2026-12-21T14:01:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_95d29348",
-      "title": "Instinct is the first AI agent given access to Amazon listings",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "primary_url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "source_count": 1,
-      "source_names": [
-        "The Verge"
-      ],
-      "sources": [
-        {
-          "id": "f38f041ac20491fb1285237b75fd0eb3a5c2d342",
-          "title": "Instinct is the first AI agent given access to Amazon listings",
-          "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-          "source": "The Verge",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T14:00:00Z"
         }
       ],
       "item_count": 1,
@@ -4740,6 +5428,28 @@
       "score": 7
     },
     {
+      "story_id": "story_02ff3450",
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "primary_url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "source_count": 1,
+      "source_names": [
+        "BBC News"
+      ],
+      "sources": [
+        {
+          "id": "8b494ad89e74f9eb1e403725e73086d5e91fb00e",
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "site_id": "techurls",
+          "published_at": "2026-12-21T10:22:56Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
       "story_id": "story_da2737d1",
       "title": "Is banking infrastructure ready for the rise of agentic commerce?",
       "url": "https://www.techradar.com/pro/is-banking-infrastructure-ready-for-the-rise-of-agentic-commerce",
@@ -5202,6 +5912,28 @@
       "score": 7
     },
     {
+      "story_id": "story_1e6d88cc",
+      "title": "Nvidia Open Computer Agent (NOCA)",
+      "url": "https://github.com/NVIDIA/NOCA",
+      "primary_url": "https://github.com/NVIDIA/NOCA",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "sources": [
+        {
+          "id": "7748d770cbcc9f24f7f00602e318c509519df25c",
+          "title": "Nvidia Open Computer Agent (NOCA)",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
+          "published_at": "2026-12-21T05:32:57Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
       "story_id": "story_1117db25",
       "title": "SuperDial, which offers AI voice agents to automate communications between healthcare providers and insurers, raised a $38.5M Series B led by N47 (Will Maddox/Axios)",
       "url": "https://www.techmeme.com/261221/p2",
@@ -5416,28 +6148,6 @@
           "source": "TechRadar",
           "site_id": "techurls",
           "published_at": "2026-12-21T01:05:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_f0593fa6",
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
-      "primary_url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
-      "source_count": 1,
-      "source_names": [
-        "TechCrunch"
-      ],
-      "sources": [
-        {
-          "id": "ef6f4e6437f20aa4f8310998ffba1cff84d6061a",
-          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
-          "source": "TechCrunch",
-          "site_id": "techurls",
-          "published_at": "2026-12-21T01:00:00Z"
         }
       ],
       "item_count": 1,
@@ -5934,15 +6644,15 @@
       "primary_url": "https://thenewstack.io/bun-javascript-aot-compiler",
       "source_count": 1,
       "source_names": [
-        "HN Algolia · AI 24h"
+        "Hacker News · 24h最热"
       ],
       "sources": [
         {
-          "id": "6c9f44b9a11c787a7be0940bef0be9a0599e0e31",
+          "id": "fbd8305e4c9fabb92afa50ea43af3254de735dde",
           "title": "Bun 1.5: the compiler behind Claude Code's 40% memory cut opens to everyone",
           "url": "https://thenewstack.io/bun-javascript-aot-compiler",
-          "source": "HN Algolia · AI 24h",
-          "site_id": "hackernews",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
           "published_at": "2026-12-20T19:22:00Z"
         }
       ],
@@ -6198,15 +6908,15 @@
       "primary_url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
       "source_count": 1,
       "source_names": [
-        "Hacker News"
+        "Hacker News · 24h最热"
       ],
       "sources": [
         {
-          "id": "57d0de278b69e1f09a41259ca01ae7e3176a1de0",
+          "id": "1bee0caca0bcf47374dc097855a2af6ccf71574c",
           "title": "Rozz Games quits the game industry after someone used ChatGPT to clone his game",
           "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
-          "source": "Hacker News",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
           "published_at": "2026-12-20T17:35:58Z"
         }
       ],
@@ -6230,380 +6940,6 @@
           "source": "Slashdot",
           "site_id": "techurls",
           "published_at": "2026-12-20T17:34:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_6d3ab9c3",
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
-      "primary_url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
-      "source_count": 1,
-      "source_names": [
-        "TechCrunch"
-      ],
-      "sources": [
-        {
-          "id": "f1fa53c9663e399ef9c3ea5f778fe9362c5f9991",
-          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-          "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails",
-          "source": "TechCrunch",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T17:26:34Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_fbe35ba8",
-      "title": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
-      "url": "https://www.techmeme.com/261220/p14",
-      "primary_url": "https://www.techmeme.com/261220/p14",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "73002674c7dd1428af894ce39b9541300f9bc303",
-          "title": "The Senate passes a chip export package of the AI OVERWATCH, MATCH, and Chip Security Acts, which stalled in the defense bill; a House vote is expected Monday (Jake Conley/Yahoo Finance)",
-          "url": "https://www.techmeme.com/261220/p14",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T17:25:01Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_2598d937",
-      "title": "Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times)",
-      "url": "https://www.techmeme.com/261220/p13",
-      "primary_url": "https://www.techmeme.com/261220/p13",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "6d3928345aab366c19fc43cac9adbcecf5bba4f6",
-          "title": "Sources: lenders now demand three vs. five years on OpenAI's chip-backed debt, as Broadcom backstops Jalapeño and neoclouds may need Nvidia to back OpenAI deals (Financial Times)",
-          "url": "https://www.techmeme.com/261220/p13",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T17:01:19Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_ef80e851",
-      "title": "Nvidia joins the backlash over Anthropic’s research block, and Musk agrees",
-      "url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
-      "primary_url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "eaff2aa0f81fa458102db95d17bd856f2e1f5c52",
-          "title": "Nvidia joins the backlash over Anthropic’s research block, and Musk agrees",
-          "url": "https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T16:51:52Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_e30176f0",
-      "title": "Timothée Chalamet goes off script and calls for pacing the AI frontier on ‘SNL’: ‘I basically have no clue'",
-      "url": "https://www.businessinsider.com/timothee-chalamet-snl-ai-safety-guardrails-anthropic-openai-2026-12",
-      "primary_url": "https://www.businessinsider.com/timothee-chalamet-snl-ai-safety-guardrails-anthropic-openai-2026-12",
-      "source_count": 1,
-      "source_names": [
-        "Business Insider"
-      ],
-      "sources": [
-        {
-          "id": "68446b601ec70acbc4591472e229fdde4c943820",
-          "title": "Timothée Chalamet goes off script and calls for pacing the AI frontier on ‘SNL’: ‘I basically have no clue'",
-          "url": "https://www.businessinsider.com/timothee-chalamet-snl-ai-safety-guardrails-anthropic-openai-2026-12",
-          "source": "Business Insider",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T16:36:46Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_351dab12",
-      "title": "OpenAI’s researchers often can’t tell what their Codex agents decided",
-      "url": "https://thenextweb.com/news/openai-codex-research-decisions-human-oversight-study",
-      "primary_url": "https://thenextweb.com/news/openai-codex-research-decisions-human-oversight-study",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "959e4724da97a63c1ca492816bfcbe22df5f1f2b",
-          "title": "OpenAI’s researchers often can’t tell what their Codex agents decided",
-          "url": "https://thenextweb.com/news/openai-codex-research-decisions-human-oversight-study",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T16:33:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_59104b97",
-      "title": "WorkOS: Give AI Agents Their Own Identity",
-      "url": "https://daringfireball.net/linked/2026/12/20/workos",
-      "primary_url": "https://daringfireball.net/linked/2026/12/20/workos",
-      "source_count": 1,
-      "source_names": [
-        "Daring Fireball"
-      ],
-      "sources": [
-        {
-          "id": "e38c7aff8b0b4ef3ac18c27edab5fafc738c0acb",
-          "title": "WorkOS: Give AI Agents Their Own Identity",
-          "url": "https://daringfireball.net/linked/2026/12/20/workos",
-          "source": "Daring Fireball",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T16:30:06Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_aea5fba2",
-      "title": "FAA whistleblower says its AI air traffic tool is putting flights at risk",
-      "url": "https://thenextweb.com/news/faa-ai-air-traffic-whistleblower-smart-rejent",
-      "primary_url": "https://thenextweb.com/news/faa-ai-air-traffic-whistleblower-smart-rejent",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "9e2791916dee0630c7754941d9e783a0c4464da7",
-          "title": "FAA whistleblower says its AI air traffic tool is putting flights at risk",
-          "url": "https://thenextweb.com/news/faa-ai-air-traffic-whistleblower-smart-rejent",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T16:14:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_00f9918d",
-      "title": "Anthropic employee: I'd need to see the exact methods for your [ ] model work",
-      "url": "https://twitter.com/yossi_dahan_/status/2134393303441576034",
-      "primary_url": "https://twitter.com/yossi_dahan_/status/2134393303441576034",
-      "source_count": 1,
-      "source_names": [
-        "HN Algolia · AI 24h"
-      ],
-      "sources": [
-        {
-          "id": "5766ee2475f3323f40b8119ae618022474c6fbcf",
-          "title": "Anthropic employee: I'd need to see the exact methods for your [ ] model work",
-          "url": "https://twitter.com/yossi_dahan_/status/2134393303441576034",
-          "source": "HN Algolia · AI 24h",
-          "site_id": "hackernews",
-          "published_at": "2026-12-20T16:08:27Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_bc88b966",
-      "title": "Anthropic’s next Opus will refuse pretraining research, and critics object",
-      "url": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus",
-      "primary_url": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "a88c96f1b8fc501fff1bf5b6eaab6a4f6c18cd44",
-          "title": "Anthropic’s next Opus will refuse pretraining research, and critics object",
-          "url": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T16:01:44Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_187cad30",
-      "title": "Experts warn AI could shrink Europe’s tax revenues, FT reports",
-      "url": "https://thenextweb.com/news/europe-ai-tax-revenues-labour-tax-base-ft",
-      "primary_url": "https://thenextweb.com/news/europe-ai-tax-revenues-labour-tax-base-ft",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "61fd4fb346dfef9231220f0329c92ee72e49f008",
-          "title": "Experts warn AI could shrink Europe’s tax revenues, FT reports",
-          "url": "https://thenextweb.com/news/europe-ai-tax-revenues-labour-tax-base-ft",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T15:17:25Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_c6120871",
-      "title": "Anthropic releases Rattle, a language for proving code down to the bytes",
-      "url": "https://thenextweb.com/news/anthropic-rattle-programming-language-formal-verification",
-      "primary_url": "https://thenextweb.com/news/anthropic-rattle-programming-language-formal-verification",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "fd34f5ce790759019119b5b30ff0164a9973b876",
-          "title": "Anthropic releases Rattle, a language for proving code down to the bytes",
-          "url": "https://thenextweb.com/news/anthropic-rattle-programming-language-formal-verification",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T15:11:19Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_5bb2fdc0",
-      "title": "My mom showed me what my future babies might look like using AI. I didn't expect to like seeing them.",
-      "url": "https://www.businessinsider.com/mom-ai-generated-grandchildren-photo-pregnancy-pressure-2026-12",
-      "primary_url": "https://www.businessinsider.com/mom-ai-generated-grandchildren-photo-pregnancy-pressure-2026-12",
-      "source_count": 1,
-      "source_names": [
-        "Business Insider"
-      ],
-      "sources": [
-        {
-          "id": "67c6530bb7e89b6626fc1e9f152ef8ba51cb810d",
-          "title": "My mom showed me what my future babies might look like using AI. I didn't expect to like seeing them.",
-          "url": "https://www.businessinsider.com/mom-ai-generated-grandchildren-photo-pregnancy-pressure-2026-12",
-          "source": "Business Insider",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T15:07:01Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_3883ec33",
-      "title": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated (Financial Times)",
-      "url": "https://www.techmeme.com/261220/p11",
-      "primary_url": "https://www.techmeme.com/261220/p11",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "9e3271fd4eeae4c0caecbc991043f9ae47839c88",
-          "title": "Policy experts say governments in Europe, whose AI sector is modest in scale, should begin studying ways to replace labor tax revenue if more jobs are automated (Financial Times)",
-          "url": "https://www.techmeme.com/261220/p11",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T15:01:06Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_f14afaa1",
-      "title": "Timothée Chalamet used his SNL goodnights to ask for AI guardrails",
-      "url": "https://mashable.com/tech/timothee-chalamet-snl-goodnights-ai-guardrails",
-      "primary_url": "https://mashable.com/tech/timothee-chalamet-snl-goodnights-ai-guardrails",
-      "source_count": 1,
-      "source_names": [
-        "Mashable"
-      ],
-      "sources": [
-        {
-          "id": "f924e153c155c1046e9686c21d704afdc8773e03",
-          "title": "Timothée Chalamet used his SNL goodnights to ask for AI guardrails",
-          "url": "https://mashable.com/tech/timothee-chalamet-snl-goodnights-ai-guardrails",
-          "source": "Mashable",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T15:00:21Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_449861bd",
-      "title": "Sony, Warner, Universal and T-Series join fight over OpenAI’s India ruling",
-      "url": "https://thenextweb.com/news/music-labels-openai-india-copyright-ani-appeal",
-      "primary_url": "https://thenextweb.com/news/music-labels-openai-india-copyright-ani-appeal",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "f2ecc6646cef91c65bb89b4a8f38dc4e43e03e68",
-          "title": "Sony, Warner, Universal and T-Series join fight over OpenAI’s India ruling",
-          "url": "https://thenextweb.com/news/music-labels-openai-india-copyright-ani-appeal",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T14:58:58Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_5f2a35a9",
-      "title": "OpenAI says its AI proved the Birch and Swinnerton-Dyer rank conjecture",
-      "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
-      "primary_url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "d00016299f6bf1030c66addbca82005caa0d7da2",
-          "title": "OpenAI says its AI proved the Birch and Swinnerton-Dyer rank conjecture",
-          "url": "https://thenextweb.com/news/openai-birch-swinnerton-dyer-rank-conjecture-proof",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-20T14:46:15Z"
         }
       ],
       "item_count": 1,
