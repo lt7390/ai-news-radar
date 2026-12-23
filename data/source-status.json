@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T14:45:22.595211Z",
+  "generated_at": "2026-12-23T15:20:52.207829Z",
   "sites": [
     {
       "site_id": "official_ai",
       "site_name": "Official AI Updates",
       "ok": true,
       "item_count": 231,
-      "duration_ms": 2558,
+      "duration_ms": 1900,
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "site_name": "AI Breakfast",
       "ok": true,
       "item_count": 9,
-      "duration_ms": 394,
+      "duration_ms": 402,
       "error": null
     },
     {
@@ -30,7 +30,7 @@
       "site_name": "Follow Builders",
       "ok": true,
       "item_count": 30,
-      "duration_ms": 31,
+      "duration_ms": 186,
       "error": null
     },
     {
@@ -38,7 +38,7 @@
       "site_name": "TechURLs",
       "ok": true,
       "item_count": 405,
-      "duration_ms": 426,
+      "duration_ms": 298,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "site_name": "Buzzing",
       "ok": true,
       "item_count": 50,
-      "duration_ms": 544,
+      "duration_ms": 415,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "site_name": "BestBlogs",
       "ok": true,
       "item_count": 11,
-      "duration_ms": 926,
+      "duration_ms": 865,
       "error": null
     },
     {
@@ -62,7 +62,7 @@
       "site_name": "Zeli",
       "ok": true,
       "item_count": 71,
-      "duration_ms": 1761,
+      "duration_ms": 799,
       "error": null
     },
     {
@@ -70,7 +70,7 @@
       "site_name": "Hacker News",
       "ok": true,
       "item_count": 8,
-      "duration_ms": 24482,
+      "duration_ms": 13122,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "site_name": "AI HubToday",
       "ok": true,
       "item_count": 46,
-      "duration_ms": 718,
+      "duration_ms": 693,
       "error": null
     },
     {
@@ -86,16 +86,16 @@
       "site_name": "AIbase",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 1231,
+      "duration_ms": 1006,
       "error": null
     },
     {
       "site_id": "aihot",
       "site_name": "AI HOT",
-      "ok": false,
-      "item_count": 0,
-      "duration_ms": 11721,
-      "error": "522 Server Error: Connection Timeout with Origin Server for url: https://aihot.news/api/v1/items?mode=selected&window=24h&limit=100"
+      "ok": true,
+      "item_count": 20,
+      "duration_ms": 1247,
+      "error": null
     },
     {
       "site_id": "wesearch",
@@ -110,7 +110,7 @@
       "site_name": "NewsNow",
       "ok": true,
       "item_count": 130,
-      "duration_ms": 1515,
+      "duration_ms": 1881,
       "error": null
     },
     {
@@ -118,46 +118,42 @@
       "site_name": "WaytoAGI",
       "ok": true,
       "item_count": 7,
-      "duration_ms": 7852,
+      "duration_ms": 6103,
       "error": null
     },
     {
       "site_id": "opmlrss",
       "site_name": "OPML RSS",
       "ok": true,
-      "partial_failures": 1,
-      "item_count": 2255,
-      "duration_ms": 17561,
-      "error": "1 feeds failed",
+      "partial_failures": 0,
+      "item_count": 2355,
+      "duration_ms": 12891,
+      "error": null,
       "feed_count": 21,
       "effective_feed_count": 21,
-      "ok_feed_count": 20,
-      "failed_feed_count": 1,
+      "ok_feed_count": 21,
+      "failed_feed_count": 0,
       "skipped_feed_count": 0,
       "replaced_feed_count": 0
     }
   ],
-  "successful_sites": 15,
-  "failed_sites": [
-    "aihot"
-  ],
+  "successful_sites": 16,
+  "failed_sites": [],
   "zero_item_sites": [
     "curated_media",
     "wesearch"
   ],
   "empty_advanced_sources": [],
-  "fetched_raw_items": 3273,
-  "items_before_topic_filter": 1560,
-  "items_in_24h": 279,
+  "fetched_raw_items": 3393,
+  "items_before_topic_filter": 1604,
+  "items_in_24h": 292,
   "rss_opml": {
     "enabled": true,
     "path": "configured",
     "feed_total": 21,
     "effective_feed_total": 21,
-    "ok_feeds": 20,
-    "failed_feeds": [
-      "https://news.google.com/rss/search?q=site:apnews.com&hl=en-US&gl=US&ceid=US:en"
-    ],
+    "ok_feeds": 21,
+    "failed_feeds": [],
     "zero_item_feeds": [
       "https://36kr.com/feed"
     ],
@@ -172,7 +168,7 @@
         "effective_feed_url": "https://36kr.com/feed",
         "ok": true,
         "item_count": 0,
-        "duration_ms": 2287,
+        "duration_ms": 2280,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -185,10 +181,10 @@
         "feed_title": "AP World News",
         "feed_url": "https://news.google.com/rss/search?q=site:apnews.com&hl=en-US&gl=US&ceid=US:en",
         "effective_feed_url": "https://news.google.com/rss/search?q=site:apnews.com&hl=en-US&gl=US&ceid=US:en",
-        "ok": false,
-        "item_count": 0,
-        "duration_ms": 526,
-        "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=site:apnews.com&hl=en-US&gl=US&ceid=US:en",
+        "ok": true,
+        "item_count": 100,
+        "duration_ms": 119,
+        "error": null,
         "skipped": false,
         "skip_reason": null,
         "replaced": false,
@@ -202,7 +198,7 @@
         "effective_feed_url": "https://www.aljazeera.com/xml/rss/all.xml",
         "ok": true,
         "item_count": 25,
-        "duration_ms": 276,
+        "duration_ms": 139,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -217,7 +213,7 @@
         "effective_feed_url": "https://feeds.arstechnica.com/arstechnica/index",
         "ok": true,
         "item_count": 20,
-        "duration_ms": 264,
+        "duration_ms": 54,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -232,7 +228,7 @@
         "effective_feed_url": "https://feeds.bbci.co.uk/news/world/rss.xml",
         "ok": true,
         "item_count": 28,
-        "duration_ms": 112,
+        "duration_ms": 58,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -247,7 +243,7 @@
         "effective_feed_url": "https://www.france24.com/en/rss",
         "ok": true,
         "item_count": 24,
-        "duration_ms": 346,
+        "duration_ms": 165,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -262,7 +258,7 @@
         "effective_feed_url": "https://deepmind.google/blog/rss.xml",
         "ok": true,
         "item_count": 100,
-        "duration_ms": 75,
+        "duration_ms": 195,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -277,7 +273,7 @@
         "effective_feed_url": "https://www3.nhk.or.jp/rss/news/cat0.xml",
         "ok": true,
         "item_count": 7,
-        "duration_ms": 379,
+        "duration_ms": 671,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -292,7 +288,7 @@
         "effective_feed_url": "https://feeds.npr.org/1001/rss.xml",
         "ok": true,
         "item_count": 10,
-        "duration_ms": 283,
+        "duration_ms": 338,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -307,7 +303,7 @@
         "effective_feed_url": "https://www.nature.com/nature.rss",
         "ok": true,
         "item_count": 75,
-        "duration_ms": 252,
+        "duration_ms": 127,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -322,7 +318,7 @@
         "effective_feed_url": "https://openai.com/news/rss.xml",
         "ok": true,
         "item_count": 1490,
-        "duration_ms": 1137,
+        "duration_ms": 650,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -337,7 +333,7 @@
         "effective_feed_url": "https://techcrunch.com/feed/",
         "ok": true,
         "item_count": 20,
-        "duration_ms": 103,
+        "duration_ms": 136,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -352,7 +348,7 @@
         "effective_feed_url": "https://www.theverge.com/rss/index.xml",
         "ok": true,
         "item_count": 10,
-        "duration_ms": 861,
+        "duration_ms": 179,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -367,7 +363,7 @@
         "effective_feed_url": "https://www.wired.com/feed/rss",
         "ok": true,
         "item_count": 50,
-        "duration_ms": 251,
+        "duration_ms": 160,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -382,7 +378,7 @@
         "effective_feed_url": "https://sspai.com/feed",
         "ok": true,
         "item_count": 10,
-        "duration_ms": 3509,
+        "duration_ms": 2620,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -397,7 +393,7 @@
         "effective_feed_url": "https://plink.anyfeeder.com/newscn/whxw",
         "ok": true,
         "item_count": 100,
-        "duration_ms": 511,
+        "duration_ms": 555,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -412,7 +408,7 @@
         "effective_feed_url": "https://plink.anyfeeder.com/thepaper",
         "ok": true,
         "item_count": 21,
-        "duration_ms": 347,
+        "duration_ms": 221,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -427,7 +423,7 @@
         "effective_feed_url": "https://plink.anyfeeder.com/zaobao/realtime/china",
         "ok": true,
         "item_count": 24,
-        "duration_ms": 321,
+        "duration_ms": 243,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -442,7 +438,7 @@
         "effective_feed_url": "https://plink.anyfeeder.com/zaobao/realtime/world",
         "ok": true,
         "item_count": 24,
-        "duration_ms": 303,
+        "duration_ms": 192,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -457,7 +453,7 @@
         "effective_feed_url": "https://plink.anyfeeder.com/huxiu",
         "ok": true,
         "item_count": 200,
-        "duration_ms": 2431,
+        "duration_ms": 1451,
         "error": null,
         "skipped": false,
         "skip_reason": null,
@@ -472,7 +468,7 @@
         "effective_feed_url": "https://www.tmtpost.com/rss.xml",
         "ok": true,
         "item_count": 17,
-        "duration_ms": 2987,
+        "duration_ms": 2338,
         "error": null,
         "skipped": false,
         "skip_reason": null,
