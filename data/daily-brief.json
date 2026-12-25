@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T17:58:46.522994Z",
+  "generated_at": "2026-12-25T22:22:56.017604Z",
   "window_hours": 24,
-  "total_items": 20,
+  "total_items": 18,
   "items": [
     {
       "title": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! Yesterday Read full newsletter",
@@ -70,81 +70,48 @@
       "ai_score": 1.0
     },
     {
-      "title": "Claude Code 演示 /batch 命令并行处理大型代码任务",
-      "title_zh": "Claude Code 演示 /batch 命令并行处理大型代码任务",
-      "url": "https://x.com/adocomplete/status/2136175075129012321",
-      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
-      "source_tier_rank": 1,
-      "source_tier_label": "AI垂直源",
-      "published_at": "2026-12-24T19:00:00Z",
-      "ai_is_related": true,
-      "ai_score": 1.0
-    },
-    {
-      "title": "Claude Code 之父 Boris 如今的 CC 最佳实践",
-      "title_zh": "Claude Code 之父 Boris 如今的 CC 最佳实践",
-      "url": "https://waytoagi.feishu.cn/wiki/Q0O1wBvSji1aZek230bcFuNkn2g?from=from_copylink",
-      "source": "社区更新 · 2026-12-24",
-      "source_tier_rank": 2,
-      "source_tier_label": "社区更新",
-      "published_at": "2026-12-24T22:14:18.712248Z",
-      "ai_is_related": true,
-      "ai_score": 0.65
-    },
-    {
-      "title": "Eval | Agent Eval 全景图（2026.12）：12 条赛道，5 把标尺，如何判断一个 Agent 值不值得部署？",
-      "title_zh": "Eval | Agent Eval 全景图（2026.12）：12 条赛道，5 把标尺，如何判断一个 Agent 值不值得部署？",
-      "url": "https://waytoagi.feishu.cn/wiki/AMDnwfoDgis7NokpBcHcmp9tnef?from=from_copylink",
-      "source": "社区更新 · 2026-12-24",
-      "source_tier_rank": 2,
-      "source_tier_label": "社区更新",
-      "published_at": "2026-12-24T22:14:18.712248Z",
-      "ai_is_related": true,
-      "ai_score": 0.65
-    },
-    {
-      "title": "分享我的新版图文笔记Skill，Gemini Neon让排版更简单了。",
-      "title_zh": "分享我的新版图文笔记Skill，Gemini Neon让排版更简单了。",
-      "url": "https://waytoagi.feishu.cn/wiki/YGhnwkRcBiUUsmkzq2kccU6wnfd?from=from_copylink",
-      "source": "社区更新 · 2026-12-24",
-      "source_tier_rank": 2,
-      "source_tier_label": "社区更新",
-      "published_at": "2026-12-24T22:14:18.712248Z",
-      "ai_is_related": true,
-      "ai_score": 0.65
-    },
-    {
-      "title": "In agent swarms and in life: Slow is smooth and smooth is fast. Yesterday I ran 165 coding agent threads simultaneously. Today, it's just 24. GBrain merged just as much: 87 changes vs 86 over the same 17 hours, with 6...",
+      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
       "title_zh": null,
-      "url": "https://x.com/garrytan/status/2136219911873855935",
-      "source": "Follow Builders · X · Garry Tan",
-      "source_tier_rank": 2,
-      "source_tier_label": "Builders/X源",
-      "published_at": "2026-12-24T21:58:10Z",
-      "ai_is_related": false,
-      "ai_score": 0.57
+      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "source_tier_rank": 3,
+      "source_tier_label": "RSS/OPML",
+      "published_at": "2026-12-25T22:13:39Z",
+      "ai_is_related": true,
+      "ai_score": 0.67
     },
     {
-      "title": "OMG this was my nightmare all week... sending to my agent now, hopefully this is what I've been looking for! https://t.co/UAVZVE184l",
+      "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
       "title_zh": null,
-      "url": "https://x.com/garrytan/status/2136217885584617934",
-      "source": "Follow Builders · X · Garry Tan",
-      "source_tier_rank": 2,
-      "source_tier_label": "Builders/X源",
-      "published_at": "2026-12-24T21:50:07Z",
-      "ai_is_related": false,
-      "ai_score": 0.57
+      "url": "https://www.tmtpost.com/8253796.html",
+      "source": "钛媒体 TMTPost",
+      "source_tier_rank": 3,
+      "source_tier_label": "RSS/OPML",
+      "published_at": "2026-12-25T16:13:05Z",
+      "ai_is_related": true,
+      "ai_score": 0.67
     },
     {
-      "title": "Capy was what really taught me the power (and danger!) of agent swarms Conductor taught me to use multiple worktrees Capy Captains let me build a tiered organization of interlocking teams of agents working together ht...",
+      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
       "title_zh": null,
-      "url": "https://x.com/garrytan/status/2136214048333259074",
-      "source": "Follow Builders · X · Garry Tan",
-      "source_tier_rank": 2,
-      "source_tier_label": "Builders/X源",
-      "published_at": "2026-12-24T21:34:52Z",
-      "ai_is_related": false,
-      "ai_score": 0.57
+      "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
+      "source": "Al Jazeera English",
+      "source_tier_rank": 3,
+      "source_tier_label": "RSS/OPML",
+      "published_at": "2026-12-25T16:09:27Z",
+      "ai_is_related": true,
+      "ai_score": 0.67
+    },
+    {
+      "title": "沐曦股份：明年全球半导体供应链“非常紧张”，国产算力正加快从“能用”到“好用”",
+      "title_zh": "沐曦股份：明年全球半导体供应链“非常紧张”，国产算力正加快从“能用”到“好用”",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34787701",
+      "source": "澎湃新闻",
+      "source_tier_rank": 3,
+      "source_tier_label": "RSS/OPML",
+      "published_at": "2026-12-25T14:42:31Z",
+      "ai_is_related": true,
+      "ai_score": 0.71
     },
     {
       "title": "Kimi新模型干次活要8小时，但我震惊瘫坐了",
@@ -220,6 +187,17 @@
       "source_tier_rank": 5,
       "source_tier_label": "热议参考",
       "published_at": "2026-12-25T09:24:58.270000Z",
+      "ai_is_related": false,
+      "ai_score": 0.32
+    },
+    {
+      "title": "美团这波真省心，直接把整个本地生活装进了 Personal Agent",
+      "title_zh": "美团这波真省心，直接把整个本地生活装进了 Personal Agent",
+      "url": "https://juejin.cn/post/7721967598472609827",
+      "source": "juejin",
+      "source_tier_rank": 5,
+      "source_tier_label": "热议参考",
+      "published_at": "2026-12-25T03:08:07.272000Z",
       "ai_is_related": false,
       "ai_score": 0.32
     }
