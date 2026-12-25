@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T17:46:08.249089Z",
+  "generated_at": "2026-12-25T17:58:46.525293Z",
   "window_hours": 24,
-  "total_stories": 174,
+  "total_stories": 182,
   "stories": [
     {
       "story_id": "story_057d6c6c",
@@ -2291,13 +2291,20 @@
       "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
       "url": "https://news.ycombinator.com/item?id=51042083",
       "primary_url": "https://news.ycombinator.com/item?id=51042083",
-      "source_count": 3,
+      "source_count": 2,
       "source_names": [
-        "hackernews",
-        "HN Algolia · AI 24h",
-        "news.ycombinator.com"
+        "news.ycombinator.com",
+        "hackernews"
       ],
       "sources": [
+        {
+          "id": "53315f80ebe938244afc88f843ffe6d3209fc9f8",
+          "title": "Ask HN: Anthropic 是否使用已选择退出的 Claude 追踪数据来构建强化学习环境？",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "source": "news.ycombinator.com",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T17:51:46.211000Z"
+        },
         {
           "id": "329aa9c2565c583b7a84da6513fc215061fe56fd",
           "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
@@ -2315,11 +2322,11 @@
           "published_at": "2026-12-25T15:49:54Z"
         },
         {
-          "id": "03c588a69d526a9c183cafb627ce8846a32b9cae",
+          "id": "7416a439dafc04740e29fa41783fd971caf8c25e",
           "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
           "url": "https://news.ycombinator.com/item?id=51050528",
-          "source": "HN Algolia · AI 24h",
-          "site_id": "hackernews",
+          "source": "hackernews",
+          "site_id": "newsnow",
           "published_at": "2026-12-25T15:34:21Z"
         },
         {
@@ -2347,8 +2354,8 @@
           "published_at": "2026-12-24T18:55:44.506000Z"
         }
       ],
-      "item_count": 6,
-      "score": 9580
+      "item_count": 7,
+      "score": 9570
     },
     {
       "story_id": "story_227d78f6",
@@ -2420,7 +2427,7 @@
       "source_count": 2,
       "source_names": [
         "github.com",
-        "HN Algolia · AI 24h"
+        "Hacker News · 24h最热"
       ],
       "sources": [
         {
@@ -2432,16 +2439,60 @@
           "published_at": "2026-12-24T21:19:49.511000Z"
         },
         {
-          "id": "5b76a69e463cade3cf98acdc2337e303cbcf7beb",
+          "id": "6bc0869e3a6d90dfa4dc03e7cf29da75a79d3d0c",
           "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
           "url": "https://github.com/openai/codex/issues/70477",
-          "source": "HN Algolia · AI 24h",
-          "site_id": "hackernews",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
           "published_at": "2026-12-24T20:02:13Z"
         }
       ],
       "item_count": 2,
       "score": 9570
+    },
+    {
+      "story_id": "story_db0900e2",
+      "title": "Andreessen Horowitz backed ‘nudify’ and AI companion apps, watchdog says",
+      "url": "https://thenextweb.com/news/andreessen-horowitz-nudify-apps-ai-companions-watchdog",
+      "primary_url": "https://thenextweb.com/news/andreessen-horowitz-nudify-apps-ai-companions-watchdog",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "4c4473ab696e386b04878622ecda6c6d969e1dbe",
+          "title": "Andreessen Horowitz backed ‘nudify’ and AI companion apps, watchdog says",
+          "url": "https://thenextweb.com/news/andreessen-horowitz-nudify-apps-ai-companions-watchdog",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T17:45:19Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_2d842a82",
+      "title": "OpenAI plans its own retail spaces for its devices, job listings show",
+      "url": "https://thenextweb.com/news/openai-retail-spaces-hardware-job-listings",
+      "primary_url": "https://thenextweb.com/news/openai-retail-spaces-hardware-job-listings",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "2b7c5765190702d6693beb725dc6c7183585fa40",
+          "title": "OpenAI plans its own retail spaces for its devices, job listings show",
+          "url": "https://thenextweb.com/news/openai-retail-spaces-hardware-job-listings",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T17:28:54Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
     },
     {
       "story_id": "story_07857e96",
@@ -2460,6 +2511,138 @@
           "source": "producthunt",
           "site_id": "newsnow",
           "published_at": "2026-12-25T17:25:03.499000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_8f492780",
+      "title": "China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
+      "url": "https://www.techmeme.com/261225/p11",
+      "primary_url": "https://www.techmeme.com/261225/p11",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "3e0c8b0d22bb969da609f22c88987e66db61d8ac",
+          "title": "China's humanoid robot industry, expected to ship 50K+ robots in 2026, is showing signs of a bubble; nearly 30 companies have closed in the past two years (Financial Times)",
+          "url": "https://www.techmeme.com/261225/p11",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T17:25:01Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_0605e1fa",
+      "title": "Pope Leo says the AI era requires an 'awakening of our consciences' during Christmas speech",
+      "url": "https://www.businessinsider.com/pope-leo-xiv-christmas-message-ai-humanity-2026-12",
+      "primary_url": "https://www.businessinsider.com/pope-leo-xiv-christmas-message-ai-humanity-2026-12",
+      "source_count": 1,
+      "source_names": [
+        "Business Insider"
+      ],
+      "sources": [
+        {
+          "id": "edece0699ec7a1382e8e22a7a9e612cc248eeac1",
+          "title": "Pope Leo says the AI era requires an 'awakening of our consciences' during Christmas speech",
+          "url": "https://www.businessinsider.com/pope-leo-xiv-christmas-message-ai-humanity-2026-12",
+          "source": "Business Insider",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T17:16:20Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_76bf5ef4",
+      "title": "Anthropic’s AI sent developers 85,077 bug reports, and a quarter are fixed",
+      "url": "https://thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl",
+      "primary_url": "https://thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "72f4467e686bdab92821308cb7f9c8b7a2de6038",
+          "title": "Anthropic’s AI sent developers 85,077 bug reports, and a quarter are fixed",
+          "url": "https://thenextweb.com/news/anthropic-oss-scanner-85077-bug-reports-open-source-curl",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T17:10:52Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_4367d1d6",
+      "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+      "url": "https://microsprite.com",
+      "primary_url": "https://microsprite.com",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "sources": [
+        {
+          "id": "7c6e0052cce9dd5c2500b03d252b4790d455e898",
+          "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+          "url": "https://microsprite.com",
+          "source": "Hacker News",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T17:03:56Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_483291b0",
+      "title": "Japan approves a ¥160tn chip, AI, and robot plan, mostly private money",
+      "url": "https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus",
+      "primary_url": "https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "1a3911803ab1d621c7763f387eb1904f704a82e6",
+          "title": "Japan approves a ¥160tn chip, AI, and robot plan, mostly private money",
+          "url": "https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T16:54:49Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_6e0f4fbd",
+      "title": "Inside the bizarre virtual wedding of 17 OpenAI agents",
+      "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
+      "primary_url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
+      "source_count": 1,
+      "source_names": [
+        "Mashable"
+      ],
+      "sources": [
+        {
+          "id": "764927740a117e52c25edda825961ac13d2ac74c",
+          "title": "Inside the bizarre virtual wedding of 17 OpenAI agents",
+          "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
+          "source": "Mashable",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T16:54:36Z"
         }
       ],
       "item_count": 1,
@@ -2504,6 +2687,28 @@
           "source": "Hacker News · 24h最热",
           "site_id": "zeli",
           "published_at": "2026-12-25T16:21:01Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_5c0e044d",
+      "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+      "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en",
+      "primary_url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "sources": [
+        {
+          "id": "50714d3a00aac5473b78a85318d3c7d1a80c8878",
+          "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
+          "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en",
+          "source": "Hacker News",
+          "site_id": "techurls",
+          "published_at": "2026-12-25T16:13:28Z"
         }
       ],
       "item_count": 1,
@@ -3890,28 +4095,6 @@
           "source": "Slashdot",
           "site_id": "techurls",
           "published_at": "2026-12-24T18:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_0fdcb321",
-      "title": "Anthropic 的 AI 智能体“影子公司”",
-      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-      "primary_url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-      "source_count": 1,
-      "source_names": [
-        "the-decoder.com"
-      ],
-      "sources": [
-        {
-          "id": "14c536326c0d98ccd478ddf204f375870470d1d8",
-          "title": "Anthropic 的 AI 智能体“影子公司”",
-          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
-          "source": "the-decoder.com",
-          "site_id": "buzzing",
-          "published_at": "2026-12-24T17:51:46.035000Z"
         }
       ],
       "item_count": 1,
