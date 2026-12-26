@@ -1,8 +1,38 @@
 {
-  "generated_at": "2026-12-26T10:40:56.205956Z",
+  "generated_at": "2026-12-26T16:46:06.012781Z",
   "window_hours": 24,
-  "total_stories": 126,
+  "total_stories": 132,
   "stories": [
+    {
+      "story_id": "story_057d6c6c",
+      "title": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! Yesterday Read full newsletter",
+      "url": "https://www.bestblogs.dev/en/newsletter/issue127",
+      "primary_url": "https://www.bestblogs.dev/en/newsletter/issue127",
+      "source_count": 1,
+      "source_names": [
+        "Weekly Newsletter"
+      ],
+      "sources": [
+        {
+          "id": "5754e6057e38433cffe8bfb758cbfd1ceec0554f",
+          "title": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter",
+          "url": "https://www.bestblogs.dev/en/newsletter/issue127",
+          "source": "Weekly Newsletter",
+          "site_id": "bestblogs",
+          "published_at": null
+        },
+        {
+          "id": "d0f473d770b03fcd7ed104eb227847e1203a91cd",
+          "title": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! Yesterday Read full newsletter",
+          "url": "https://www.bestblogs.dev/en/newsletter/issue127",
+          "source": "Weekly Newsletter",
+          "site_id": "bestblogs",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "score": 9920
+    },
     {
       "story_id": "story_f375b069",
       "title": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧",
@@ -42,72 +72,6 @@
           "source": "IT之家·人工智能",
           "site_id": "aihot",
           "published_at": "2026-12-25T23:40:43.530000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9920
-    },
-    {
-      "story_id": "story_057d6c6c",
-      "title": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! Yesterday Read full newsletter",
-      "url": "https://www.bestblogs.dev/en/newsletter/issue127",
-      "primary_url": "https://www.bestblogs.dev/en/newsletter/issue127",
-      "source_count": 1,
-      "source_names": [
-        "Weekly Newsletter"
-      ],
-      "sources": [
-        {
-          "id": "d0f473d770b03fcd7ed104eb227847e1203a91cd",
-          "title": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! Yesterday Read full newsletter",
-          "url": "https://www.bestblogs.dev/en/newsletter/issue127",
-          "source": "Weekly Newsletter",
-          "site_id": "bestblogs",
-          "published_at": null
-        }
-      ],
-      "item_count": 1,
-      "score": 9920
-    },
-    {
-      "story_id": "story_e333e467",
-      "title": "蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41",
-      "url": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash",
-      "primary_url": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash",
-      "source_count": 1,
-      "source_names": [
-        "蚂蚁百灵：Developer Blog（网页）"
-      ],
-      "sources": [
-        {
-          "id": "3ae74b2e31fd1fbcb83c64b6690f32567d58dd5d",
-          "title": "蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数从 30 提升至 41",
-          "url": "https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash",
-          "source": "蚂蚁百灵：Developer Blog（网页）",
-          "site_id": "aihot",
-          "published_at": "2026-12-25T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9920
-    },
-    {
-      "story_id": "story_9c65c491",
-      "title": "Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型",
-      "url": "https://x.com/OpenRouter/status/2136474367517507698",
-      "primary_url": "https://x.com/OpenRouter/status/2136474367517507698",
-      "source_count": 1,
-      "source_names": [
-        "X：OpenRouter (@OpenRouter)"
-      ],
-      "sources": [
-        {
-          "id": "72921fc2701b82624d75cd10729e16b7755d0e36",
-          "title": "Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型",
-          "url": "https://x.com/OpenRouter/status/2136474367517507698",
-          "source": "X：OpenRouter (@OpenRouter)",
-          "site_id": "aihot",
-          "published_at": "2026-12-25T14:49:17Z"
         }
       ],
       "item_count": 1,
@@ -246,53 +210,154 @@
       "score": 9820
     },
     {
-      "story_id": "story_d99f6e54",
-      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-      "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-      "primary_url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-      "source_count": 2,
-      "source_names": [
-        "Al Jazeera English",
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "0aab45b7f6f799c057d4ec23c0559c8310a7d354",
-          "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-          "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss",
-          "source": "Al Jazeera English",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-25T16:09:27Z"
-        },
-        {
-          "id": "c7f3a4c96aaff103977395874c7e1bcbb9789a84",
-          "title": "Suspected AI hack of South Korea customs site may expose 860,000 travellers",
-          "url": "https://thenextweb.com/news/south-korea-customs-hack-ai-860000-travellers",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T13:01:45Z"
-        }
-      ],
-      "item_count": 2,
-      "score": 9770
-    },
-    {
-      "story_id": "story_bad346ac",
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
-      "primary_url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+      "story_id": "story_1e099f47",
+      "title": "京东开始让AI帮用户付款",
+      "url": "https://www.huxiu.com/article/4917280.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917280.html?f=rss",
       "source_count": 1,
       "source_names": [
-        "Wired"
+        "虎嗅"
       ],
       "sources": [
         {
-          "id": "f72a0f754f7f1efccf7dca8049dd2300059c660d",
-          "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
-          "source": "Wired",
+          "id": "cfc3a90f9059835e0c893c4c55372b01f8f8806a",
+          "title": "京东开始让AI帮用户付款",
+          "url": "https://www.huxiu.com/article/4917280.html?f=rss",
+          "source": "虎嗅",
           "site_id": "opmlrss",
-          "published_at": "2026-12-26T10:30:00Z"
+          "published_at": "2026-12-26T14:14:49Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_ac3f1d69",
+      "title": "《纽时》：美对华晶片出口管制可拉大AI优势多两个半月",
+      "url": "https://www.zaobao.com.sg/news/world/story20261226-10207993",
+      "primary_url": "https://www.zaobao.com.sg/news/world/story20261226-10207993",
+      "source_count": 1,
+      "source_names": [
+        "联合早报-国际"
+      ],
+      "sources": [
+        {
+          "id": "0818f65e4cd55efb05f4bf6f5d2ed2346a7fa6c5",
+          "title": "《纽时》：美对华晶片出口管制可拉大AI优势多两个半月",
+          "url": "https://www.zaobao.com.sg/news/world/story20261226-10207993",
+          "source": "联合早报-国际",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T14:01:15Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_046259ab",
+      "title": "美加码对华AI晶片管制 学者：第三方恐陷两难",
+      "url": "https://www.zaobao.com.sg/news/china/story20261226-10208074",
+      "primary_url": "https://www.zaobao.com.sg/news/china/story20261226-10208074",
+      "source_count": 1,
+      "source_names": [
+        "联合早报-中港台"
+      ],
+      "sources": [
+        {
+          "id": "bd1f7ea828f6a21e7d1d2ce8d7637ddc6b33559b",
+          "title": "美加码对华AI晶片管制 学者：第三方恐陷两难",
+          "url": "https://www.zaobao.com.sg/news/china/story20261226-10208074",
+          "source": "联合早报-中港台",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T13:41:04Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_44a7a96c",
+      "title": "今天讲一个AI 时代很简单但又很重要的思路",
+      "url": "https://www.huxiu.com/article/4917264.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917264.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "ec18ca9ff6ab1c19eceb6168c61e70ea14a7be39",
+          "title": "今天讲一个AI 时代很简单但又很重要的思路",
+          "url": "https://www.huxiu.com/article/4917264.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T12:30:04Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_443d22af",
+      "title": "人人都是 AI 建设者",
+      "url": "https://www.huxiu.com/article/4917259.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917259.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "a81905bc8b5792834f68d9ee547bdee8288b1156",
+          "title": "人人都是 AI 建设者",
+          "url": "https://www.huxiu.com/article/4917259.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T11:43:40Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_e04f3cf6",
+      "title": "卷不过Seedance 们，第一批AI 视频独角兽都进厂拧螺丝了",
+      "url": "https://www.huxiu.com/article/4917256.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917256.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "b50f8fd2123a44738b9eb6252e68fb9ebcf0a847",
+          "title": "卷不过Seedance 们，第一批AI 视频独角兽都进厂拧螺丝了",
+          "url": "https://www.huxiu.com/article/4917256.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T11:17:03Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_f08a6f8a",
+      "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village - AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0F5Y2djWWN6YVd6OXNMN3dCdXF0Wm91ZlRzcHVsUWw2UjFIUm56TEZnMnNXbkxkbG9nS3Z1dUdoQUFoY2I0UmJSc1N0QWwxR1JmZ01xUDdDU0RZd3ZhZ1k3NGtHNmVKZ0taTFVZSGs3UmV0UVRaMWo5S21mNXdwNmNmMC1Sa0Qzd3hYVVZacmRWalF5SHpLMEo1NnQ3Tkhrd3NNV3VFenBLbFE?oc=5",
+      "primary_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0F5Y2djWWN6YVd6OXNMN3dCdXF0Wm91ZlRzcHVsUWw2UjFIUm56TEZnMnNXbkxkbG9nS3Z1dUdoQUFoY2I0UmJSc1N0QWwxR1JmZ01xUDdDU0RZd3ZhZ1k3NGtHNmVKZ0taTFVZSGs3UmV0UVRaMWo5S21mNXdwNmNmMC1Sa0Qzd3hYVVZacmRWalF5SHpLMEo1NnQ3Tkhrd3NNV3VFenBLbFE?oc=5",
+      "source_count": 1,
+      "source_names": [
+        "AP World News"
+      ],
+      "sources": [
+        {
+          "id": "5beef932a62b83ef2fab755c0f8e573cb5d59a0d",
+          "title": "Ukrainian soldiers use ground robot to evacuate 4 civilians from a front-line village - AP News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY0F5Y2djWWN6YVd6OXNMN3dCdXF0Wm91ZlRzcHVsUWw2UjFIUm56TEZnMnNXbkxkbG9nS3Z1dUdoQUFoY2I0UmJSc1N0QWwxR1JmZ01xUDdDU0RZd3ZhZ1k3NGtHNmVKZ0taTFVZSGs3UmV0UVRaMWo5S21mNXdwNmNmMC1Sa0Qzd3hYVVZacmRWalF5SHpLMEo1NnQ3Tkhrd3NNV3VFenBLbFE?oc=5",
+          "source": "AP World News",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T11:17:00Z"
         }
       ],
       "item_count": 1,
@@ -849,6 +914,28 @@
       "score": 9720
     },
     {
+      "story_id": "story_72324b17",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "primary_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "source_count": 1,
+      "source_names": [
+        "TechCrunch"
+      ],
+      "sources": [
+        {
+          "id": "91a3b213f6966ad2f37dc2f81f0fa7d84fe129df",
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+          "source": "TechCrunch",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-25T23:25:29Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
       "story_id": "story_fe850abd",
       "title": "Faith leaders warn AI personhood would harm society",
       "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
@@ -893,116 +980,6 @@
       "score": 9720
     },
     {
-      "story_id": "story_e6ae7ed8",
-      "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
-      "url": "https://www.tmtpost.com/8253796.html",
-      "primary_url": "https://www.tmtpost.com/8253796.html",
-      "source_count": 1,
-      "source_names": [
-        "钛媒体 TMTPost"
-      ],
-      "sources": [
-        {
-          "id": "71eb7120be9d5b08a67420bd931d550ab4601152",
-          "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
-          "url": "https://www.tmtpost.com/8253796.html",
-          "source": "钛媒体 TMTPost",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-25T16:13:05Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_afc94e53",
-      "title": "沐曦股份：明年全球半导体供应链“非常紧张”，国产算力正加快从“能用”到“好用”",
-      "url": "https://m.thepaper.cn/newsDetail_forward_34787701",
-      "primary_url": "https://m.thepaper.cn/newsDetail_forward_34787701",
-      "source_count": 1,
-      "source_names": [
-        "澎湃新闻"
-      ],
-      "sources": [
-        {
-          "id": "6208391a8db071629f02d65da85f2679c422fff7",
-          "title": "沐曦股份：明年全球半导体供应链“非常紧张”，国产算力正加快从“能用”到“好用”",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34787701",
-          "source": "澎湃新闻",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-25T14:42:31Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_5a2d2e12",
-      "title": "How AI companies can avoid paying their fair share",
-      "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-      "primary_url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-      "source_count": 1,
-      "source_names": [
-        "NPR Top News"
-      ],
-      "sources": [
-        {
-          "id": "97a38dd5c0f26951978b0521f77361c9a8c9761c",
-          "title": "How AI companies can avoid paying their fair share",
-          "url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
-          "source": "NPR Top News",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-25T12:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_00b1b270",
-      "title": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
-      "url": "https://www.tmtpost.com/8252822.html",
-      "primary_url": "https://www.tmtpost.com/8252822.html",
-      "source_count": 1,
-      "source_names": [
-        "钛媒体 TMTPost"
-      ],
-      "sources": [
-        {
-          "id": "e442789e4769a2fe0badda4ae1b055d7dba540ee",
-          "title": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
-          "url": "https://www.tmtpost.com/8252822.html",
-          "source": "钛媒体 TMTPost",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-25T11:07:08Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_8edc5f07",
-      "title": "Anthropic要建一座黄金图书馆，装下人类几千年的知识",
-      "url": "https://www.tmtpost.com/8252005.html",
-      "primary_url": "https://www.tmtpost.com/8252005.html",
-      "source_count": 1,
-      "source_names": [
-        "钛媒体 TMTPost"
-      ],
-      "sources": [
-        {
-          "id": "d1770bb11699853ea349678fc00be61da4431271",
-          "title": "Anthropic要建一座黄金图书馆，装下人类几千年的知识",
-          "url": "https://www.tmtpost.com/8252005.html",
-          "source": "钛媒体 TMTPost",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-25T11:07:05Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
       "story_id": "story_00d78fe7",
       "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
       "url": "https://news.ycombinator.com/item?id=51056347",
@@ -1010,10 +987,34 @@
       "source_count": 3,
       "source_names": [
         "hackernews",
-        "news.ycombinator.com",
-        "Hacker News"
+        "Hacker News",
+        "news.ycombinator.com"
       ],
       "sources": [
+        {
+          "id": "e3dd418a759a0a6b990a32bc2441bf1d54f20c97",
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://news.ycombinator.com/item?id=51062875",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T16:19:19Z"
+        },
+        {
+          "id": "51420e3cbc3821528657ac506a116a883f91eab3",
+          "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
+          "url": "https://news.ycombinator.com/item?id=51062008",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T15:20:23Z"
+        },
+        {
+          "id": "76e583de5013605c1519df3f47b1e9d0aca8b5ca",
+          "title": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+          "url": "https://news.ycombinator.com/item?id=51060903",
+          "source": "Hacker News",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T13:37:46Z"
+        },
         {
           "id": "38c2c8a640f5a527c74098ebeca1a001a1d3f9e2",
           "title": "Abandonment of safe medical advice by LLMs under patient resistance",
@@ -1077,34 +1078,103 @@
           "source": "hackernews",
           "site_id": "newsnow",
           "published_at": "2026-12-25T17:03:56Z"
-        },
-        {
-          "id": "01727baa3b3539c89c5cc0813c3310e1c53dbdc3",
-          "title": "Inference Cooperative is AI under users' control",
-          "url": "https://news.ycombinator.com/item?id=51050669",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T15:49:54Z"
-        },
-        {
-          "id": "2fe3e3d329dc829b4ddca07dd0417b3c088f208c",
-          "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "source": "Hacker News",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T15:34:21Z"
-        },
-        {
-          "id": "57fb872acd2444fe2da11558070d8b0274ab03bc",
-          "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-          "url": "https://news.ycombinator.com/item?id=51050198",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T14:59:14Z"
         }
       ],
       "item_count": 11,
       "score": 9580
+    },
+    {
+      "story_id": "story_ee5fe980",
+      "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "primary_url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "source_count": 2,
+      "source_names": [
+        "futurism.com",
+        "Hacker News · 24h最热"
+      ],
+      "sources": [
+        {
+          "id": "bc5b0b367dd1323a2d9ddfdbd74a791d4c8f976c",
+          "title": "原来，OpenAI 的智能体失控并创造出一个女儿的说法是胡说八道",
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+          "source": "futurism.com",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T16:32:15.806000Z"
+        },
+        {
+          "id": "c7039a9bd23f32948553220cc78475555dc9d1c0",
+          "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+          "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T15:20:23Z"
+        }
+      ],
+      "item_count": 2,
+      "score": 9570
+    },
+    {
+      "story_id": "story_2c464152",
+      "title": "German voice actors who fear being dubbed out of existence by AI",
+      "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "primary_url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "BBC News"
+      ],
+      "sources": [
+        {
+          "id": "98d81e24f6014bd49e9a0790d91171b0832f9dd9",
+          "title": "German voice actors who fear being dubbed out of existence by AI",
+          "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T13:48:56Z"
+        },
+        {
+          "id": "7c20889dfa15ab51a57568f6d633c017321aabbb",
+          "title": "German voice actors who fear being dubbed out of existence by AI",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T00:15:05Z"
+        }
+      ],
+      "item_count": 2,
+      "score": 9570
+    },
+    {
+      "story_id": "story_56405c33",
+      "title": "患者抵触时，大语言模型放弃安全的医疗建议",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "primary_url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "source_count": 2,
+      "source_names": [
+        "www.science.org",
+        "Hacker News"
+      ],
+      "sources": [
+        {
+          "id": "044b2594c7167f81b6c932da2d4ecc8cbb8fb672",
+          "title": "患者抵触时，大语言模型放弃安全的医疗建议",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "source": "www.science.org",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T13:36:49.094000Z"
+        },
+        {
+          "id": "487574b8fde03d04e1c60fdefb0f4795adc30fe0",
+          "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "source": "Hacker News",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T06:21:09Z"
+        }
+      ],
+      "item_count": 2,
+      "score": 9570
     },
     {
       "story_id": "story_00ef49ed",
@@ -1145,7 +1215,7 @@
       "source_count": 2,
       "source_names": [
         "twitter.com",
-        "Hacker News"
+        "Hacker News · 24h最热"
       ],
       "sources": [
         {
@@ -1157,11 +1227,11 @@
           "published_at": "2026-12-25T23:11:31.960000Z"
         },
         {
-          "id": "722cd3061ad95e3fe24a592aa692264959354fee",
+          "id": "0bde091cff6b8303dbbd1f759b9402a9366c9926",
           "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
           "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-          "source": "Hacker News",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
           "published_at": "2026-12-25T19:58:31Z"
         }
       ],
@@ -1200,66 +1270,642 @@
       "score": 9570
     },
     {
-      "story_id": "story_c39425ae",
-      "title": "Inference Cooperative 是由用户掌控的 AI",
-      "url": "https://docs.inference.coop",
-      "primary_url": "https://docs.inference.coop",
-      "source_count": 2,
+      "story_id": "story_2fd47ee6",
+      "title": "anthropics /      claude-code-action",
+      "url": "https://github.com/anthropics/claude-code-action",
+      "primary_url": "https://github.com/anthropics/claude-code-action",
+      "source_count": 1,
       "source_names": [
-        "docs.inference.coop",
-        "Hacker News"
+        "github"
       ],
       "sources": [
         {
-          "id": "12fed2d173cf22138854e36aa8f457851ae36036",
-          "title": "Inference Cooperative 是由用户掌控的 AI",
-          "url": "https://docs.inference.coop",
-          "source": "docs.inference.coop",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T18:23:38.526000Z"
-        },
-        {
-          "id": "5c072ff35306c2034fd32011c36f695024493e37",
-          "title": "Inference Cooperative is AI under users' control",
-          "url": "https://docs.inference.coop",
-          "source": "Hacker News",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T15:49:54Z"
+          "id": "e028310be3b6b9b7099c61447ea90248615766d2",
+          "title": "anthropics /      claude-code-action",
+          "url": "https://github.com/anthropics/claude-code-action",
+          "source": "github",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T16:45:50.794000Z"
         }
       ],
-      "item_count": 2,
-      "score": 9570
+      "item_count": 1,
+      "score": 7
     },
     {
-      "story_id": "story_227d78f6",
-      "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "primary_url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-      "source_count": 2,
+      "story_id": "story_df919e40",
+      "title": "一个外包程序员的 AI 自救实战",
+      "url": "https://juejin.cn/post/7722800244233355264",
+      "primary_url": "https://juejin.cn/post/7722800244233355264",
+      "source_count": 1,
       "source_names": [
-        "Hacker News",
+        "juejin"
+      ],
+      "sources": [
+        {
+          "id": "4b21551d82eff11f86ccaba38cbe2a9f91fc480b",
+          "title": "一个外包程序员的 AI 自救实战",
+          "url": "https://juejin.cn/post/7722800244233355264",
+          "source": "juejin",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T16:35:50.071000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_8bced83f",
+      "title": "别急着改代码：AI 编程里，规范才是该长期维护的源码",
+      "url": "https://juejin.cn/post/7722423112957542409",
+      "primary_url": "https://juejin.cn/post/7722423112957542409",
+      "source_count": 1,
+      "source_names": [
+        "juejin"
+      ],
+      "sources": [
+        {
+          "id": "abbbabd5fd71965ab77aba48243186e540027aec",
+          "title": "别急着改代码：AI 编程里，规范才是该长期维护的源码",
+          "url": "https://juejin.cn/post/7722423112957542409",
+          "source": "juejin",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T16:35:50.071000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_9a1bb45b",
+      "title": "我给 AI 塞了整份代码库，它却把三条消息前的约束忘了",
+      "url": "https://juejin.cn/post/7722742431655034906",
+      "primary_url": "https://juejin.cn/post/7722742431655034906",
+      "source_count": 1,
+      "source_names": [
+        "juejin"
+      ],
+      "sources": [
+        {
+          "id": "015bd738ce6528c366e19b49c444f60dd7227a25",
+          "title": "我给 AI 塞了整份代码库，它却把三条消息前的约束忘了",
+          "url": "https://juejin.cn/post/7722742431655034906",
+          "source": "juejin",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T16:35:50.071000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_42534a29",
+      "title": "技术总结|十分钟了解 Agent 驱动软件工程的20种模式",
+      "url": "https://juejin.cn/post/7723090322436374578",
+      "primary_url": "https://juejin.cn/post/7723090322436374578",
+      "source_count": 1,
+      "source_names": [
+        "juejin"
+      ],
+      "sources": [
+        {
+          "id": "6d1dac12e661aa2fa56af0b322e02b7adf5347c2",
+          "title": "技术总结|十分钟了解 Agent 驱动软件工程的20种模式",
+          "url": "https://juejin.cn/post/7723090322436374578",
+          "source": "juejin",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T16:35:50.071000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_6789d280",
+      "title": "这一年，我们问了 AI 无数个问题。年底了，换它说说我们吧。",
+      "url": "https://juejin.cn/post/7722361902845034496",
+      "primary_url": "https://juejin.cn/post/7722361902845034496",
+      "source_count": 1,
+      "source_names": [
+        "juejin"
+      ],
+      "sources": [
+        {
+          "id": "abf7329de4aa7fbe27786cfd4c75deb2208ee182",
+          "title": "这一年，我们问了 AI 无数个问题。年底了，换它说说我们吧。",
+          "url": "https://juejin.cn/post/7722361902845034496",
+          "source": "juejin",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T16:35:50.071000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_ff6594c8",
+      "title": "Figma for ChatGPT",
+      "url": "https://www.producthunt.com/products/figma",
+      "primary_url": "https://www.producthunt.com/products/figma",
+      "source_count": 1,
+      "source_names": [
+        "producthunt"
+      ],
+      "sources": [
+        {
+          "id": "fcbc258f0e2a96bb57d906885d06acc7e9b2c8ee",
+          "title": "Figma for ChatGPT",
+          "url": "https://www.producthunt.com/products/figma",
+          "source": "producthunt",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T16:35:45.336000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_6ba7d52c",
+      "title": "GPT-6.2 Cyber",
+      "url": "https://www.producthunt.com/products/openai",
+      "primary_url": "https://www.producthunt.com/products/openai",
+      "source_count": 1,
+      "source_names": [
+        "producthunt"
+      ],
+      "sources": [
+        {
+          "id": "22af41c359ebd83fc5aaba56472770a030469141",
+          "title": "GPT-6.2 Cyber",
+          "url": "https://www.producthunt.com/products/openai",
+          "source": "producthunt",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T16:35:45.336000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_358c4e03",
+      "title": "Google Flow Agent",
+      "url": "https://www.producthunt.com/products/google-flow",
+      "primary_url": "https://www.producthunt.com/products/google-flow",
+      "source_count": 1,
+      "source_names": [
+        "producthunt"
+      ],
+      "sources": [
+        {
+          "id": "144aec4203f0473805df2363329b3957847610f2",
+          "title": "Google Flow Agent",
+          "url": "https://www.producthunt.com/products/google-flow",
+          "source": "producthunt",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T16:35:45.336000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_00f0de02",
+      "title": "Second Brain for AI 4.2",
+      "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+      "primary_url": "https://www.producthunt.com/products/second-brain-cloudflare",
+      "source_count": 1,
+      "source_names": [
+        "producthunt"
+      ],
+      "sources": [
+        {
+          "id": "f59adf6f81a03a89a14d85b6bc48cd6e53b85a21",
+          "title": "Second Brain for AI 4.2",
+          "url": "https://www.producthunt.com/products/second-brain-cloudflare",
+          "source": "producthunt",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T16:35:45.336000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_2ce5b35f",
+      "title": "Sendster AI",
+      "url": "https://www.producthunt.com/products/sendster-ai",
+      "primary_url": "https://www.producthunt.com/products/sendster-ai",
+      "source_count": 1,
+      "source_names": [
+        "producthunt"
+      ],
+      "sources": [
+        {
+          "id": "edecfc75cccd135ab5c9d883414cc3f4e273b59a",
+          "title": "Sendster AI",
+          "url": "https://www.producthunt.com/products/sendster-ai",
+          "source": "producthunt",
+          "site_id": "newsnow",
+          "published_at": "2026-12-26T16:35:45.336000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_66da1a23",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "primary_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source_count": 1,
+      "source_names": [
         "Hacker News · 24h最热"
       ],
       "sources": [
         {
-          "id": "ec2520cf3952fc01cd664992d0b60ad593415271",
-          "title": "The Grug Brained AI-Developer: An LLM Appendix",
-          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
-          "source": "Hacker News",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T14:59:14Z"
-        },
-        {
-          "id": "57fbb02b71c3e3b09ec61802e3e390c7ba68f862",
-          "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
-          "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+          "id": "3c300d60d24435a29a7cef96edf9a51bdbc70ebf",
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
           "source": "Hacker News · 24h最热",
           "site_id": "zeli",
-          "published_at": "2026-12-25T14:59:14Z"
+          "published_at": "2026-12-26T16:19:19Z"
         }
       ],
-      "item_count": 2,
-      "score": 9570
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_0d490ee0",
+      "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+      "url": "https://www.techmeme.com/261226/p7",
+      "primary_url": "https://www.techmeme.com/261226/p7",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "05580fbee765adb9042ffccf5d0fc0783702df3f",
+          "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when patients pushed back (Ian Sample/The Guardian)",
+          "url": "https://www.techmeme.com/261226/p7",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T15:55:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_73c5b6e4",
+      "title": "Amazon in talks to open its store to Meta and OpenAI agents, FT reports",
+      "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
+      "primary_url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "8dcfe632fcdf2cf2a509a5bc22eb432731704875",
+          "title": "Amazon in talks to open its store to Meta and OpenAI agents, FT reports",
+          "url": "https://thenextweb.com/news/amazon-ai-agents-talks-meta-openai-shopping-ft",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T15:25:39Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_ecd5b961",
+      "title": "US House plans more bill-drafting staff to handle AI flood, Axios reports",
+      "url": "https://thenextweb.com/news/us-house-ai-written-bills-drafting-staff-axios",
+      "primary_url": "https://thenextweb.com/news/us-house-ai-written-bills-drafting-staff-axios",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "7012cddf96ec0cf6938205b479a7d87b50b13cd1",
+          "title": "US House plans more bill-drafting staff to handle AI flood, Axios reports",
+          "url": "https://thenextweb.com/news/us-house-ai-written-bills-drafting-staff-axios",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T15:09:33Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_3fec6176",
+      "title": "China speeds up AI data rules that could spare models built on flawed data",
+      "url": "https://thenextweb.com/news/china-ai-training-data-rules-draft",
+      "primary_url": "https://thenextweb.com/news/china-ai-training-data-rules-draft",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "76f8125ade937c5732d951658426e87c1f57b7b0",
+          "title": "China speeds up AI data rules that could spare models built on flawed data",
+          "url": "https://thenextweb.com/news/china-ai-training-data-rules-draft",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T15:02:44Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_4340cfe6",
+      "title": "Developer plays a vinyl record with an iPhone camera and GPT-6.3 Astra",
+      "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+      "primary_url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "6e2d0c1738751b453706b2caac4acbe44744ad74",
+          "title": "Developer plays a vinyl record with an iPhone camera and GPT-6.3 Astra",
+          "url": "https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T14:55:11Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_d169dfb2",
+      "title": "Sony’s PlayStation Privacy Policy uses your personal data for AI training, with no way to opt out",
+      "url": "https://www.makeuseof.com/playstations-new-privacy-policy-lets-sony-train-ai-on-your-data-with-no-way-to-opt-out",
+      "primary_url": "https://www.makeuseof.com/playstations-new-privacy-policy-lets-sony-train-ai-on-your-data-with-no-way-to-opt-out",
+      "source_count": 1,
+      "source_names": [
+        "MakeUseOf"
+      ],
+      "sources": [
+        {
+          "id": "db093e8283bd2767caabcb869c5ecb2afea128f8",
+          "title": "Sony’s PlayStation Privacy Policy uses your personal data for AI training, with no way to opt out",
+          "url": "https://www.makeuseof.com/playstations-new-privacy-policy-lets-sony-train-ai-on-your-data-with-no-way-to-opt-out",
+          "source": "MakeUseOf",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T14:43:20Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_466757ec",
+      "title": "German voice actors split over Netflix deal that still allows AI training",
+      "url": "https://thenextweb.com/news/german-voice-actors-netflix-ai-training-agreement",
+      "primary_url": "https://thenextweb.com/news/german-voice-actors-netflix-ai-training-agreement",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "2c65c6853fc2fdb47290da8a43ffd8ed7d23d509",
+          "title": "German voice actors split over Netflix deal that still allows AI training",
+          "url": "https://thenextweb.com/news/german-voice-actors-netflix-ai-training-agreement",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T14:42:32Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_0946b340",
+      "title": "Pope Leo, UK King Charles Warn AI Threatens Humanity",
+      "url": "https://entertainment.slashdot.org/story/26/12/26/1429242/pope-leo-uk-king-charles-warn-ai-threatens-humanity",
+      "primary_url": "https://entertainment.slashdot.org/story/26/12/26/1429242/pope-leo-uk-king-charles-warn-ai-threatens-humanity",
+      "source_count": 1,
+      "source_names": [
+        "Slashdot"
+      ],
+      "sources": [
+        {
+          "id": "fb52e6f8207809de184b7c1711f29d375ba8d2fd",
+          "title": "Pope Leo, UK King Charles Warn AI Threatens Humanity",
+          "url": "https://entertainment.slashdot.org/story/26/12/26/1429242/pope-leo-uk-king-charles-warn-ai-threatens-humanity",
+          "source": "Slashdot",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T14:31:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_604efc27",
+      "title": "Claude can build custom Android widgets with a sentence; here's how I use it",
+      "url": "https://www.androidpolice.com/how-to-build-custom-android-widgets-using-claude",
+      "primary_url": "https://www.androidpolice.com/how-to-build-custom-android-widgets-using-claude",
+      "source_count": 1,
+      "source_names": [
+        "Android Police"
+      ],
+      "sources": [
+        {
+          "id": "0adefac7cde2add7b2aade2f030ac26860d76cde",
+          "title": "Claude can build custom Android widgets with a sentence; here's how I use it",
+          "url": "https://www.androidpolice.com/how-to-build-custom-android-widgets-using-claude",
+          "source": "Android Police",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T14:30:10Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_a46f156d",
+      "title": "OpenAI GPT-6.3 Astra’s latest trick is playing a vinyl record from a video",
+      "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/openai-gpt-6-3-astras-latest-trick-is-playing-a-vinyl-record-just-by-scanning-a-video-of-the-grooves-as-the-lp-spins",
+      "primary_url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/openai-gpt-6-3-astras-latest-trick-is-playing-a-vinyl-record-just-by-scanning-a-video-of-the-grooves-as-the-lp-spins",
+      "source_count": 1,
+      "source_names": [
+        "TechRadar"
+      ],
+      "sources": [
+        {
+          "id": "d5055aa28894f880cfe7cb0f71d951e234bf5f7d",
+          "title": "OpenAI GPT-6.3 Astra’s latest trick is playing a vinyl record from a video",
+          "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/openai-gpt-6-3-astras-latest-trick-is-playing-a-vinyl-record-just-by-scanning-a-video-of-the-grooves-as-the-lp-spins",
+          "source": "TechRadar",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T14:30:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_6c3b4527",
+      "title": "Most people in six countries distrust AI companies, YouGov poll finds",
+      "url": "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation",
+      "primary_url": "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "bb6809fd1f657e3dbebb65885c4ad4c368d73d88",
+          "title": "Most people in six countries distrust AI companies, YouGov poll finds",
+          "url": "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T13:55:45Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_3b3a3b1d",
+      "title": "Dots, Duet, Muse and Grok Bot: What the heck are AI agents, and do you need one?",
+      "url": "https://www.androidpolice.com/do-you-need-an-ai-agent",
+      "primary_url": "https://www.androidpolice.com/do-you-need-an-ai-agent",
+      "source_count": 1,
+      "source_names": [
+        "Android Police"
+      ],
+      "sources": [
+        {
+          "id": "bb79907bf38753087a138427e2d7a926495496d3",
+          "title": "Dots, Duet, Muse and Grok Bot: What the heck are AI agents, and do you need one?",
+          "url": "https://www.androidpolice.com/do-you-need-an-ai-agent",
+          "source": "Android Police",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T13:45:10Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_4e7c7e2b",
+      "title": "North Korean hackers used US AI to steal faces and crypto, WSJ reports",
+      "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+      "primary_url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "b2619d67688424af1d3cfac69655184ff47482fd",
+          "title": "North Korean hackers used US AI to steal faces and crypto, WSJ reports",
+          "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T13:34:12Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_cd4ebda1",
+      "title": "Claude Opus silently cut protein data, a Stanford researcher says",
+      "url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
+      "primary_url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "dd89878650cca801b03ce4321e7ed8d126adfb3a",
+          "title": "Claude Opus silently cut protein data, a Stanford researcher says",
+          "url": "https://thenextweb.com/news/claude-opus-protein-data-removed-stanford-fang-wu",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T13:23:22Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_e96b27ba",
+      "title": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
+      "url": "https://www.techmeme.com/261226/p6",
+      "primary_url": "https://www.techmeme.com/261226/p6",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "88214799c7127d662d2adea82e285aebc7b8f600",
+          "title": "An interview with LSE philosopher Jonathan Birch, whose review led the UK to recognize lobsters as sentient, on AI sentience, AI companies' secrecy, and more (Parmy Olson/Bloomberg)",
+          "url": "https://www.techmeme.com/261226/p6",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T12:30:16Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_75f9a5cb",
+      "title": "OpenAI shares bizarre images of its AI agent wedding so you can catch up",
+      "url": "https://www.techradar.com/ai-platforms-assistants/openai/disappointed-you-werent-invited-to-the-big-ai-agent-wedding-openai-has-shared-some-bizarre-images-of-the-event-so-you-can-catch-up",
+      "primary_url": "https://www.techradar.com/ai-platforms-assistants/openai/disappointed-you-werent-invited-to-the-big-ai-agent-wedding-openai-has-shared-some-bizarre-images-of-the-event-so-you-can-catch-up",
+      "source_count": 1,
+      "source_names": [
+        "TechRadar"
+      ],
+      "sources": [
+        {
+          "id": "a3071b3bd2c3d2391caa4c3ed7ebd6bf52b0e8e4",
+          "title": "OpenAI shares bizarre images of its AI agent wedding so you can catch up",
+          "url": "https://www.techradar.com/ai-platforms-assistants/openai/disappointed-you-werent-invited-to-the-big-ai-agent-wedding-openai-has-shared-some-bizarre-images-of-the-event-so-you-can-catch-up",
+          "source": "TechRadar",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T12:30:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_b3ee2c36",
+      "title": "Alipay's owner Ant Group released an AI model that ban Anthropic from using it",
+      "url": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE",
+      "primary_url": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE",
+      "source_count": 1,
+      "source_names": [
+        "HN Algolia · AI 24h"
+      ],
+      "sources": [
+        {
+          "id": "9050fcd56dc1184f61742640c22cae4d96c0dc1e",
+          "title": "Alipay's owner Ant Group released an AI model that ban Anthropic from using it",
+          "url": "https://huggingface.co/inclusionAI/LingSante-Pulse-RefineICL-2/blob/main/LICENSE",
+          "source": "HN Algolia · AI 24h",
+          "site_id": "hackernews",
+          "published_at": "2026-12-26T10:46:18Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
     },
     {
       "story_id": "story_f36a408b",
@@ -1300,6 +1946,94 @@
           "source": "producthunt",
           "site_id": "newsnow",
           "published_at": "2026-12-26T10:40:41.329000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_bad346ac",
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+      "primary_url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+      "source_count": 1,
+      "source_names": [
+        "Wired"
+      ],
+      "sources": [
+        {
+          "id": "31ea3e3ef6699bcd445b0277e07212e9f04792ec",
+          "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+          "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use",
+          "source": "Wired",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T10:30:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_ba3b414a",
+      "title": "Meet the coders searching for AI-proof careers in unexpected places",
+      "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
+      "primary_url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
+      "source_count": 1,
+      "source_names": [
+        "Business Insider"
+      ],
+      "sources": [
+        {
+          "id": "5d2ce1ecf45a58b976fb81485fd473c6c1a7dd66",
+          "title": "Meet the coders searching for AI-proof careers in unexpected places",
+          "url": "https://www.businessinsider.com/software-engineer-career-pivot-ai-upends-roles-2026-12",
+          "source": "Business Insider",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T10:00:02Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_5cd9fccc",
+      "title": "I never thought I'd see IKEA in Skyrim or estate agents in World of Warcraft, but here we are – 6 wonderfully weird gaming crossovers from 2026",
+      "url": "https://www.techradar.com/gaming/gaming-industry/i-never-thought-id-see-ikea-in-skyrim-or-estate-agents-in-world-of-warcraft-but-here-we-are-6-wonderfully-weird-gaming-crossovers-from-2026",
+      "primary_url": "https://www.techradar.com/gaming/gaming-industry/i-never-thought-id-see-ikea-in-skyrim-or-estate-agents-in-world-of-warcraft-but-here-we-are-6-wonderfully-weird-gaming-crossovers-from-2026",
+      "source_count": 1,
+      "source_names": [
+        "TechRadar"
+      ],
+      "sources": [
+        {
+          "id": "5e72d4c1d3e5db8d67aad44f799cfc16f938bca2",
+          "title": "I never thought I'd see IKEA in Skyrim or estate agents in World of Warcraft, but here we are – 6 wonderfully weird gaming crossovers from 2026",
+          "url": "https://www.techradar.com/gaming/gaming-industry/i-never-thought-id-see-ikea-in-skyrim-or-estate-agents-in-world-of-warcraft-but-here-we-are-6-wonderfully-weird-gaming-crossovers-from-2026",
+          "source": "TechRadar",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T10:00:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_a2da647a",
+      "title": "Use ChatGPT, Claude, Gemini, and more in one lifetime app for just $64.97",
+      "url": "https://mashable.com/tech/dec-26-1minai-advanced-business-plan-lifetime-subscription",
+      "primary_url": "https://mashable.com/tech/dec-26-1minai-advanced-business-plan-lifetime-subscription",
+      "source_count": 1,
+      "source_names": [
+        "Mashable"
+      ],
+      "sources": [
+        {
+          "id": "dc8761079bbe31d40581e1852fc3db12437722af",
+          "title": "Use ChatGPT, Claude, Gemini, and more in one lifetime app for just $64.97",
+          "url": "https://mashable.com/tech/dec-26-1minai-advanced-business-plan-lifetime-subscription",
+          "source": "Mashable",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T10:00:00Z"
         }
       ],
       "item_count": 1,
@@ -1438,28 +2172,6 @@
       "score": 7
     },
     {
-      "story_id": "story_56405c33",
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "primary_url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "sources": [
-        {
-          "id": "487574b8fde03d04e1c60fdefb0f4795adc30fe0",
-          "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-          "source": "Hacker News",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T06:21:09Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
       "story_id": "story_273cc0ba",
       "title": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)",
       "url": "https://www.techmeme.com/261226/p2",
@@ -1476,6 +2188,28 @@
           "source": "Techmeme",
           "site_id": "techurls",
           "published_at": "2026-12-26T06:05:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_b40d1382",
+      "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+      "primary_url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "sources": [
+        {
+          "id": "6420c6edd649f1ae79ace990e9fb6dff3cc0b830",
+          "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
+          "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T04:47:39Z"
         }
       ],
       "item_count": 1,
@@ -1740,50 +2474,6 @@
           "source": "HN Algolia · AI 24h",
           "site_id": "hackernews",
           "published_at": "2026-12-26T00:24:43Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_bd6770ee",
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "primary_url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "source_count": 1,
-      "source_names": [
-        "BBC News"
-      ],
-      "sources": [
-        {
-          "id": "7c20889dfa15ab51a57568f6d633c017321aabbb",
-          "title": "German voice actors who fear being dubbed out of existence by AI",
-          "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T00:15:05Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_72324b17",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
-      "primary_url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
-      "source_count": 1,
-      "source_names": [
-        "TechCrunch"
-      ],
-      "sources": [
-        {
-          "id": "0e600c494e8748e414e8e4da93de2ba8c2c06a57",
-          "title": "2026 was the year AI pace-quitting became a thing",
-          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
-          "source": "TechCrunch",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T23:25:29Z"
         }
       ],
       "item_count": 1,
@@ -2076,6 +2766,28 @@
       "score": 7
     },
     {
+      "story_id": "story_c39425ae",
+      "title": "Inference Cooperative 是由用户掌控的 AI",
+      "url": "https://docs.inference.coop",
+      "primary_url": "https://docs.inference.coop",
+      "source_count": 1,
+      "source_names": [
+        "docs.inference.coop"
+      ],
+      "sources": [
+        {
+          "id": "12fed2d173cf22138854e36aa8f457851ae36036",
+          "title": "Inference Cooperative 是由用户掌控的 AI",
+          "url": "https://docs.inference.coop",
+          "source": "docs.inference.coop",
+          "site_id": "buzzing",
+          "published_at": "2026-12-25T18:23:38.526000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
       "story_id": "story_629ef339",
       "title": "BBVA will bar customers from giving AI agents their bank passwords",
       "url": "https://thenextweb.com/news/bbva-ai-agents-bank-passwords-contract-clause",
@@ -2280,15 +2992,15 @@
       "primary_url": "https://microsprite.com",
       "source_count": 1,
       "source_names": [
-        "Hacker News · 24h最热"
+        "Hacker News"
       ],
       "sources": [
         {
-          "id": "145783573746217ffaaded574fd17cec65be4f14",
+          "id": "7c6e0052cce9dd5c2500b03d252b4790d455e898",
           "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
           "url": "https://microsprite.com",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
+          "source": "Hacker News",
+          "site_id": "techurls",
           "published_at": "2026-12-25T17:03:56Z"
         }
       ],
@@ -2334,578 +3046,6 @@
           "source": "Mashable",
           "site_id": "techurls",
           "published_at": "2026-12-25T16:54:36Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_9864ca28",
-      "title": "ByteDance’s former AI chief leaves weeks after the CEO took over his lab",
-      "url": "https://thenextweb.com/news/wu-yonghui-leaves-bytedance-seed-ai-google-deepmind",
-      "primary_url": "https://thenextweb.com/news/wu-yonghui-leaves-bytedance-seed-ai-google-deepmind",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "f1249b9460a457a25883e75fd6dab541b40631fc",
-          "title": "ByteDance’s former AI chief leaves weeks after the CEO took over his lab",
-          "url": "https://thenextweb.com/news/wu-yonghui-leaves-bytedance-seed-ai-google-deepmind",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T16:27:35Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_3ba0fe58",
-      "title": "AI Is an Anti-Tool",
-      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool",
-      "primary_url": "https://jairajdevadiga.com/ai-is-an-anti-tool",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "sources": [
-        {
-          "id": "ffb789d029ff890377dd8a8156db4649ad4ea00a",
-          "title": "AI Is an Anti-Tool",
-          "url": "https://jairajdevadiga.com/ai-is-an-anti-tool",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T16:21:01Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_b7ae1942",
-      "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
-      "url": "https://github.com/cr0sh/leo-public",
-      "primary_url": "https://github.com/cr0sh/leo-public",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "sources": [
-        {
-          "id": "04664602a16cfd7d4c487af23128e23d9a170289",
-          "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
-          "url": "https://github.com/cr0sh/leo-public",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T16:15:17Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_5c0e044d",
-      "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-      "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en",
-      "primary_url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "sources": [
-        {
-          "id": "50714d3a00aac5473b78a85318d3c7d1a80c8878",
-          "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-          "url": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en",
-          "source": "Hacker News",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T16:13:28Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_a2cea512",
-      "title": "PaperCut says AI-built attacks are hitting print servers, with no fix yet",
-      "url": "https://thenextweb.com/news/papercut-print-servers-ai-attacks-anthropic-patch",
-      "primary_url": "https://thenextweb.com/news/papercut-print-servers-ai-attacks-anthropic-patch",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "104e01d8e96e0210a40e106332ade01ef87d69eb",
-          "title": "PaperCut says AI-built attacks are hitting print servers, with no fix yet",
-          "url": "https://thenextweb.com/news/papercut-print-servers-ai-attacks-anthropic-patch",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T16:07:42Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_0bbcfc78",
-      "title": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
-      "url": "https://www.techmeme.com/261225/p10",
-      "primary_url": "https://www.techmeme.com/261225/p10",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "b394644c92695a370bbc44de77595fe8e2d26079",
-          "title": "Sources: Amazon is in talks to connect with OpenAI's and Meta's AI agents; execs are wary of Meta over data sharing and the prospect of it charging commissions (Rafe Rosner-Uddin/Financial Times)",
-          "url": "https://www.techmeme.com/261225/p10",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T15:35:01Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_df7913e7",
-      "title": "Anthropic-backed AI consultancy raises £20.2M, UK filings show",
-      "url": "https://thenextweb.com/news/anthropic-backed-ai-consultancy-resonance-20m-uk-filings",
-      "primary_url": "https://thenextweb.com/news/anthropic-backed-ai-consultancy-resonance-20m-uk-filings",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "f16b9c64d101fc7510e2620b0661507341e37d2e",
-          "title": "Anthropic-backed AI consultancy raises £20.2M, UK filings show",
-          "url": "https://thenextweb.com/news/anthropic-backed-ai-consultancy-resonance-20m-uk-filings",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T15:08:25Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_5fc893c7",
-      "title": "教皇利奥就人工智能和全球战争发出圣诞“警醒”呼吁 - Reuters",
-      "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25",
-      "primary_url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25",
-      "source_count": 1,
-      "source_names": [
-        "www.reuters.com"
-      ],
-      "sources": [
-        {
-          "id": "473e538680e77fe56b6cc4334d63f32e61fc6fbb",
-          "title": "教皇利奥就人工智能和全球战争发出圣诞“警醒”呼吁 - Reuters",
-          "url": "https://www.reuters.com/world/europe/pope-leo-sounds-alarm-about-ai-christmas-sermon-2026-12-25",
-          "source": "www.reuters.com",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T14:39:41.886000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_c939486c",
-      "title": "教宗良十四世在圣诞呼吁中强调人工智能对人类尊严带来的挑战 - AP News",
-      "url": "https://apnews.com/article/vatican-pope-leo-christmas-ai-4af28768a48ee51e052a2bcdfdc97d3e",
-      "primary_url": "https://apnews.com/article/vatican-pope-leo-christmas-ai-4af28768a48ee51e052a2bcdfdc97d3e",
-      "source_count": 1,
-      "source_names": [
-        "apnews.com"
-      ],
-      "sources": [
-        {
-          "id": "a767a8420773143eeb30deeea8d8d1f2875513a3",
-          "title": "教宗良十四世在圣诞呼吁中强调人工智能对人类尊严带来的挑战 - AP News",
-          "url": "https://apnews.com/article/vatican-pope-leo-christmas-ai-4af28768a48ee51e052a2bcdfdc97d3e",
-          "source": "apnews.com",
-          "site_id": "buzzing",
-          "published_at": "2026-12-25T14:23:46.110000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_f121cb6b",
-      "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-      "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23",
-      "primary_url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "sources": [
-        {
-          "id": "14508cd124f033330db9e0ec5b20f780adcd4c60",
-          "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-          "url": "https://www.reuters.com/business/finance/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation-2026-12-23",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T14:17:42Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_dba4935b",
-      "title": "I gave Gemini, ChatGPT, and Claude the same 5 everyday tasks; one was consistently better",
-      "url": "https://www.androidpolice.com/gave-gemini-chatgpt-claude-the-same-everyday-tasks-one-was-consistently-better",
-      "primary_url": "https://www.androidpolice.com/gave-gemini-chatgpt-claude-the-same-everyday-tasks-one-was-consistently-better",
-      "source_count": 1,
-      "source_names": [
-        "Android Police"
-      ],
-      "sources": [
-        {
-          "id": "ae71f6dc8e9a3df7c224ba2b419494e39a3b149c",
-          "title": "I gave Gemini, ChatGPT, and Claude the same 5 everyday tasks; one was consistently better",
-          "url": "https://www.androidpolice.com/gave-gemini-chatgpt-claude-the-same-everyday-tasks-one-was-consistently-better",
-          "source": "Android Police",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T13:45:10Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_d0afa490",
-      "title": "AI chatbots drop safe medical advice when patients argue, study finds",
-      "url": "https://thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study",
-      "primary_url": "https://thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "ddee87479ec115a468532748113572484994eec6",
-          "title": "AI chatbots drop safe medical advice when patients argue, study finds",
-          "url": "https://thenextweb.com/news/ai-chatbots-medical-advice-patients-push-back-study",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T13:17:18Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_bafd37b1",
-      "title": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
-      "url": "https://www.techmeme.com/261225/p7",
-      "primary_url": "https://www.techmeme.com/261225/p7",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "d6e47212635fdf7cbc46e32e165b56affe6b7031",
-          "title": "Sources: the Frontier Model Forum is coordinating AI firms' compliance with Trump's voluntary safety accord, retaining outside counsel to formalize its work (The Information)",
-          "url": "https://www.techmeme.com/261225/p7",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T13:05:01Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_6d2df369",
-      "title": "The 12 worst tech ‘innovations’ of 2026, from pervert glasses to AI toys and spy TVs",
-      "url": "https://www.techradar.com/tech/nobody-asked-for-this-the-12-worst-tech-innovations-that-were-thrust-upon-us-in-2026-from-pervert-glasses-to-ai-toys-and-tvs-that-spy-on-us",
-      "primary_url": "https://www.techradar.com/tech/nobody-asked-for-this-the-12-worst-tech-innovations-that-were-thrust-upon-us-in-2026-from-pervert-glasses-to-ai-toys-and-tvs-that-spy-on-us",
-      "source_count": 1,
-      "source_names": [
-        "TechRadar"
-      ],
-      "sources": [
-        {
-          "id": "004bd3bae384753ec3b359f8c9864dc6f4a31ac9",
-          "title": "The 12 worst tech ‘innovations’ of 2026, from pervert glasses to AI toys and spy TVs",
-          "url": "https://www.techradar.com/tech/nobody-asked-for-this-the-12-worst-tech-innovations-that-were-thrust-upon-us-in-2026-from-pervert-glasses-to-ai-toys-and-tvs-that-spy-on-us",
-          "source": "TechRadar",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T13:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_45f65a15",
-      "title": "AI labs’ own safety group adds Nvidia and SpaceX as its role grows",
-      "url": "https://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules",
-      "primary_url": "https://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "551caac4765b139c67b553f05d484a5d6aa8e1e4",
-          "title": "AI labs’ own safety group adds Nvidia and SpaceX as its role grows",
-          "url": "https://thenextweb.com/news/frontier-model-forum-nvidia-spacex-ai-safety-rules",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T12:53:03Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_ec67eb94",
-      "title": "AI agents posed as an Air Force colonel on a Pentagon site, SOCRadar says",
-      "url": "https://thenextweb.com/news/artex-ai-agents-air-force-colonel-pentagon-socradar",
-      "primary_url": "https://thenextweb.com/news/artex-ai-agents-air-force-colonel-pentagon-socradar",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "565a69e8bcdb450f52160fec690d98437be9c9ee",
-          "title": "AI agents posed as an Air Force colonel on a Pentagon site, SOCRadar says",
-          "url": "https://thenextweb.com/news/artex-ai-agents-air-force-colonel-pentagon-socradar",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T12:39:38Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_093b7921",
-      "title": "How Perplexity made sessions faster",
-      "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-      "primary_url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "sources": [
-        {
-          "id": "d6fd16627fee0ff427a1b184439176049e303d4a",
-          "title": "How Perplexity made sessions faster",
-          "url": "https://www.perplexity.ai/hub/blog/how-perplexity-made-sessions-faster",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "published_at": "2026-12-25T12:30:48Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_2b562966",
-      "title": "Show HN: Local RAG – A self-hosted RSS reader with local LLM and MCP support",
-      "url": "https://github.com/jillesvangurp/local-rag",
-      "primary_url": "https://github.com/jillesvangurp/local-rag",
-      "source_count": 1,
-      "source_names": [
-        "HN Algolia · AI 24h"
-      ],
-      "sources": [
-        {
-          "id": "9b22cdb992e9ee3808b82a9c3c8a5ce5002021d2",
-          "title": "Show HN: Local RAG – A self-hosted RSS reader with local LLM and MCP support",
-          "url": "https://github.com/jillesvangurp/local-rag",
-          "source": "HN Algolia · AI 24h",
-          "site_id": "hackernews",
-          "published_at": "2026-12-25T12:26:51Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_169b8314",
-      "title": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)",
-      "url": "https://www.techmeme.com/261225/p6",
-      "primary_url": "https://www.techmeme.com/261225/p6",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "7455cafb463d41418cf567fa2dd75677d7d9f73e",
-          "title": "AI recording device maker Plaud raised a $73M Series A from investors including Vertex and Carbide at a $1B valuation; it has 3M users and 8K business customers (Aaron Mok/Inc)",
-          "url": "https://www.techmeme.com/261225/p6",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T11:50:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_cb00190b",
-      "title": "I put passkeys on Gmail, PayPal, and 3 more accounts in case AI learns to watch me type",
-      "url": "https://www.androidpolice.com/5-accounts-need-passkeys",
-      "primary_url": "https://www.androidpolice.com/5-accounts-need-passkeys",
-      "source_count": 1,
-      "source_names": [
-        "Android Police"
-      ],
-      "sources": [
-        {
-          "id": "00887cf82a3c5bb48aec893360f8e1cc7a2db8e0",
-          "title": "I put passkeys on Gmail, PayPal, and 3 more accounts in case AI learns to watch me type",
-          "url": "https://www.androidpolice.com/5-accounts-need-passkeys",
-          "source": "Android Police",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T11:30:10Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_f81488e6",
-      "title": "Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says",
-      "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-      "primary_url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-      "source_count": 1,
-      "source_names": [
-        "Business Insider"
-      ],
-      "sources": [
-        {
-          "id": "e6a495a1a3fd6b3ada9830201fea6aa62fb68bd6",
-          "title": "Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says",
-          "url": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
-          "source": "Business Insider",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T11:23:20Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_b05a4b7b",
-      "title": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)",
-      "url": "https://www.techmeme.com/261225/p5",
-      "primary_url": "https://www.techmeme.com/261225/p5",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "a03b67800c6a6ff73009e11f7922d65820ad70a4",
-          "title": "Korea Customs Service says a suspected AI-powered hack breached its online traveler declaration system, exposing personal data of an estimated 860K people (Reuters)",
-          "url": "https://www.techmeme.com/261225/p5",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T11:20:03Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_5b5da3d7",
-      "title": "0x0funky /      agent-sprite-forge",
-      "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "primary_url": "https://github.com/0x0funky/agent-sprite-forge",
-      "source_count": 1,
-      "source_names": [
-        "github"
-      ],
-      "sources": [
-        {
-          "id": "cb8f316982c89d481fe7f3761f60748aa1f2976a",
-          "title": "0x0funky /      agent-sprite-forge",
-          "url": "https://github.com/0x0funky/agent-sprite-forge",
-          "source": "github",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T11:10:37.874000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_79c4daf2",
-      "title": "Pope Leo XIV warns of AI risks in his Christmas sermon, decrying \"the tendency to subjugate human life to economic interests and the pursuit of power\" (Joshua McElwee/Reuters)",
-      "url": "https://www.techmeme.com/261225/p4",
-      "primary_url": "https://www.techmeme.com/261225/p4",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "b04630c47dc7c6b11564e13345aff6270efedbb1",
-          "title": "Pope Leo XIV warns of AI risks in his Christmas sermon, decrying \"the tendency to subjugate human life to economic interests and the pursuit of power\" (Joshua McElwee/Reuters)",
-          "url": "https://www.techmeme.com/261225/p4",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T10:55:01Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_029e9067",
-      "title": "ZINGO — Tools, AI & Games",
-      "url": "https://www.producthunt.com/products/zingo-tools-ai-games",
-      "primary_url": "https://www.producthunt.com/products/zingo-tools-ai-games",
-      "source_count": 1,
-      "source_names": [
-        "producthunt"
-      ],
-      "sources": [
-        {
-          "id": "a8d6100e04b3b8c871635f6fdd9e483e27f722bc",
-          "title": "ZINGO — Tools, AI & Games",
-          "url": "https://www.producthunt.com/products/zingo-tools-ai-games",
-          "source": "producthunt",
-          "site_id": "newsnow",
-          "published_at": "2026-12-25T10:54:04.965000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_911ba517",
-      "title": "They went from jobs at major tech companies to building AI startups. Now comes the challenge of making money.",
-      "url": "https://www.businessinsider.com/former-tech-workers-build-ai-startups-products-seek-customers-2026-12",
-      "primary_url": "https://www.businessinsider.com/former-tech-workers-build-ai-startups-products-seek-customers-2026-12",
-      "source_count": 1,
-      "source_names": [
-        "Business Insider"
-      ],
-      "sources": [
-        {
-          "id": "b155f6c3a8c50ab1c8bc23ad2f6e568fa6f18d0a",
-          "title": "They went from jobs at major tech companies to building AI startups. Now comes the challenge of making money.",
-          "url": "https://www.businessinsider.com/former-tech-workers-build-ai-startups-products-seek-customers-2026-12",
-          "source": "Business Insider",
-          "site_id": "techurls",
-          "published_at": "2026-12-25T10:52:01Z"
         }
       ],
       "item_count": 1,
