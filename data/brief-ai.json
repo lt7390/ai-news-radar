@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T16:46:06.102200Z",
+  "generated_at": "2026-12-26T17:00:24.958737Z",
   "category": "ai",
-  "total": 159,
+  "total": 162,
   "items": [
     {
       "title": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter",
@@ -464,26 +464,6 @@
       "ts": "2026-12-26T14:14:49Z"
     },
     {
-      "title": "Inside the bizarre virtual wedding of 17 OpenAI agents",
-      "title_zh": "Inside the bizarre virtual wedding of 17 OpenAI agents",
-      "url": "https://mashable.com/tech/openai-ai-agents-wedding-photos",
-      "source": "Mashable",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-25T16:54:36Z"
-    },
-    {
-      "title": "Japan approves a ¥160tn chip, AI, and robot plan, mostly private money",
-      "title_zh": "Japan approves a ¥160tn chip, AI, and robot plan, mostly private money",
-      "url": "https://thenextweb.com/news/japan-chip-plan-160-trillion-yen-ai-robots-rapidus",
-      "source": "The Next Web",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-25T16:54:49Z"
-    },
-    {
       "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
       "title_zh": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
       "url": "https://microsprite.com",
@@ -897,8 +877,8 @@
       "title": "Bash is the only tool a coding agent needs",
       "title_zh": "Bash is the only tool a coding agent needs",
       "url": "https://ytimesy.com/blog/bash-only",
-      "source": "Hacker News",
-      "_site": "TechURLs",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
       "tier": 5,
       "ai": false,
       "ts": "2026-12-26T00:25:10Z"
@@ -907,8 +887,8 @@
       "title": "Bash is the only tool a coding agent needs",
       "title_zh": "Bash is the only tool a coding agent needs",
       "url": "https://ytimesy.com/blog/bash-only",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
+      "source": "Hacker News",
+      "_site": "TechURLs",
       "tier": 5,
       "ai": false,
       "ts": "2026-12-26T00:25:10Z"
@@ -947,8 +927,8 @@
       "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
       "title_zh": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
       "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "source": "Hacker News",
-      "_site": "TechURLs",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
       "tier": 5,
       "ai": true,
       "ts": "2026-12-26T01:55:21Z"
@@ -957,8 +937,8 @@
       "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
       "title_zh": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
       "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
+      "source": "Hacker News",
+      "_site": "TechURLs",
       "tier": 5,
       "ai": true,
       "ts": "2026-12-26T01:55:21Z"
@@ -1067,8 +1047,8 @@
       "title": "Abandonment of safe medical advice by LLMs under patient resistance",
       "title_zh": "Abandonment of safe medical advice by LLMs under patient resistance",
       "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "source": "Hacker News",
-      "_site": "TechURLs",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
       "tier": 5,
       "ai": true,
       "ts": "2026-12-26T06:21:09Z"
@@ -1077,8 +1057,8 @@
       "title": "Abandonment of safe medical advice by LLMs under patient resistance",
       "title_zh": "Abandonment of safe medical advice by LLMs under patient resistance",
       "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
+      "source": "Hacker News",
+      "_site": "TechURLs",
       "tier": 5,
       "ai": true,
       "ts": "2026-12-26T06:21:09Z"
@@ -1324,6 +1304,16 @@
       "ts": "2026-12-26T13:55:45Z"
     },
     {
+      "title": "If AI is so good, why is no one using it?",
+      "title_zh": "If AI is so good, why is no one using it?",
+      "url": "https://www.theguardian.com/technology/2026/dec/26/artificial-intelligence-economy",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-26T14:04:26Z"
+    },
+    {
       "title": "OpenAI GPT-6.3 Astra’s latest trick is playing a vinyl record from a video",
       "title_zh": "OpenAI GPT-6.3 Astra’s latest trick is playing a vinyl record from a video",
       "url": "https://www.techradar.com/ai-platforms-assistants/chatgpt/openai-gpt-6-3-astras-latest-trick-is-playing-a-vinyl-record-just-by-scanning-a-video-of-the-grooves-as-the-lp-spins",
@@ -1454,6 +1444,26 @@
       "ts": "2026-12-26T15:55:00Z"
     },
     {
+      "title": "Using ChatGPT in CarPlay is great, but there are some limitations",
+      "title_zh": "Using ChatGPT in CarPlay is great, but there are some limitations",
+      "url": "https://www.engadget.com/2352575/using-chatgpt-in-carplay-great-but-limited",
+      "source": "Engadget",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-26T16:00:00Z"
+    },
+    {
+      "title": "US hospital group Orlando Health believes it has contained an AI attack",
+      "title_zh": "US hospital group Orlando Health believes it has contained an AI attack",
+      "url": "https://thenextweb.com/news/orlando-health-cyberattack-artex-ai-hospitals",
+      "source": "The Next Web",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-26T16:07:31Z"
+    },
+    {
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "title_zh": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
@@ -1469,6 +1479,16 @@
       "url": "https://news.ycombinator.com/item?id=51062875",
       "source": "hackernews",
       "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-26T16:19:19Z"
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "title_zh": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "_site": "TechURLs",
       "tier": 5,
       "ai": true,
       "ts": "2026-12-26T16:19:19Z"
@@ -1592,6 +1612,16 @@
       "tier": 5,
       "ai": true,
       "ts": "2026-12-26T16:45:50.794000Z"
+    },
+    {
+      "title": "Superintelligence 1：72.9M 最先进的前沿推理语言模型",
+      "title_zh": "Superintelligence 1：72.9M 最先进的前沿推理语言模型",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "source": "github.com",
+      "_site": "Buzzing",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-26T16:47:50.447000Z"
     }
   ]
 }
