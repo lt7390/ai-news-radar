@@ -1,18 +1,29 @@
 {
-  "generated_at": "2026-12-27T14:54:07.330936Z",
+  "generated_at": "2026-12-27T20:13:59.716180Z",
   "window_hours": 24,
   "total_items": 17,
   "items": [
     {
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "title_zh": null,
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
-      "source": "Google DeepMind",
-      "source_tier_rank": 0,
-      "source_tier_label": "官方一手源",
-      "published_at": "2026-12-27T14:50:31Z",
+      "title": "OpenAI 在 GitHub 推送预印本宣称证明强 BSD 猜想，距弱形式证明仅 6 天",
+      "title_zh": "OpenAI 在 GitHub 推送预印本宣称证明强 BSD 猜想，距弱形式证明仅 6 天",
+      "url": "https://www.ithome.com/1/048/260.htm",
+      "source": "IT之家·人工智能",
+      "source_tier_rank": 1,
+      "source_tier_label": "AI垂直源",
+      "published_at": "2026-12-27T14:42:08.430000Z",
       "ai_is_related": true,
-      "ai_score": 0.91
+      "ai_score": 1.0
+    },
+    {
+      "title": "Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明",
+      "title_zh": "Greg Brockman 转引 OpenAI math 仓库更新：给出完整 Birch and Swinnerton-Dyer 猜想的证明",
+      "url": "https://x.com/gdb/status/2137109245749575957",
+      "source": "X：Greg Brockman (@gdb)",
+      "source_tier_rank": 1,
+      "source_tier_label": "AI垂直源",
+      "published_at": "2026-12-27T08:52:04Z",
+      "ai_is_related": true,
+      "ai_score": 1.0
     },
     {
       "title": "Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词",
@@ -48,15 +59,37 @@
       "ai_score": 1.0
     },
     {
-      "title": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter",
-      "title_zh": null,
-      "url": "https://www.bestblogs.dev/en/newsletter/issue127",
-      "source": "Weekly Newsletter",
-      "source_tier_rank": 1,
-      "source_tier_label": "AI垂直源",
-      "published_at": null,
+      "title": "Context Engineering：从拆解 Codex 与 Claude Code Compaction 讲起",
+      "title_zh": "Context Engineering：从拆解 Codex 与 Claude Code Compaction 讲起",
+      "url": "https://waytoagi.feishu.cn/wiki/Ich1wOyjCifhtvk3WX7cG0Pxn1b?from=from_copylink",
+      "source": "社区更新 · 2026-12-26",
+      "source_tier_rank": 2,
+      "source_tier_label": "社区更新",
+      "published_at": "2026-12-27T20:13:24.671368Z",
       "ai_is_related": true,
-      "ai_score": 0.82
+      "ai_score": 0.65
+    },
+    {
+      "title": "免费：做 SEO 有关键词挖掘，做 GEO 的 Prompt Research 呢？我做了一个，马上开源 ～",
+      "title_zh": "免费：做 SEO 有关键词挖掘，做 GEO 的 Prompt Research 呢？我做了一个，马上开源 ～",
+      "url": "https://waytoagi.feishu.cn/wiki/GDU7wfAIGiX4b0kYZWTcSjyrnsf?from=from_copylink",
+      "source": "社区更新 · 2026-12-26",
+      "source_tier_rank": 2,
+      "source_tier_label": "社区更新",
+      "published_at": "2026-12-27T20:13:24.671368Z",
+      "ai_is_related": true,
+      "ai_score": 0.65
+    },
+    {
+      "title": "模型路由详解：AI 系统如何为每个请求选择最佳 LLM",
+      "title_zh": "模型路由详解：AI 系统如何为每个请求选择最佳 LLM",
+      "url": "https://waytoagi.feishu.cn/wiki/OGNywyKrIiduoDkymH0c4yfZnmc?from=from_copylink",
+      "source": "社区更新 · 2026-12-26",
+      "source_tier_rank": 2,
+      "source_tier_label": "社区更新",
+      "published_at": "2026-12-27T20:13:24.671368Z",
+      "ai_is_related": true,
+      "ai_score": 0.65
     },
     {
       "title": "I do really like one thing in the Claude app - @nateparrott's Claude Design canvas (you can trigger it with /design). I do most of my iterations in the canvas before telling Claude to build the app or feature (the bui...",
@@ -81,39 +114,6 @@
       "ai_score": 0.8
     },
     {
-      "title": "Best model of 2026: Gemini 4 Neon Best agent of 2026: Grok @bot",
-      "title_zh": null,
-      "url": "https://x.com/petergyang/status/2136993938712174894",
-      "source": "Follow Builders · X · Peter Yang",
-      "source_tier_rank": 2,
-      "source_tier_label": "Builders/X源",
-      "published_at": "2026-12-27T01:13:53Z",
-      "ai_is_related": true,
-      "ai_score": 0.85
-    },
-    {
-      "title": "2027年は日本語での発信を増やそうと思い、新しいアカウントを始めました！ AIの活用法や、シリコンバレーで今起きていることを書いていきます。よかったらフォローしてください。よろしくお願いします！@zarazhangjp 👇 https://t.co/i9YVAmovU2",
-      "title_zh": "2027年は日本語での発信を増やそうと思い、新しいアカウントを始めました！ AIの活用法や、シリコンバレーで今起きていることを書いていきます。よかったらフォローしてください。よろしくお願いします！@zarazhangjp 👇 https://t.co/i9YVAmovU2",
-      "url": "https://x.com/zarazhangrui/status/2136992046368121249",
-      "source": "Follow Builders · X · Zara Zhang",
-      "source_tier_rank": 2,
-      "source_tier_label": "Builders/X源",
-      "published_at": "2026-12-27T01:06:21Z",
-      "ai_is_related": true,
-      "ai_score": 0.77
-    },
-    {
-      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-      "title_zh": null,
-      "url": "https://www.youtube.com/@LatentSpacePod",
-      "source": "Follow Builders · Podcast · Latent Space",
-      "source_tier_rank": 2,
-      "source_tier_label": "Builders/X源",
-      "published_at": "2026-12-26T23:44:20Z",
-      "ai_is_related": true,
-      "ai_score": 0.77
-    },
-    {
       "title": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
       "title_zh": null,
       "url": "https://x.com/thsottiaux/status/2137032230476333092",
@@ -134,6 +134,17 @@
       "published_at": "2026-12-26T21:06:48.553697Z",
       "ai_is_related": false,
       "ai_score": 0.32
+    },
+    {
+      "title": "垂类互联网公司，要做怎样的Agent",
+      "title_zh": "垂类互联网公司，要做怎样的Agent",
+      "url": "https://www.huxiu.com/article/4917455.html?f=rss",
+      "source": "虎嗅",
+      "source_tier_rank": 3,
+      "source_tier_label": "RSS/OPML",
+      "published_at": "2026-12-27T16:39:45Z",
+      "ai_is_related": false,
+      "ai_score": 0.47
     },
     {
       "title": "词元一天超1200万亿，你挑模型还得算缓存这笔账",
@@ -176,17 +187,6 @@
       "source_tier_rank": 5,
       "source_tier_label": "热议参考",
       "published_at": "2026-12-27T07:32:07.332000Z",
-      "ai_is_related": false,
-      "ai_score": 0.32
-    },
-    {
-      "title": "Google Flow Agent",
-      "title_zh": null,
-      "url": "https://www.producthunt.com/products/google-flow",
-      "source": "producthunt",
-      "source_tier_rank": 5,
-      "source_tier_label": "热议参考",
-      "published_at": "2026-12-26T16:35:45.336000Z",
       "ai_is_related": false,
       "ai_score": 0.32
     }
