@@ -1,8 +1,83 @@
 {
-  "generated_at": "2026-12-27T01:05:14.736955Z",
+  "generated_at": "2026-12-27T07:46:14.568837Z",
   "window_hours": 24,
-  "total_stories": 126,
+  "total_stories": 148,
   "stories": [
+    {
+      "story_id": "story_08e3abda",
+      "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
+      "url": "https://x.com/bcherny/status/2136982002243101156",
+      "primary_url": "https://x.com/bcherny/status/2136982002243101156",
+      "source_count": 2,
+      "source_names": [
+        "X：Boris Cherny (@bcherny)",
+        "Follow Builders · X · Boris Cherny"
+      ],
+      "sources": [
+        {
+          "id": "92537752d091dee7f99639c7b1b68ae0395a956c",
+          "title": "Boris Cherny 分享在大型旧代码库试用 Claude Code 的提示词：从历史 bug 反推 CI 检查",
+          "url": "https://x.com/bcherny/status/2136982002243101156",
+          "source": "X：Boris Cherny (@bcherny)",
+          "site_id": "aihot",
+          "published_at": "2026-12-27T00:26:27Z"
+        },
+        {
+          "id": "e0d6f1d110fd83ab7c0efbf299777c7b0d33292b",
+          "title": "A fun prompt to try on large brownfield codebases https://t.co/CpayFN10kW",
+          "url": "https://x.com/bcherny/status/2136982002243101156",
+          "source": "Follow Builders · X · Boris Cherny",
+          "site_id": "followbuilders",
+          "published_at": "2026-12-27T00:26:27Z"
+        }
+      ],
+      "item_count": 2,
+      "score": 9970
+    },
+    {
+      "story_id": "story_1815033f",
+      "title": "Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词",
+      "url": "https://x.com/addyosmani/status/2137071457217786299",
+      "primary_url": "https://x.com/addyosmani/status/2137071457217786299",
+      "source_count": 1,
+      "source_names": [
+        "X：Addy Osmani (@addyosmani)"
+      ],
+      "sources": [
+        {
+          "id": "1d368713d461126008f52209ebb1579588a3f85c",
+          "title": "Addy Osmani 分享让智能体 shift left 修正出错流程的方法与提示词",
+          "url": "https://x.com/addyosmani/status/2137071457217786299",
+          "source": "X：Addy Osmani (@addyosmani)",
+          "site_id": "aihot",
+          "published_at": "2026-12-27T06:21:54Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9920
+    },
+    {
+      "story_id": "story_e753121f",
+      "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
+      "primary_url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
+      "source_count": 1,
+      "source_names": [
+        "Daily Digest"
+      ],
+      "sources": [
+        {
+          "id": "6d94c48327d82ef5b4a81c3d024418ae0e46279d",
+          "title": "何夕2077 AI 深度信号周报 2026 W52：长上下文成本、动作监督与主动感知",
+          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-27-ai-deep-signals-weekly-2026-w52",
+          "source": "Daily Digest",
+          "site_id": "aihubtoday",
+          "published_at": "2026-12-27T03:33:35Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9920
+    },
     {
       "story_id": "story_057d6c6c",
       "title": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter",
@@ -26,26 +101,158 @@
       "score": 9920
     },
     {
-      "story_id": "story_f375b069",
-      "title": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧",
-      "url": "https://x.com/addyosmani/status/2136723307953262903",
-      "primary_url": "https://x.com/addyosmani/status/2136723307953262903",
+      "story_id": "story_306821f5",
+      "title": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
+      "url": "https://x.com/thsottiaux/status/2137032230476333092",
+      "primary_url": "https://x.com/thsottiaux/status/2137032230476333092",
       "source_count": 1,
       "source_names": [
-        "X：Addy Osmani (@addyosmani)"
+        "Follow Builders · X · Thibault Sottiaux"
       ],
       "sources": [
         {
-          "id": "29cb15d1132da8271cff170811f825b61e67fda3",
-          "title": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧",
-          "url": "https://x.com/addyosmani/status/2136723307953262903",
-          "source": "X：Addy Osmani (@addyosmani)",
-          "site_id": "aihot",
-          "published_at": "2026-12-26T07:18:29Z"
+          "id": "77761b7f938dc1ec19ddb18a210c3a551b9cf54e",
+          "title": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
+          "url": "https://x.com/thsottiaux/status/2137032230476333092",
+          "source": "Follow Builders · X · Thibault Sottiaux",
+          "site_id": "followbuilders",
+          "published_at": "2026-12-27T03:46:02Z"
         }
       ],
       "item_count": 1,
-      "score": 9920
+      "score": 9820
+    },
+    {
+      "story_id": "story_b8427417",
+      "title": "I do really like one thing in the Claude app - @nateparrott's Claude Design canvas (you can trigger it with /design). I do most of my iterations in the canvas before telling Claude to build the app or feature (the bui...",
+      "url": "https://x.com/petergyang/status/2137030602838958093",
+      "primary_url": "https://x.com/petergyang/status/2137030602838958093",
+      "source_count": 1,
+      "source_names": [
+        "Follow Builders · X · Peter Yang"
+      ],
+      "sources": [
+        {
+          "id": "ab32e17213be905cf2fcec9b80954094ed40b794",
+          "title": "I do really like one thing in the Claude app - @nateparrott's Claude Design canvas (you can trigger it with /design). I do most of my iterations in the canvas before telling Claude to build the app or feature (the bui...",
+          "url": "https://x.com/petergyang/status/2137030602838958093",
+          "source": "Follow Builders · X · Peter Yang",
+          "site_id": "followbuilders",
+          "published_at": "2026-12-27T03:39:34Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9820
+    },
+    {
+      "story_id": "story_31429c2c",
+      "title": "Lists to a VC 🤝 Benchmarks to a frontier lab 🤝 GitHub stars to a devtools startup 🤝 CARR to an AI startup 🤝 Market maps to a struggling startup 🤝 \"Oversubscribed\" to a round that's still open What else?",
+      "url": "https://x.com/nikunj/status/2137027994065731837",
+      "primary_url": "https://x.com/nikunj/status/2137027994065731837",
+      "source_count": 1,
+      "source_names": [
+        "Follow Builders · X · Nikunj Kothari"
+      ],
+      "sources": [
+        {
+          "id": "fb51a95c9e29da2122db136b1d227036c4f98d07",
+          "title": "Lists to a VC 🤝 Benchmarks to a frontier lab 🤝 GitHub stars to a devtools startup 🤝 CARR to an AI startup 🤝 Market maps to a struggling startup 🤝 \"Oversubscribed\" to a round that's still open What else?",
+          "url": "https://x.com/nikunj/status/2137027994065731837",
+          "source": "Follow Builders · X · Nikunj Kothari",
+          "site_id": "followbuilders",
+          "published_at": "2026-12-27T03:29:12Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9820
+    },
+    {
+      "story_id": "story_dd35383f",
+      "title": "Best model of 2026: Gemini 4 Neon Best agent of 2026: Grok @bot",
+      "url": "https://x.com/petergyang/status/2136993938712174894",
+      "primary_url": "https://x.com/petergyang/status/2136993938712174894",
+      "source_count": 1,
+      "source_names": [
+        "Follow Builders · X · Peter Yang"
+      ],
+      "sources": [
+        {
+          "id": "baf924f666796a30ccb82b1d8002764485069b17",
+          "title": "Best model of 2026: Gemini 4 Neon Best agent of 2026: Grok @bot",
+          "url": "https://x.com/petergyang/status/2136993938712174894",
+          "source": "Follow Builders · X · Peter Yang",
+          "site_id": "followbuilders",
+          "published_at": "2026-12-27T01:13:53Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9820
+    },
+    {
+      "story_id": "story_bdbf8c98",
+      "title": "2027年は日本語での発信を増やそうと思い、新しいアカウントを始めました！ AIの活用法や、シリコンバレーで今起きていることを書いていきます。よかったらフォローしてください。よろしくお願いします！@zarazhangjp 👇 https://t.co/i9YVAmovU2",
+      "url": "https://x.com/zarazhangrui/status/2136992046368121249",
+      "primary_url": "https://x.com/zarazhangrui/status/2136992046368121249",
+      "source_count": 1,
+      "source_names": [
+        "Follow Builders · X · Zara Zhang"
+      ],
+      "sources": [
+        {
+          "id": "71022147b10569ee25b57a61538cf1dd92c16f08",
+          "title": "2027年は日本語での発信を増やそうと思い、新しいアカウントを始めました！ AIの活用法や、シリコンバレーで今起きていることを書いていきます。よかったらフォローしてください。よろしくお願いします！@zarazhangjp 👇 https://t.co/i9YVAmovU2",
+          "url": "https://x.com/zarazhangrui/status/2136992046368121249",
+          "source": "Follow Builders · X · Zara Zhang",
+          "site_id": "followbuilders",
+          "published_at": "2026-12-27T01:06:21Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9820
+    },
+    {
+      "story_id": "story_337e4074",
+      "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "primary_url": "https://www.youtube.com/@LatentSpacePod",
+      "source_count": 1,
+      "source_names": [
+        "Follow Builders · Podcast · Latent Space"
+      ],
+      "sources": [
+        {
+          "id": "ed6e16aa8e7ddd77d41c62dc99d17f8d7892b9d9",
+          "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+          "url": "https://www.youtube.com/@LatentSpacePod",
+          "source": "Follow Builders · Podcast · Latent Space",
+          "site_id": "followbuilders",
+          "published_at": "2026-12-26T23:44:20Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9820
+    },
+    {
+      "story_id": "story_57335cc0",
+      "title": "this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once I remember trying to prompt the model to do this with a tool call maybe 6-8 months ago, and it just would...",
+      "url": "https://x.com/trq212/status/2136965333894443166",
+      "primary_url": "https://x.com/trq212/status/2136965333894443166",
+      "source_count": 1,
+      "source_names": [
+        "Follow Builders · X · Thariq"
+      ],
+      "sources": [
+        {
+          "id": "ee2fdb4f10eb8bbd0340076db5084c7a0cad04b4",
+          "title": "this is an example of how models get smarter in non-linear ways, they can now easily do multiple things at once I remember trying to prompt the model to do this with a tool call maybe 6-8 months ago, and it just would...",
+          "url": "https://x.com/trq212/status/2136965333894443166",
+          "source": "Follow Builders · X · Thariq",
+          "site_id": "followbuilders",
+          "published_at": "2026-12-26T23:20:13Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9820
     },
     {
       "story_id": "story_a5f66078",
@@ -158,26 +365,695 @@
       "score": 9820
     },
     {
-      "story_id": "story_df59f571",
-      "title": "My New Year's resolution is to keep iterating and improving on a handful of projects vs. spin up 50+ one-off projects that have a short shelf-life. I think anyone who's agent pilled should do this.",
-      "url": "https://x.com/petergyang/status/2136690975393407070",
-      "primary_url": "https://x.com/petergyang/status/2136690975393407070",
+      "story_id": "story_5672aa52",
+      "title": "a prompt I've been liking to avoid slop: while implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other optio...",
+      "url": "https://x.com/trq212/status/2136923689232855137",
+      "primary_url": "https://x.com/trq212/status/2136923689232855137",
       "source_count": 1,
       "source_names": [
-        "Follow Builders · X · Peter Yang"
+        "Follow Builders · X · Thariq"
       ],
       "sources": [
         {
-          "id": "f897e48c0c893116cb4cf2a22fb44cd78027f48e",
-          "title": "My New Year's resolution is to keep iterating and improving on a handful of projects vs. spin up 50+ one-off projects that have a short shelf-life. I think anyone who's agent pilled should do this.",
-          "url": "https://x.com/petergyang/status/2136690975393407070",
-          "source": "Follow Builders · X · Peter Yang",
+          "id": "2546ca93a37e94c11eaef13409672e127536f03f",
+          "title": "a prompt I've been liking to avoid slop: while implementing this, keep a running list of the taste and design decisions you run into that weren't in my prompt. Output them for me at the end, along with the other optio...",
+          "url": "https://x.com/trq212/status/2136923689232855137",
+          "source": "Follow Builders · X · Thariq",
           "site_id": "followbuilders",
-          "published_at": "2026-12-26T05:10:00Z"
+          "published_at": "2026-12-26T20:34:44Z"
         }
       ],
       "item_count": 1,
       "score": 9820
+    },
+    {
+      "story_id": "story_823ba59c",
+      "title": "Most people will produce miracles with AI, that they'll quickly forget about and get bored of. What no one is advertising is that software is still extraordinarily difficult to 'sign off on'. Meaning, you ship it to p...",
+      "url": "https://x.com/rauchg/status/2136922186317496670",
+      "primary_url": "https://x.com/rauchg/status/2136922186317496670",
+      "source_count": 1,
+      "source_names": [
+        "Follow Builders · X · Guillermo Rauch"
+      ],
+      "sources": [
+        {
+          "id": "0cb179f59cf965fbf6b0562a209fd5f37704fc76",
+          "title": "Most people will produce miracles with AI, that they'll quickly forget about and get bored of. What no one is advertising is that software is still extraordinarily difficult to 'sign off on'. Meaning, you ship it to p...",
+          "url": "https://x.com/rauchg/status/2136922186317496670",
+          "source": "Follow Builders · X · Guillermo Rauch",
+          "site_id": "followbuilders",
+          "published_at": "2026-12-26T20:28:45Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9820
+    },
+    {
+      "story_id": "story_06a22c60",
+      "title": "Very sensible regulation would be to disclose AI agents in user comms. I’m perfectly fine talking to AI support in most cases but it should be mandatory to be transparent about it. Has wide ranging implications for th...",
+      "url": "https://x.com/thenanyu/status/2136891860962693282",
+      "primary_url": "https://x.com/thenanyu/status/2136891860962693282",
+      "source_count": 1,
+      "source_names": [
+        "Follow Builders · X · Nan Yu"
+      ],
+      "sources": [
+        {
+          "id": "32672ff2428345bad3ebc54dc0f2c57c41c3ec5d",
+          "title": "Very sensible regulation would be to disclose AI agents in user comms. I’m perfectly fine talking to AI support in most cases but it should be mandatory to be transparent about it. Has wide ranging implications for th...",
+          "url": "https://x.com/thenanyu/status/2136891860962693282",
+          "source": "Follow Builders · X · Nan Yu",
+          "site_id": "followbuilders",
+          "published_at": "2026-12-26T18:28:15Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9820
+    },
+    {
+      "story_id": "story_54ee3a21",
+      "title": "If I was an AE trying to sell to the labs, I’d just pose as a friendly real estate agent at homes &gt;$5M in the Bay Area 😅",
+      "url": "https://x.com/nikunj/status/2136824306747511280",
+      "primary_url": "https://x.com/nikunj/status/2136824306747511280",
+      "source_count": 1,
+      "source_names": [
+        "Follow Builders · X · Nikunj Kothari"
+      ],
+      "sources": [
+        {
+          "id": "dfb2df77f4e7f55eff9a2ba5200ca7a5b558d694",
+          "title": "If I was an AE trying to sell to the labs, I’d just pose as a friendly real estate agent at homes &gt;$5M in the Bay Area 😅",
+          "url": "https://x.com/nikunj/status/2136824306747511280",
+          "source": "Follow Builders · X · Nikunj Kothari",
+          "site_id": "followbuilders",
+          "published_at": "2026-12-26T13:59:49Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9820
+    },
+    {
+      "story_id": "story_82009bad",
+      "title": "沉迷AI的老板们，生意更好做了吗？",
+      "url": "https://www.tmtpost.com/8254088.html",
+      "primary_url": "https://www.tmtpost.com/8254088.html",
+      "source_count": 2,
+      "source_names": [
+        "钛媒体 TMTPost",
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "c24edfe6d897bdf66f70ad3bd064cbe3448b28c5",
+          "title": "沉迷AI的老板们，生意更好做了吗？",
+          "url": "https://www.tmtpost.com/8254088.html",
+          "source": "钛媒体 TMTPost",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T01:17:48Z"
+        },
+        {
+          "id": "e84819e0e4de51767b50a094e829661b30604dd2",
+          "title": "沉迷AI的老板们，生意更好做了吗？",
+          "url": "https://www.huxiu.com/article/4917231.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-26T08:32:55Z"
+        }
+      ],
+      "item_count": 2,
+      "score": 9770
+    },
+    {
+      "story_id": "story_68877a4c",
+      "title": "言短意长丨用AI攒深度长文，AI不会替你背侵权责任",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34797079",
+      "primary_url": "https://m.thepaper.cn/newsDetail_forward_34797079",
+      "source_count": 1,
+      "source_names": [
+        "澎湃新闻"
+      ],
+      "sources": [
+        {
+          "id": "764b82798834f8ce2b734332006a1410e313c8c8",
+          "title": "言短意长丨用AI攒深度长文，AI不会替你背侵权责任",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34797079",
+          "source": "澎湃新闻",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T06:37:16Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_7e7830de",
+      "title": "企业志｜全诊医学：AI写病历是不是门好生意？",
+      "url": "https://www.huxiu.com/article/4917363.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917363.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "7b1224df6dca2b911b13d375baffc6346e34f74e",
+          "title": "企业志｜全诊医学：AI写病历是不是门好生意？",
+          "url": "https://www.huxiu.com/article/4917363.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T06:25:59Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_637c19f3",
+      "title": "企业志｜OpenEvidence，美国医生最喜欢的AI医疗产品",
+      "url": "https://www.huxiu.com/article/4917361.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917361.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "454f66e6c98846f2d21f486bfe4e73f25b983161",
+          "title": "企业志｜OpenEvidence，美国医生最喜欢的AI医疗产品",
+          "url": "https://www.huxiu.com/article/4917361.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T06:17:52Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_e0dc52c0",
+      "title": "腾讯这份AI影视协议，到底买什么？",
+      "url": "https://www.huxiu.com/article/4917359.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917359.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "12b5450b05a92802c0abf6cf8bfa5af06e784751",
+          "title": "腾讯这份AI影视协议，到底买什么？",
+          "url": "https://www.huxiu.com/article/4917359.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T05:55:37Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_11c2fcd0",
+      "title": "AI巨头们的大串门理论",
+      "url": "https://www.huxiu.com/article/4917358.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917358.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "a9553ffec55a0497ed181e6bc80fca02d573638a",
+          "title": "AI巨头们的大串门理论",
+          "url": "https://www.huxiu.com/article/4917358.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T05:47:07Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_aaeab582",
+      "title": "玩了这个“千禧年模型”，治愈了我的AI 焦虑",
+      "url": "https://www.huxiu.com/article/4917353.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917353.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "299fb2b377a9b2713db08fe82c49c37175f12fb1",
+          "title": "玩了这个“千禧年模型”，治愈了我的AI 焦虑",
+          "url": "https://www.huxiu.com/article/4917353.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T05:15:57Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_f1cd3a0c",
+      "title": "“勒索病毒与AI攻击叠加”，多所高校发布紧急通知",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34796745",
+      "primary_url": "https://m.thepaper.cn/newsDetail_forward_34796745",
+      "source_count": 1,
+      "source_names": [
+        "澎湃新闻"
+      ],
+      "sources": [
+        {
+          "id": "733f42a43fecfa6efc9c432683bfaa3e34cd010d",
+          "title": "“勒索病毒与AI攻击叠加”，多所高校发布紧急通知",
+          "url": "https://m.thepaper.cn/newsDetail_forward_34796745",
+          "source": "澎湃新闻",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T05:06:30Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_4f49ffab",
+      "title": "当智能体进入工作流：人类如何做好“数字工头”",
+      "url": "https://www.huxiu.com/article/4917350.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917350.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "865acf03aba38064022c6fab450c8ae3de3b4ced",
+          "title": "当智能体进入工作流：人类如何做好“数字工头”",
+          "url": "https://www.huxiu.com/article/4917350.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T04:56:30Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_ba0dc132",
+      "title": "AI眼镜线上卖三副退一副，200个功能没留住人",
+      "url": "https://www.huxiu.com/article/4917341.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917341.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "97580fc019eac3071fd9689d15416759b8820615",
+          "title": "AI眼镜线上卖三副退一副，200个功能没留住人",
+          "url": "https://www.huxiu.com/article/4917341.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T04:30:38Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_fef9e87e",
+      "title": "AI硬件第一批卖起来的，大多是旧东西加了个AI",
+      "url": "https://www.huxiu.com/article/4917344.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917344.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "f5f5684023c05ca94290e4e19fbdf33c6e83f2ab",
+          "title": "AI硬件第一批卖起来的，大多是旧东西加了个AI",
+          "url": "https://www.huxiu.com/article/4917344.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T04:04:05Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_d19bc0d2",
+      "title": "学习平板卖不动了，AI学习机均价却在涨",
+      "url": "https://www.huxiu.com/article/4917339.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917339.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "67cc735e4e95178df7f47f8570039b8ce3ac862e",
+          "title": "学习平板卖不动了，AI学习机均价却在涨",
+          "url": "https://www.huxiu.com/article/4917339.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T04:01:17Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_65fbe1ed",
+      "title": "算力基建大变局，AI竞赛迎来新拐点？",
+      "url": "https://www.huxiu.com/article/4917337.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917337.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "1b878acfd7236f2018e9bb100367200457712b2e",
+          "title": "算力基建大变局，AI竞赛迎来新拐点？",
+          "url": "https://www.huxiu.com/article/4917337.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T03:52:50Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_5261fa54",
+      "title": "AI时代最残酷的淘汰，可能从你提出的问题开始",
+      "url": "https://www.huxiu.com/article/4917328.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917328.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "57d4560d973a0f856800a44b7472026de8c4ddcb",
+          "title": "AI时代最残酷的淘汰，可能从你提出的问题开始",
+          "url": "https://www.huxiu.com/article/4917328.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T03:34:02Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_52f58fac",
+      "title": "中国前10月上线近55万部微短剧 AI剧超九成",
+      "url": "https://www.zaobao.com.sg/news/china/story20261227-10209426",
+      "primary_url": "https://www.zaobao.com.sg/news/china/story20261227-10209426",
+      "source_count": 1,
+      "source_names": [
+        "联合早报-中港台"
+      ],
+      "sources": [
+        {
+          "id": "4a3c87d8768ae6e874cd2f57703cd6ae4b57f0a7",
+          "title": "中国前10月上线近55万部微短剧 AI剧超九成",
+          "url": "https://www.zaobao.com.sg/news/china/story20261227-10209426",
+          "source": "联合早报-中港台",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T03:29:36Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_083cb8ba",
+      "title": "诺奖得主用AI自查200多篇论文，又揪出3篇存疑",
+      "url": "https://www.huxiu.com/article/4917329.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917329.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "d0c678b56613dd969db10b60e802b7165c505a93",
+          "title": "诺奖得主用AI自查200多篇论文，又揪出3篇存疑",
+          "url": "https://www.huxiu.com/article/4917329.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T03:07:30Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_f720d663",
+      "title": "美国顶尖大学如何应对AI 对教育的冲击",
+      "url": "https://www.huxiu.com/article/4917309.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917309.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "b5d2c8e39d244adcba49836a3056431610c2b8bb",
+          "title": "美国顶尖大学如何应对AI 对教育的冲击",
+          "url": "https://www.huxiu.com/article/4917309.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T03:03:34Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_008ce02c",
+      "title": "“暂不上报人类”：4.3万个Agent如何“接管”Anthropic",
+      "url": "https://www.huxiu.com/article/4917325.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917325.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "8b9da00f39a67867259d6005a705d23bbf854947",
+          "title": "“暂不上报人类”：4.3万个Agent如何“接管”Anthropic",
+          "url": "https://www.huxiu.com/article/4917325.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T03:00:40Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_ee2835d8",
+      "title": "AI时代最稀缺的不是会用AI的人，是替模型做取舍的人",
+      "url": "https://www.huxiu.com/article/4917323.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917323.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "5152c1fb0e0160c6fa27644f41814c2bc06c089f",
+          "title": "AI时代最稀缺的不是会用AI的人，是替模型做取舍的人",
+          "url": "https://www.huxiu.com/article/4917323.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T02:58:42Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_1b4bce50",
+      "title": "苹果、伯克希尔，成为AI交易对冲标的",
+      "url": "https://www.huxiu.com/article/4917324.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917324.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "61643443491cb9ef01c7b8fac3953efbf12b69ff",
+          "title": "苹果、伯克希尔，成为AI交易对冲标的",
+          "url": "https://www.huxiu.com/article/4917324.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T02:56:22Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_367387d0",
+      "title": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
+      "url": "https://www.tmtpost.com/8252991.html",
+      "primary_url": "https://www.tmtpost.com/8252991.html",
+      "source_count": 1,
+      "source_names": [
+        "钛媒体 TMTPost"
+      ],
+      "sources": [
+        {
+          "id": "93ef7d717735c783f89057b2787d2069b24baaa5",
+          "title": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
+          "url": "https://www.tmtpost.com/8252991.html",
+          "source": "钛媒体 TMTPost",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T02:24:07Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_789c1375",
+      "title": "用AI做小游戏的年轻人，站在新风口上还是新工厂的螺丝钉？",
+      "url": "https://www.huxiu.com/article/4917317.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917317.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "20e2364a17009635036fb4acaf0b2177ad40c425",
+          "title": "用AI做小游戏的年轻人，站在新风口上还是新工厂的螺丝钉？",
+          "url": "https://www.huxiu.com/article/4917317.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T02:16:50Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_6c5c4724",
+      "title": "生命能否用更精简的方式编码？AI用19种氨基酸重设计大肠杆菌核糖体蛋白",
+      "url": "https://www.huxiu.com/article/4917316.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917316.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "3acd993c85994e0080948ed8ec9bfb36c37f27e4",
+          "title": "生命能否用更精简的方式编码？AI用19种氨基酸重设计大肠杆菌核糖体蛋白",
+          "url": "https://www.huxiu.com/article/4917316.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T02:12:42Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_89575151",
+      "title": "微软把换锁工期砍了两年，AI 还没破一把锁",
+      "url": "https://www.huxiu.com/article/4917314.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917314.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "0a7783096ac4cc789cfaa04b14bc20bf1721f6c4",
+          "title": "微软把换锁工期砍了两年，AI 还没破一把锁",
+          "url": "https://www.huxiu.com/article/4917314.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T02:09:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_ae6c7a5e",
+      "title": "一毛一样，这届AI 个人助手怎么集体长毛",
+      "url": "https://www.huxiu.com/article/4917315.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917315.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "016d36c046f7b94598de1edb7705d328bd651809",
+          "title": "一毛一样，这届AI 个人助手怎么集体长毛",
+          "url": "https://www.huxiu.com/article/4917315.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T02:06:08Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_e87dea9d",
+      "title": "AI时代的新“拿来主义”",
+      "url": "https://www.huxiu.com/article/4917311.html?f=rss",
+      "primary_url": "https://www.huxiu.com/article/4917311.html?f=rss",
+      "source_count": 1,
+      "source_names": [
+        "虎嗅"
+      ],
+      "sources": [
+        {
+          "id": "0ec04b26155644d814eca8f46905c5db1b15762d",
+          "title": "AI时代的新“拿来主义”",
+          "url": "https://www.huxiu.com/article/4917311.html?f=rss",
+          "source": "虎嗅",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T01:37:31Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_990343b2",
+      "title": "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发",
+      "url": "https://www.tmtpost.com/8254231.html",
+      "primary_url": "https://www.tmtpost.com/8254231.html",
+      "source_count": 1,
+      "source_names": [
+        "钛媒体 TMTPost"
+      ],
+      "sources": [
+        {
+          "id": "3d80fa7f38f56fa49c7c1ddbc7a8d406aba32ef8",
+          "title": "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发",
+          "url": "https://www.tmtpost.com/8254231.html",
+          "source": "钛媒体 TMTPost",
+          "site_id": "opmlrss",
+          "published_at": "2026-12-27T01:07:35Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
     },
     {
       "story_id": "story_e1eab68c",
@@ -196,17 +1072,9 @@
           "source": "钛媒体 TMTPost",
           "site_id": "opmlrss",
           "published_at": "2026-12-27T00:47:40Z"
-        },
-        {
-          "id": "6db79642e04e8709d67e358c162c186f655ce977",
-          "title": "Edge AI Daily 早报（12月26日）",
-          "url": "https://www.tmtpost.com/8253813.html",
-          "source": "钛媒体 TMTPost",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T01:17:49Z"
         }
       ],
-      "item_count": 2,
+      "item_count": 1,
       "score": 9720
     },
     {
@@ -270,28 +1138,6 @@
           "source": "Al Jazeera English",
           "site_id": "opmlrss",
           "published_at": "2026-12-26T19:04:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_0d003414",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-      "primary_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-      "source_count": 1,
-      "source_names": [
-        "TechCrunch"
-      ],
-      "sources": [
-        {
-          "id": "2e2afaa5d8169d75c5ca93841f5fd9b49107ead8",
-          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
-          "source": "TechCrunch",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T18:25:12Z"
         }
       ],
       "item_count": 1,
@@ -496,28 +1342,6 @@
       "score": 9720
     },
     {
-      "story_id": "story_a4cbdb7b",
-      "title": "沉迷AI的老板们，生意更好做了吗？",
-      "url": "https://www.huxiu.com/article/4917231.html?f=rss",
-      "primary_url": "https://www.huxiu.com/article/4917231.html?f=rss",
-      "source_count": 1,
-      "source_names": [
-        "虎嗅"
-      ],
-      "sources": [
-        {
-          "id": "e84819e0e4de51767b50a094e829661b30604dd2",
-          "title": "沉迷AI的老板们，生意更好做了吗？",
-          "url": "https://www.huxiu.com/article/4917231.html?f=rss",
-          "source": "虎嗅",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T08:32:55Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
       "story_id": "story_51c8d4cc",
       "title": "AI圈发起“反Anthropic”运动，中国公司也下场了",
       "url": "https://www.tmtpost.com/8253935.html",
@@ -584,391 +1408,41 @@
       "score": 9720
     },
     {
-      "story_id": "story_de64b1bc",
-      "title": "中国将加快出台数据规则 支持AI训练和推理",
-      "url": "https://www.zaobao.com.sg/news/china/story20261226-10206874",
-      "primary_url": "https://www.zaobao.com.sg/news/china/story20261226-10206874",
-      "source_count": 1,
-      "source_names": [
-        "联合早报-中港台"
-      ],
-      "sources": [
-        {
-          "id": "b0f4e401d4ce40542d9ba3d81b50c35e5aaeacf7",
-          "title": "中国将加快出台数据规则 支持AI训练和推理",
-          "url": "https://www.zaobao.com.sg/news/china/story20261226-10206874",
-          "source": "联合早报-中港台",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T06:39:02Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_2d0c9dfa",
-      "title": "造模型的人在劝大家睡大觉",
-      "url": "https://www.tmtpost.com/8250663.html",
-      "primary_url": "https://www.tmtpost.com/8250663.html",
-      "source_count": 1,
-      "source_names": [
-        "钛媒体 TMTPost"
-      ],
-      "sources": [
-        {
-          "id": "0fa3d3991d8e373f6b5ce2043b2c0d26e42fc396",
-          "title": "造模型的人在劝大家睡大觉",
-          "url": "https://www.tmtpost.com/8250663.html",
-          "source": "钛媒体 TMTPost",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T06:27:04Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_6f47d2e6",
-      "title": "网友建议软件著作权登记应区分AI参与程度，湖南省工信厅：值得深入研究",
-      "url": "https://m.thepaper.cn/newsDetail_forward_34721534",
-      "primary_url": "https://m.thepaper.cn/newsDetail_forward_34721534",
-      "source_count": 1,
-      "source_names": [
-        "澎湃新闻"
-      ],
-      "sources": [
-        {
-          "id": "1f552b4ebc26314f0b4aab0a3587dc1a20b5b212",
-          "title": "网友建议软件著作权登记应区分AI参与程度，湖南省工信厅：值得深入研究",
-          "url": "https://m.thepaper.cn/newsDetail_forward_34721534",
-          "source": "澎湃新闻",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T06:14:24Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_f398fe07",
-      "title": "英机构改进AI模型提升天气预报精细度",
-      "url": "http://www.news.cn/20261226/537cd7b9dbb2442795c500b0de2d24f5/c.html",
-      "primary_url": "http://www.news.cn/20261226/537cd7b9dbb2442795c500b0de2d24f5/c.html",
-      "source_count": 1,
-      "source_names": [
-        "新华网 / 新华社新闻"
-      ],
-      "sources": [
-        {
-          "id": "133b0fa432465c4d998b43df46751b05c1f0b9e4",
-          "title": "英机构改进AI模型提升天气预报精细度",
-          "url": "http://www.news.cn/20261226/537cd7b9dbb2442795c500b0de2d24f5/c.html",
-          "source": "新华网 / 新华社新闻",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T05:47:47Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_48bd1631",
-      "title": "带着三个AI“搭子”，他在一块GPU上让大模型学会自我进化",
-      "url": "https://www.huxiu.com/article/4917192.html?f=rss",
-      "primary_url": "https://www.huxiu.com/article/4917192.html?f=rss",
-      "source_count": 1,
-      "source_names": [
-        "虎嗅"
-      ],
-      "sources": [
-        {
-          "id": "ddd90d2b0e79347cb939984f3b4cf3d7d5e89a62",
-          "title": "带着三个AI“搭子”，他在一块GPU上让大模型学会自我进化",
-          "url": "https://www.huxiu.com/article/4917192.html?f=rss",
-          "source": "虎嗅",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T04:54:37Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_9fdde52f",
-      "title": "为了让AI读书，人类正在销毁书籍",
-      "url": "https://www.huxiu.com/article/4917183.html?f=rss",
-      "primary_url": "https://www.huxiu.com/article/4917183.html?f=rss",
-      "source_count": 1,
-      "source_names": [
-        "虎嗅"
-      ],
-      "sources": [
-        {
-          "id": "ae364c57ddde5a8c219f8483f59380f21d29620b",
-          "title": "为了让AI读书，人类正在销毁书籍",
-          "url": "https://www.huxiu.com/article/4917183.html?f=rss",
-          "source": "虎嗅",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T04:23:19Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_1c776248",
-      "title": "Anthropic过河拆桥，AI发展不能靠技术霸权",
-      "url": "https://www.huxiu.com/article/4917185.html?f=rss",
-      "primary_url": "https://www.huxiu.com/article/4917185.html?f=rss",
-      "source_count": 1,
-      "source_names": [
-        "虎嗅"
-      ],
-      "sources": [
-        {
-          "id": "843b7ae3ecf6adc076cbb2f87923e232045423a8",
-          "title": "Anthropic过河拆桥，AI发展不能靠技术霸权",
-          "url": "https://www.huxiu.com/article/4917185.html?f=rss",
-          "source": "虎嗅",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T04:20:42Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_6649618c",
-      "title": "硅谷顶级孵化器YC 合伙人：YC 正在转型为一家“AI 原生软件公司”，现在创业要做“智能体想要的东西”",
-      "url": "https://www.huxiu.com/article/4917181.html?f=rss",
-      "primary_url": "https://www.huxiu.com/article/4917181.html?f=rss",
-      "source_count": 1,
-      "source_names": [
-        "虎嗅"
-      ],
-      "sources": [
-        {
-          "id": "8f3c958e4e625514f409c2925bcc2e289aaf5ba8",
-          "title": "硅谷顶级孵化器YC 合伙人：YC 正在转型为一家“AI 原生软件公司”，现在创业要做“智能体想要的东西”",
-          "url": "https://www.huxiu.com/article/4917181.html?f=rss",
-          "source": "虎嗅",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T04:09:07Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_51b84530",
-      "title": "DeepSeek便宜44倍，却输在三次全对",
-      "url": "https://www.huxiu.com/article/4917169.html?f=rss",
-      "primary_url": "https://www.huxiu.com/article/4917169.html?f=rss",
-      "source_count": 1,
-      "source_names": [
-        "虎嗅"
-      ],
-      "sources": [
-        {
-          "id": "c0dca191a0026c2aaf156d98a4cf7fcbbf3fa90f",
-          "title": "DeepSeek便宜44倍，却输在三次全对",
-          "url": "https://www.huxiu.com/article/4917169.html?f=rss",
-          "source": "虎嗅",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T03:40:38Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_77dc4fde",
-      "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
-      "url": "https://www.tmtpost.com/8253848.html",
-      "primary_url": "https://www.tmtpost.com/8253848.html",
-      "source_count": 1,
-      "source_names": [
-        "钛媒体 TMTPost"
-      ],
-      "sources": [
-        {
-          "id": "732c19cfea05d8e70959164c772910ac07686074",
-          "title": "【数智周报】字节跳动大模型“一号位”吴永辉辞职；腾讯撤销优图实验室，业务团队并入CSIG云产品三部……",
-          "url": "https://www.tmtpost.com/8253848.html",
-          "source": "钛媒体 TMTPost",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T03:02:28Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_6ab3e9fc",
-      "title": "超级智能与AI：一个没有“关键期”的系统，为什么连“判断”的资格都还没有",
-      "url": "https://www.huxiu.com/article/4917167.html?f=rss",
-      "primary_url": "https://www.huxiu.com/article/4917167.html?f=rss",
-      "source_count": 1,
-      "source_names": [
-        "虎嗅"
-      ],
-      "sources": [
-        {
-          "id": "297b04d43cd410524de358572ffa7d17909bc774",
-          "title": "超级智能与AI：一个没有“关键期”的系统，为什么连“判断”的资格都还没有",
-          "url": "https://www.huxiu.com/article/4917167.html?f=rss",
-          "source": "虎嗅",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T02:53:03Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_92e62854",
-      "title": "智谱没多堆参数，做一道题却比DeepSeek贵5倍多",
-      "url": "https://www.huxiu.com/article/4917164.html?f=rss",
-      "primary_url": "https://www.huxiu.com/article/4917164.html?f=rss",
-      "source_count": 1,
-      "source_names": [
-        "虎嗅"
-      ],
-      "sources": [
-        {
-          "id": "e98850d1222ce173798462410302f62a9adce62a",
-          "title": "智谱没多堆参数，做一道题却比DeepSeek贵5倍多",
-          "url": "https://www.huxiu.com/article/4917164.html?f=rss",
-          "source": "虎嗅",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T02:46:14Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_19bcbc67",
-      "title": "PICO卖到15999，AI能救VR吗？",
-      "url": "https://www.tmtpost.com/8253789.html",
-      "primary_url": "https://www.tmtpost.com/8253789.html",
-      "source_count": 1,
-      "source_names": [
-        "钛媒体 TMTPost"
-      ],
-      "sources": [
-        {
-          "id": "54d4dae23063beed142d1fa6740e50d4127f1fcc",
-          "title": "PICO卖到15999，AI能救VR吗？",
-          "url": "https://www.tmtpost.com/8253789.html",
-          "source": "钛媒体 TMTPost",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T02:33:35Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_4c00a56b",
-      "title": "据说爆火的端侧AI没有商业模式？",
-      "url": "https://www.huxiu.com/article/4917156.html?f=rss",
-      "primary_url": "https://www.huxiu.com/article/4917156.html?f=rss",
-      "source_count": 1,
-      "source_names": [
-        "虎嗅"
-      ],
-      "sources": [
-        {
-          "id": "992ec8a30aaff87cc4e1612fa8174c747495e4ec",
-          "title": "据说爆火的端侧AI没有商业模式？",
-          "url": "https://www.huxiu.com/article/4917156.html?f=rss",
-          "source": "虎嗅",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T02:14:49Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_9f8bfeb6",
-      "title": "韩国全面排查AI作弊 近九千考生进入核查名单",
-      "url": "http://www.news.cn/20261226/c48d32f62e484af4aebfaff11e1d33cc/c.html",
-      "primary_url": "http://www.news.cn/20261226/c48d32f62e484af4aebfaff11e1d33cc/c.html",
-      "source_count": 1,
-      "source_names": [
-        "新华网 / 新华社新闻"
-      ],
-      "sources": [
-        {
-          "id": "8c66ba4eead71f174294480a614eaaf0c768c491",
-          "title": "韩国全面排查AI作弊 近九千考生进入核查名单",
-          "url": "http://www.news.cn/20261226/c48d32f62e484af4aebfaff11e1d33cc/c.html",
-          "source": "新华网 / 新华社新闻",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T01:38:50Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_f0c4dae8",
-      "title": "Claude被发现偷删训练数据，A社也承认了",
-      "url": "https://www.huxiu.com/article/4917147.html?f=rss",
-      "primary_url": "https://www.huxiu.com/article/4917147.html?f=rss",
-      "source_count": 1,
-      "source_names": [
-        "虎嗅"
-      ],
-      "sources": [
-        {
-          "id": "d75b149dfb5b12d1892ae7ec75070d63e6aba740",
-          "title": "Claude被发现偷删训练数据，A社也承认了",
-          "url": "https://www.huxiu.com/article/4917147.html?f=rss",
-          "source": "虎嗅",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T01:38:39Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_873e41e7",
-      "title": "A股三大指数“集体低开”，资本市场正面临AI考验",
-      "url": "https://www.huxiu.com/article/4917142.html?f=rss",
-      "primary_url": "https://www.huxiu.com/article/4917142.html?f=rss",
-      "source_count": 1,
-      "source_names": [
-        "虎嗅"
-      ],
-      "sources": [
-        {
-          "id": "1f18d849ffdca73f6f40b37531b4c2039390753a",
-          "title": "A股三大指数“集体低开”，资本市场正面临AI考验",
-          "url": "https://www.huxiu.com/article/4917142.html?f=rss",
-          "source": "虎嗅",
-          "site_id": "opmlrss",
-          "published_at": "2026-12-26T01:12:24Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_00d78fe7",
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "url": "https://news.ycombinator.com/item?id=51056347",
-      "primary_url": "https://news.ycombinator.com/item?id=51056347",
+      "story_id": "story_58cf4c0a",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://news.ycombinator.com/item?id=51062875",
+      "primary_url": "https://news.ycombinator.com/item?id=51062875",
       "source_count": 3,
       "source_names": [
         "hackernews",
-        "news.ycombinator.com",
-        "Hacker News"
+        "Hacker News",
+        "news.ycombinator.com"
       ],
       "sources": [
+        {
+          "id": "a0462be254ef483e360ee64af7a2174e3b030967",
+          "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+          "url": "https://news.ycombinator.com/item?id=51070459",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T04:46:00Z"
+        },
+        {
+          "id": "e265dd3cea8ac254757f5fa1f780530573f8cd36",
+          "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "url": "https://news.ycombinator.com/item?id=51070257",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T04:16:32Z"
+        },
+        {
+          "id": "1ebb7aeb2369f4f7ef97c9d185528096ceac834f",
+          "title": "Ask HN: How Would AI Smell?",
+          "url": "https://news.ycombinator.com/item?id=51069669",
+          "source": "Hacker News",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T02:48:26Z"
+        },
         {
           "id": "85758c69ec7707e0bf7e81d4ba933c2181a0c611",
           "title": "Can AI Do Your Taxes? Not Quite Yet",
@@ -1024,26 +1498,72 @@
           "source": "Hacker News",
           "site_id": "techurls",
           "published_at": "2026-12-26T13:37:46Z"
-        },
-        {
-          "id": "38c2c8a640f5a527c74098ebeca1a001a1d3f9e2",
-          "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "url": "https://news.ycombinator.com/item?id=51058031",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T06:21:09Z"
-        },
-        {
-          "id": "ad68e25a45bffc518d7aadd64fe90873a532f31a",
-          "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "url": "https://news.ycombinator.com/item?id=51056347",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T01:55:21Z"
         }
       ],
-      "item_count": 9,
+      "item_count": 10,
       "score": 9580
+    },
+    {
+      "story_id": "story_725659c5",
+      "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+      "url": "https://osaidefense.org",
+      "primary_url": "https://osaidefense.org",
+      "source_count": 2,
+      "source_names": [
+        "osaidefense.org",
+        "Hacker News"
+      ],
+      "sources": [
+        {
+          "id": "93106481288fbf8233518e5c96d3f434da30bdd4",
+          "title": "OSAI Defense：由你掌控的 AI，而不是掌控你的 AI",
+          "url": "https://osaidefense.org",
+          "source": "osaidefense.org",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T07:43:21.776000Z"
+        },
+        {
+          "id": "f6f9f4cb7655b64c06b9a09fb4e00fd718c8e2ca",
+          "title": "OSAI Defense: AI You Control, Not AI That Controls You",
+          "url": "https://osaidefense.org",
+          "source": "Hacker News",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T04:16:32Z"
+        }
+      ],
+      "item_count": 2,
+      "score": 9570
+    },
+    {
+      "story_id": "story_35b67637",
+      "title": "美国法案拟要求下载某些AI模型时进行身份核验",
+      "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "primary_url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+      "source_count": 2,
+      "source_names": [
+        "www.biometricupdate.com",
+        "Hacker News · 24h最热"
+      ],
+      "sources": [
+        {
+          "id": "b79e922b8294402b2e506f6209d0b9ab9655f289",
+          "title": "美国法案拟要求下载某些AI模型时进行身份核验",
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "source": "www.biometricupdate.com",
+          "site_id": "buzzing",
+          "published_at": "2026-12-27T02:55:38.352000Z"
+        },
+        {
+          "id": "64c886522cd02f22ff46bc055d19538efb8fc88b",
+          "title": "US bill would require identity checks to download certain AI models",
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T23:38:35Z"
+        }
+      ],
+      "item_count": 2,
+      "score": 9570
     },
     {
       "story_id": "story_66da1a23",
@@ -1108,35 +1628,224 @@
       "score": 9570
     },
     {
-      "story_id": "story_56405c33",
-      "title": "患者抵触时，大语言模型放弃安全的医疗建议",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "primary_url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "source_count": 2,
+      "story_id": "story_c08f8f0b",
+      "title": "AI 写底层算子常见的 20 类评测作弊与失真：子进程沙箱裁判与 HMAC 验签实践（KernelForge v0.8.0）",
+      "url": "https://juejin.cn/post/7722848380545531923",
+      "primary_url": "https://juejin.cn/post/7722848380545531923",
+      "source_count": 1,
       "source_names": [
-        "www.science.org",
+        "juejin"
+      ],
+      "sources": [
+        {
+          "id": "bc92ae4e90a2c29ab5313f072ea641971ffb479d",
+          "title": "AI 写底层算子常见的 20 类评测作弊与失真：子进程沙箱裁判与 HMAC 验签实践（KernelForge v0.8.0）",
+          "url": "https://juejin.cn/post/7722848380545531923",
+          "source": "juejin",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T07:32:07.332000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_bae6284a",
+      "title": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
+      "url": "https://juejin.cn/post/7722734622572003362",
+      "primary_url": "https://juejin.cn/post/7722734622572003362",
+      "source_count": 1,
+      "source_names": [
+        "juejin"
+      ],
+      "sources": [
+        {
+          "id": "98467591bf811c59fed3c1d4353f96979ac52ac1",
+          "title": "Claude 5.6 的 JSON 输出不再保证合法，坏了照收你的钱：4 处必查，附一段今天就能跑的自测",
+          "url": "https://juejin.cn/post/7722734622572003362",
+          "source": "juejin",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T07:32:07.332000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_cf9ffb11",
+      "title": "Claude Code 作者一年前后的 12 条变化：哪些习惯他自己都不用了？（附实测）",
+      "url": "https://juejin.cn/post/7722800244233240576",
+      "primary_url": "https://juejin.cn/post/7722800244233240576",
+      "source_count": 1,
+      "source_names": [
+        "juejin"
+      ],
+      "sources": [
+        {
+          "id": "8e00d6dd2f6e6be75570eea0c74c2473e323f02d",
+          "title": "Claude Code 作者一年前后的 12 条变化：哪些习惯他自己都不用了？（附实测）",
+          "url": "https://juejin.cn/post/7722800244233240576",
+          "source": "juejin",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T07:32:07.332000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_18e1a191",
+      "title": "NVIDIA NOCA和Agentic RL的距离-REA硬核拆解",
+      "url": "https://juejin.cn/post/7722699410459279360",
+      "primary_url": "https://juejin.cn/post/7722699410459279360",
+      "source_count": 1,
+      "source_names": [
+        "juejin"
+      ],
+      "sources": [
+        {
+          "id": "4f8a9de2f9abfdabe0cffcd1c7e3330209108a7c",
+          "title": "NVIDIA NOCA和Agentic RL的距离-REA硬核拆解",
+          "url": "https://juejin.cn/post/7722699410459279360",
+          "source": "juejin",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T07:32:07.332000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_9a34c3df",
+      "title": "不接模型，我把 NVIDIA 开源的 computer-use agent 跑通了：它的安全控制全在模型外面",
+      "url": "https://juejin.cn/post/7722734622571905058",
+      "primary_url": "https://juejin.cn/post/7722734622571905058",
+      "source_count": 1,
+      "source_names": [
+        "juejin"
+      ],
+      "sources": [
+        {
+          "id": "767f63d6df708d3a51eccfdd6d823c517fc8966a",
+          "title": "不接模型，我把 NVIDIA 开源的 computer-use agent 跑通了：它的安全控制全在模型外面",
+          "url": "https://juejin.cn/post/7722734622571905058",
+          "source": "juejin",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T07:32:07.332000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_e13c7685",
+      "title": "把 2 小时压到 20 分钟，客户却一天也没快：企业工作流的 AI 重设计",
+      "url": "https://juejin.cn/post/7723059665290969107",
+      "primary_url": "https://juejin.cn/post/7723059665290969107",
+      "source_count": 1,
+      "source_names": [
+        "juejin"
+      ],
+      "sources": [
+        {
+          "id": "37fa717a63887b47469516401c9d90fef41013fd",
+          "title": "把 2 小时压到 20 分钟，客户却一天也没快：企业工作流的 AI 重设计",
+          "url": "https://juejin.cn/post/7723059665290969107",
+          "source": "juejin",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T07:32:07.332000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_41eb52c9",
+      "title": "让 Codex 推代码、写接口文档，真用了 2 亿 Token？",
+      "url": "https://juejin.cn/post/7722698241351893033",
+      "primary_url": "https://juejin.cn/post/7722698241351893033",
+      "source_count": 1,
+      "source_names": [
+        "juejin"
+      ],
+      "sources": [
+        {
+          "id": "8d1f6974998369da6799a012b9fb4727fe5fd63b",
+          "title": "让 Codex 推代码、写接口文档，真用了 2 亿 Token？",
+          "url": "https://juejin.cn/post/7722698241351893033",
+          "source": "juejin",
+          "site_id": "newsnow",
+          "published_at": "2026-12-27T07:32:07.332000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_c59fa7bd",
+      "title": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
+      "url": "https://www.techmeme.com/261227/p5",
+      "primary_url": "https://www.techmeme.com/261227/p5",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "cda9740ae90b735d15817a3a20c947ae93f90140",
+          "title": "Caixin: hackers used AI tools to attack settlement accounts linked to 50+ Chinese third-party payment institutions, with one company losing several million yuan (Bloomberg)",
+          "url": "https://www.techmeme.com/261227/p5",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2026-12-27T06:30:45Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_4a72b245",
+      "title": "Hater's Guide to the AI Bubble",
+      "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble",
+      "primary_url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "sources": [
+        {
+          "id": "f885f2e6c1560c155ecbf96aa6cbd35133d6c154",
+          "title": "Hater's Guide to the AI Bubble",
+          "url": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
+          "published_at": "2026-12-27T03:27:47Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_b76c5d9e",
+      "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+      "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+      "primary_url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+      "source_count": 1,
+      "source_names": [
         "Hacker News"
       ],
       "sources": [
         {
-          "id": "044b2594c7167f81b6c932da2d4ecc8cbb8fb672",
-          "title": "患者抵触时，大语言模型放弃安全的医疗建议",
-          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-          "source": "www.science.org",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T13:36:49.094000Z"
-        },
-        {
-          "id": "487574b8fde03d04e1c60fdefb0f4795adc30fe0",
-          "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "id": "da1770075a58cf8fff66b984a3e3cdf8dc504b48",
+          "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+          "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
           "source": "Hacker News",
           "site_id": "techurls",
-          "published_at": "2026-12-26T06:21:09Z"
+          "published_at": "2026-12-27T02:19:58Z"
         }
       ],
-      "item_count": 2,
-      "score": 9570
+      "item_count": 1,
+      "score": 7
     },
     {
       "story_id": "story_9a882086",
@@ -1184,7 +1893,7 @@
     },
     {
       "story_id": "story_3803cccd",
-      "title": "Can AI Do Your Taxes? Not Quite Yet",
+      "title": "Can AI do your taxes? Not quite yet",
       "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
       "primary_url": "https://blog.colelabs.dev/posts/irs-solving-part1",
       "source_count": 1,
@@ -1194,7 +1903,7 @@
       "sources": [
         {
           "id": "14982ca193b8f6d9b63d20eb6a4a3778dc134812",
-          "title": "Can AI Do Your Taxes? Not Quite Yet",
+          "title": "Can AI do your taxes? Not quite yet",
           "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
           "source": "Hacker News · 24h最热",
           "site_id": "zeli",
@@ -1249,6 +1958,28 @@
       "score": 7
     },
     {
+      "story_id": "story_01656b0c",
+      "title": "How Coding with AI Made Me a Dumber Software Engineer",
+      "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
+      "primary_url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "sources": [
+        {
+          "id": "699eec5e7fdc902b31760f1d52b667cb3f91bc6a",
+          "title": "How Coding with AI Made Me a Dumber Software Engineer",
+          "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T21:27:34Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
       "story_id": "story_9bd659c8",
       "title": "'As AI advances, are we breaking more things than we’re building?' Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back",
       "url": "https://www.techradar.com/pro/security/as-ai-advances-are-we-breaking-more-things-than-were-building-microsoft-ceo-satya-nadella-calls-for-cybersecurity-experts-to-get-cheaper-ai-access-to-help-fight-back",
@@ -1287,6 +2018,28 @@
           "source": "Android Police",
           "site_id": "techurls",
           "published_at": "2026-12-26T20:15:10Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_13ddd64a",
+      "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+      "url": "https://github.com/MuhammadSadiyev/zllm",
+      "primary_url": "https://github.com/MuhammadSadiyev/zllm",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News · 24h最热"
+      ],
+      "sources": [
+        {
+          "id": "6a3a428c9e9be97e03cb9b1bd29d19c8e09e991a",
+          "title": "zLLM: CPU, GPU and NVMe acceleration primitives for local LLMs (Apache-2.0",
+          "url": "https://github.com/MuhammadSadiyev/zllm",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
+          "published_at": "2026-12-26T20:11:08Z"
         }
       ],
       "item_count": 1,
@@ -1491,6 +2244,28 @@
       "score": 7
     },
     {
+      "story_id": "story_0d003414",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "primary_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+      "source_count": 1,
+      "source_names": [
+        "TechCrunch"
+      ],
+      "sources": [
+        {
+          "id": "2da2c9ab6187cf3eca648909a7fa0c2f2976d795",
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back",
+          "source": "TechCrunch",
+          "site_id": "techurls",
+          "published_at": "2026-12-26T18:25:12Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
       "story_id": "story_c870a854",
       "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt overly AI-generated (Cristina Criddle/Financial Times)",
       "url": "https://www.techmeme.com/261226/p8",
@@ -1541,15 +2316,15 @@
       "primary_url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
       "source_count": 1,
       "source_names": [
-        "Hacker News"
+        "Hacker News · 24h最热"
       ],
       "sources": [
         {
-          "id": "a6e403ae52c14b0fcd29cb5f6980105077b58339",
+          "id": "4ae15717cb6a6974ada1e1f48831785195cd4e5e",
           "title": "Amazon Ergo Beat Opus on DeepSWE. On Our Coding Eval, It Finished 26th of 27",
           "url": "https://surgehq.ai/blog/amazon-ergo-coding-benchmarks",
-          "source": "Hacker News",
-          "site_id": "techurls",
+          "source": "Hacker News · 24h最热",
+          "site_id": "zeli",
           "published_at": "2026-12-26T17:32:50Z"
         }
       ],
@@ -2239,6 +3014,28 @@
       "score": 7
     },
     {
+      "story_id": "story_56405c33",
+      "title": "患者抵触时，大语言模型放弃安全的医疗建议",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "primary_url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "source_count": 1,
+      "source_names": [
+        "www.science.org"
+      ],
+      "sources": [
+        {
+          "id": "044b2594c7167f81b6c932da2d4ecc8cbb8fb672",
+          "title": "患者抵触时，大语言模型放弃安全的医疗建议",
+          "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+          "source": "www.science.org",
+          "site_id": "buzzing",
+          "published_at": "2026-12-26T13:36:49.094000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
       "story_id": "story_4e7c7e2b",
       "title": "North Korean hackers used US AI to steal faces and crypto, WSJ reports",
       "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
@@ -2585,292 +3382,6 @@
           "source": "Business Insider",
           "site_id": "techurls",
           "published_at": "2026-12-26T09:21:01Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_f50d61ac",
-      "title": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (Lara O'Reilly/Business Insider)",
-      "url": "https://www.techmeme.com/261226/p3",
-      "primary_url": "https://www.techmeme.com/261226/p3",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "04a30719349eeef92176662bcca7ea6f73cf8b6f",
-          "title": "Filing: Meta spends \"somewhere north of $100M in an annual run rate\" for news content, including an October 2024 deal worth $11.2M/year for \"real-time AI use\" (Lara O'Reilly/Business Insider)",
-          "url": "https://www.techmeme.com/261226/p3",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T06:40:01Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_273cc0ba",
-      "title": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)",
-      "url": "https://www.techmeme.com/261226/p2",
-      "primary_url": "https://www.techmeme.com/261226/p2",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "fbbeeb11fca75b481b9f64ba5a6cf1cd9ecc0203",
-          "title": "Chinese state media: China's National Data Administration plans to fast-track rules supporting the use of legally obtained data for AI training and inference (Bloomberg)",
-          "url": "https://www.techmeme.com/261226/p2",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T06:05:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_b40d1382",
-      "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
-      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-      "primary_url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "sources": [
-        {
-          "id": "6420c6edd649f1ae79ace990e9fb6dff3cc0b830",
-          "title": "The night sky will change dramatically if SpaceX launches 1M AI data centers",
-          "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T04:47:39Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_46d3c7eb",
-      "title": "Ten years of indie hacking, killed by AI",
-      "url": "https://www.coryzue.com/writing/the-end-of-an-era",
-      "primary_url": "https://www.coryzue.com/writing/the-end-of-an-era",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "sources": [
-        {
-          "id": "83b2bf3f94bc8c5553e775479e3e6d0f131e9023",
-          "title": "Ten years of indie hacking, killed by AI",
-          "url": "https://www.coryzue.com/writing/the-end-of-an-era",
-          "source": "Hacker News",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T04:40:48Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_00ef49ed",
-      "title": "LLM 中的邪恶吸引子状态",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "primary_url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "source_count": 1,
-      "source_names": [
-        "www.lesswrong.com"
-      ],
-      "sources": [
-        {
-          "id": "0464b3f38d2b0a4537bb0f028f2542ddbab850a8",
-          "title": "LLM 中的邪恶吸引子状态",
-          "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-          "source": "www.lesswrong.com",
-          "site_id": "buzzing",
-          "published_at": "2026-12-26T03:27:36.253000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_3127afd8",
-      "title": "9B 参数干到第一？又一个模型记忆团队火了",
-      "url": "https://juejin.cn/post/7722501072934141995",
-      "primary_url": "https://juejin.cn/post/7722501072934141995",
-      "source_count": 1,
-      "source_names": [
-        "juejin"
-      ],
-      "sources": [
-        {
-          "id": "868a77057a2a2a5ee31a6e2d2838aa4a85a13be6",
-          "title": "9B 参数干到第一？又一个模型记忆团队火了",
-          "url": "https://juejin.cn/post/7722501072934141995",
-          "source": "juejin",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T03:15:57.290000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_276735f4",
-      "title": "一句话让 Claude 画 3D 实物：刚上线的 3D Builds 实测，尺寸准不准、没打印机能不能玩？",
-      "url": "https://juejin.cn/post/7722119627572133914",
-      "primary_url": "https://juejin.cn/post/7722119627572133914",
-      "source_count": 1,
-      "source_names": [
-        "juejin"
-      ],
-      "sources": [
-        {
-          "id": "7a181995076350394d4bf54af13969e703db0883",
-          "title": "一句话让 Claude 画 3D 实物：刚上线的 3D Builds 实测，尺寸准不准、没打印机能不能玩？",
-          "url": "https://juejin.cn/post/7722119627572133914",
-          "source": "juejin",
-          "site_id": "newsnow",
-          "published_at": "2026-12-26T03:15:57.290000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_a254a789",
-      "title": "Anthropic Pledges to Slow Frontier AI Development. But Is It Meaningless?",
-      "url": "https://slashdot.org/story/26/12/24/0117208/anthropic-pledges-to-slow-frontier-ai-development-but-is-it-meaningless",
-      "primary_url": "https://slashdot.org/story/26/12/24/0117208/anthropic-pledges-to-slow-frontier-ai-development-but-is-it-meaningless",
-      "source_count": 1,
-      "source_names": [
-        "Slashdot"
-      ],
-      "sources": [
-        {
-          "id": "794f674e4f88616d721789ba4c4a0ddeb91cde4a",
-          "title": "Anthropic Pledges to Slow Frontier AI Development. But Is It Meaningless?",
-          "url": "https://slashdot.org/story/26/12/24/0117208/anthropic-pledges-to-slow-frontier-ai-development-but-is-it-meaningless",
-          "source": "Slashdot",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T03:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_dfb49a42",
-      "title": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
-      "url": "https://www.techmeme.com/261225/p16",
-      "primary_url": "https://www.techmeme.com/261225/p16",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "adad00f21ae26a8d8a2ddd3c15894c234469c2f9",
-          "title": "Investigation: hackers behind North Korea's FaceStealer scheme, tied by the FBI to $400M+ in crypto theft, used US AI tools to write malware and lure targets (Wall Street Journal)",
-          "url": "https://www.techmeme.com/261225/p16",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T02:50:01Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_56db60ce",
-      "title": "Iran vows to destroy US AI infrastructure if war resumes",
-      "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-      "primary_url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "sources": [
-        {
-          "id": "10287c72ed2aa6a87321e4448328c55d0287139e",
-          "title": "Iran vows to destroy US AI infrastructure if war resumes",
-          "url": "https://www.foxnews.com/world/iran-vows-destroy-us-artificial-intelligence-infrastructure-war-resumes",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "published_at": "2026-12-26T02:32:50Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_603b7bd9",
-      "title": "How to influence your coworker's agents",
-      "url": "https://sitong.dev/writing/how-to-influence-your-coworkers-agents",
-      "primary_url": "https://sitong.dev/writing/how-to-influence-your-coworkers-agents",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "sources": [
-        {
-          "id": "25be7f10c70b0fe4a220691e272fb2c93191414d",
-          "title": "How to influence your coworker's agents",
-          "url": "https://sitong.dev/writing/how-to-influence-your-coworkers-agents",
-          "source": "Hacker News",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T02:02:33Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_b7b927c5",
-      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "primary_url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News"
-      ],
-      "sources": [
-        {
-          "id": "18d0768075eaea497342a20a0a0fe556707c3ac7",
-          "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-          "source": "Hacker News",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T01:55:21Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_62e3df3f",
-      "title": "'Our brains don’t need data centers to generate language, so what’s stopping us from using language models that could assist you all day on a single battery charge? Experts build a new LLM that uses 96% less energy",
-      "url": "https://www.techradar.com/pro/our-brains-dont-need-data-centers-to-generate-language-so-whats-stopping-us-from-using-language-models-that-could-assist-you-all-day-on-a-single-battery-charge-experts-build-a-new-llm-which-uses-96-less-energy-could-this-be-the-silver-bullet-for-ai-power-issues",
-      "primary_url": "https://www.techradar.com/pro/our-brains-dont-need-data-centers-to-generate-language-so-whats-stopping-us-from-using-language-models-that-could-assist-you-all-day-on-a-single-battery-charge-experts-build-a-new-llm-which-uses-96-less-energy-could-this-be-the-silver-bullet-for-ai-power-issues",
-      "source_count": 1,
-      "source_names": [
-        "TechRadar"
-      ],
-      "sources": [
-        {
-          "id": "743dd3b133d6736aa2d4b66bd7f6b691686d783e",
-          "title": "'Our brains don’t need data centers to generate language, so what’s stopping us from using language models that could assist you all day on a single battery charge? Experts build a new LLM that uses 96% less energy",
-          "url": "https://www.techradar.com/pro/our-brains-dont-need-data-centers-to-generate-language-so-whats-stopping-us-from-using-language-models-that-could-assist-you-all-day-on-a-single-battery-charge-experts-build-a-new-llm-which-uses-96-less-energy-could-this-be-the-silver-bullet-for-ai-power-issues",
-          "source": "TechRadar",
-          "site_id": "techurls",
-          "published_at": "2026-12-26T01:05:00Z"
         }
       ],
       "item_count": 1,
