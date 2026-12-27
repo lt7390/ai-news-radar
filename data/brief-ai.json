@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T21:07:32.950191Z",
+  "generated_at": "2026-12-27T01:05:14.821874Z",
   "category": "ai",
-  "total": 157,
+  "total": 150,
   "items": [
     {
       "title": "Issue 127 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly Latest Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 12-25 Read full newsletter",
@@ -14,16 +14,6 @@
       "ts": null
     },
     {
-      "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
-      "title_zh": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
-      "url": "https://www.ithome.com/1/047/774.htm",
-      "source": "IT之家·人工智能",
-      "_site": "AI HOT",
-      "tier": 1,
-      "ai": true,
-      "ts": "2026-12-25T23:40:43.530000Z"
-    },
-    {
       "title": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧",
       "title_zh": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧",
       "url": "https://x.com/addyosmani/status/2136723307953262903",
@@ -32,36 +22,6 @@
       "tier": 1,
       "ai": true,
       "ts": "2026-12-26T07:18:29Z"
-    },
-    {
-      "title": "I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel: 1. Connect your phone via cable to your laptop 2. Make sure it's unlocked 3. Paste the prompt below: https://t.co/DsGxTrtiVt",
-      "title_zh": "I figured out how to get ChatGPT (or another other LLM) to clean up my iPhone photo reel: 1. Connect your phone via cable to your laptop 2. Make sure it's unlocked 3. Paste the prompt below: https://t.co/DsGxTrtiVt",
-      "url": "https://x.com/petergyang/status/2136588060007833946",
-      "source": "Follow Builders · X · Peter Yang",
-      "_site": "Follow Builders",
-      "tier": 2,
-      "ai": true,
-      "ts": "2026-12-25T22:21:04Z"
-    },
-    {
-      "title": "This is such an amazing attitude towards the Math progress via AI. I hope all the leading scientists feel this way. https://t.co/gSs41TTaFA",
-      "title_zh": "This is such an amazing attitude towards the Math progress via AI. I hope all the leading scientists feel this way. https://t.co/gSs41TTaFA",
-      "url": "https://x.com/adityaag/status/2136624967940997292",
-      "source": "Follow Builders · X · Aditya Agarwal",
-      "_site": "Follow Builders",
-      "tier": 2,
-      "ai": true,
-      "ts": "2026-12-26T00:47:43Z"
-    },
-    {
-      "title": "Here are all 35 tips from my free Claude Code video course. My biggest realization is that verifying the work and clearly defining what done looks like are the most important steps. They'll save you from endless promp...",
-      "title_zh": "Here are all 35 tips from my free Claude Code video course. My biggest realization is that verifying the work and clearly defining what done looks like are the most important steps. They'll save you from endless promp...",
-      "url": "https://x.com/petergyang/status/2136628100087882236",
-      "source": "Follow Builders · X · Peter Yang",
-      "_site": "Follow Builders",
-      "tier": 2,
-      "ai": true,
-      "ts": "2026-12-26T01:00:10Z"
     },
     {
       "title": "My New Year's resolution is to keep iterating and improving on a handful of projects vs. spin up 50+ one-off projects that have a short shelf-life. I think anyone who's agent pilled should do this.",
@@ -122,56 +82,6 @@
       "tier": 2,
       "ai": false,
       "ts": "2026-12-26T21:06:48.553697Z"
-    },
-    {
-      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-      "title_zh": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-25T22:13:39Z"
-    },
-    {
-      "title": "Faith leaders warn AI personhood would harm society",
-      "title_zh": "Faith leaders warn AI personhood would harm society",
-      "url": "https://www.npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence",
-      "source": "NPR Top News",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-25T22:23:20Z"
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "title_zh": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
-      "source": "TechCrunch",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-25T23:25:29Z"
-    },
-    {
-      "title": "AI Disaster Deadlines",
-      "title_zh": "AI Disaster Deadlines",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ai-disaster-deadlines?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2026-12-25T23:31:32Z"
-    },
-    {
-      "title": "Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai - AP News",
-      "title_zh": "Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai - AP News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkxjUmF5YzZPVkI5clVaLW1VcnlFa2Vmb0ZGLXZjbGdRelpFb3BBajNnQ1hpcE5WRzQ3UklLT2ZBbWdNazJ5cU1tN1piaXRyM2hhRmZzeThJazJiV3pkVzRkSEV2c05VVFhQSk40WlZRaEVQZFdpTGFfQTV4dGxOMnhta293SDl6S3UzUEdVcGpFUEtFeUlzOTRZUnQ?oc=5",
-      "source": "AP World News",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": false,
-      "ts": "2026-12-25T23:59:00Z"
     },
     {
       "title": "A股三大指数“集体低开”，资本市场正面临AI考验",
@@ -504,144 +414,44 @@
       "ts": "2026-12-26T19:04:00Z"
     },
     {
-      "title": "教皇利奥在圣诞节致辞中呼吁世界在战争和人工智能崛起之际，为维护人的尊严“醒来” - CBS News",
-      "title_zh": "教皇利奥在圣诞节致辞中呼吁世界在战争和人工智能崛起之际，为维护人的尊严“醒来” - CBS News",
-      "url": "https://www.cbsnews.com/news/pope-leo-christmas-day-message-wars-ai",
-      "source": "www.cbsnews.com",
-      "_site": "Buzzing",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-25T21:51:32.669000Z"
-    },
-    {
-      "title": "Jev 1.16",
-      "title_zh": "Jev 1.16",
-      "url": "https://typesafe.ai/blog/jev-1-16",
-      "source": "typesafe.ai",
-      "_site": "Buzzing",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-25T22:07:29.544000Z"
-    },
-    {
-      "title": "几十个 MCP 工具把上下文吃掉一大截,我写了个工具路由器只留 6 个,召回 96%",
-      "title_zh": "几十个 MCP 工具把上下文吃掉一大截,我写了个工具路由器只留 6 个,召回 96%",
-      "url": "https://juejin.cn/post/7722767952168484900",
-      "source": "juejin",
-      "_site": "NewsNow",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-25T22:22:39.930000Z"
-    },
-    {
-      "title": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
-      "title_zh": "Anthropic 员工证实 Opus 5.6 对规则和护栏的偏执",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "source": "twitter.com",
-      "_site": "Buzzing",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-25T23:11:31.960000Z"
-    },
-    {
-      "title": "Evil Attractor States in LLMs",
-      "title_zh": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-25T23:17:07Z"
-    },
-    {
-      "title": "Evil Attractor States in LLMs",
-      "title_zh": "Evil Attractor States in LLMs",
-      "url": "https://news.ycombinator.com/item?id=51054983",
-      "source": "hackernews",
-      "_site": "NewsNow",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-25T23:17:07Z"
-    },
-    {
-      "title": "Evil Attractor States in LLMs",
-      "title_zh": "Evil Attractor States in LLMs",
-      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-      "source": "Hacker News",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2026-12-25T23:17:07Z"
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "title_zh": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "title_zh": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
       "source": "TechCrunch",
-      "_site": "TechURLs",
-      "tier": 5,
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-25T23:25:29Z"
+      "ts": "2026-12-26T21:30:32Z"
     },
     {
-      "title": "German voice actors who fear being dubbed out of existence by AI",
-      "title_zh": "German voice actors who fear being dubbed out of existence by AI",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "2026年度AI相关思想事件盘点：技术繁荣，文化沉沦？",
+      "title_zh": "2026年度AI相关思想事件盘点：技术繁荣，文化沉沦？",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34730185",
+      "source": "澎湃新闻",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-26T00:15:05Z"
+      "ts": "2026-12-27T00:12:41Z"
     },
     {
-      "title": "Anthropic's New AI Research Data Looks Remarkably to OpenAI and Google's",
-      "title_zh": "Anthropic's New AI Research Data Looks Remarkably to OpenAI and Google's",
-      "url": "https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks",
-      "source": "HN Algolia · AI 24h",
-      "_site": "Hacker News",
-      "tier": 5,
+      "title": "“AI美元”，强势崛起",
+      "title_zh": "“AI美元”，强势崛起",
+      "url": "https://www.huxiu.com/article/4917307.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-26T00:24:43Z"
+      "ts": "2026-12-27T00:25:05Z"
     },
     {
-      "title": "Bash is the only tool a coding agent needs",
-      "title_zh": "Bash is the only tool a coding agent needs",
-      "url": "https://ytimesy.com/blog/bash-only",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
-      "ai": false,
-      "ts": "2026-12-26T00:25:10Z"
-    },
-    {
-      "title": "Bash is the only tool a coding agent needs",
-      "title_zh": "Bash is the only tool a coding agent needs",
-      "url": "https://ytimesy.com/blog/bash-only",
-      "source": "Hacker News",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": false,
-      "ts": "2026-12-26T00:25:10Z"
-    },
-    {
-      "title": "Bash is the only tool a coding agent needs",
-      "title_zh": "Bash is the only tool a coding agent needs",
-      "url": "https://news.ycombinator.com/item?id=51055600",
-      "source": "hackernews",
-      "_site": "NewsNow",
-      "tier": 5,
-      "ai": false,
-      "ts": "2026-12-26T00:25:10Z"
-    },
-    {
-      "title": "Dreame's Aussie Boxing Day sale has landed — nab up to 76% off robot vacuums, steam cleaners, purifiers, hairdryers and so much more",
-      "title_zh": "Dreame's Aussie Boxing Day sale has landed — nab up to 76% off robot vacuums, steam cleaners, purifiers, hairdryers and so much more",
-      "url": "https://www.techradar.com/seasonal-sales/dreame-boxing-day-au",
-      "source": "TechRadar",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "Edge AI Daily 早报（12月27日）",
+      "title_zh": "Edge AI Daily 早报（12月27日）",
+      "url": "https://www.tmtpost.com/8254233.html",
+      "source": "钛媒体 TMTPost",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2026-12-26T00:42:37Z"
+      "ts": "2026-12-27T00:47:40Z"
     },
     {
       "title": "'Our brains don’t need data centers to generate language, so what’s stopping us from using language models that could assist you all day on a single battery charge? Experts build a new LLM that uses 96% less energy",
@@ -786,9 +596,9 @@
     {
       "title": "Abandonment of safe medical advice by LLMs under patient resistance",
       "title_zh": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "source": "Hacker News",
-      "_site": "TechURLs",
+      "url": "https://news.ycombinator.com/item?id=51058031",
+      "source": "hackernews",
+      "_site": "NewsNow",
       "tier": 5,
       "ai": true,
       "ts": "2026-12-26T06:21:09Z"
@@ -796,9 +606,9 @@
     {
       "title": "Abandonment of safe medical advice by LLMs under patient resistance",
       "title_zh": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "url": "https://news.ycombinator.com/item?id=51058031",
-      "source": "hackernews",
-      "_site": "NewsNow",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "source": "Hacker News",
+      "_site": "TechURLs",
       "tier": 5,
       "ai": true,
       "ts": "2026-12-26T06:21:09Z"
@@ -1007,8 +817,8 @@
       "title": "German voice actors who fear being dubbed out of existence by AI",
       "title_zh": "German voice actors who fear being dubbed out of existence by AI",
       "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-      "source": "Hacker News",
-      "_site": "TechURLs",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
       "tier": 5,
       "ai": true,
       "ts": "2026-12-26T13:48:56Z"
@@ -1017,8 +827,8 @@
       "title": "German voice actors who fear being dubbed out of existence by AI",
       "title_zh": "German voice actors who fear being dubbed out of existence by AI",
       "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
+      "source": "Hacker News",
+      "_site": "TechURLs",
       "tier": 5,
       "ai": true,
       "ts": "2026-12-26T13:48:56Z"
@@ -1314,9 +1124,9 @@
       "ts": "2026-12-26T16:35:50.071000Z"
     },
     {
-      "title": "技术总结|十分钟了解 Agent 驱动软件工程的20种模式",
-      "title_zh": "技术总结|十分钟了解 Agent 驱动软件工程的20种模式",
-      "url": "https://juejin.cn/post/7723090322436374578",
+      "title": "一个外包程序员的 AI 自救实战",
+      "title_zh": "一个外包程序员的 AI 自救实战",
+      "url": "https://juejin.cn/post/7722800244233355264",
       "source": "juejin",
       "_site": "NewsNow",
       "tier": 5,
@@ -1324,9 +1134,9 @@
       "ts": "2026-12-26T16:35:50.071000Z"
     },
     {
-      "title": "一个外包程序员的 AI 自救实战",
-      "title_zh": "一个外包程序员的 AI 自救实战",
-      "url": "https://juejin.cn/post/7722800244233355264",
+      "title": "技术总结|十分钟了解 Agent 驱动软件工程的20种模式",
+      "title_zh": "技术总结|十分钟了解 Agent 驱动软件工程的20种模式",
+      "url": "https://juejin.cn/post/7723090322436374578",
       "source": "juejin",
       "_site": "NewsNow",
       "tier": 5,
@@ -1572,6 +1382,126 @@
       "tier": 5,
       "ai": true,
       "ts": "2026-12-26T20:47:43.093000Z"
+    },
+    {
+      "title": "'As AI advances, are we breaking more things than we’re building?' Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back",
+      "title_zh": "'As AI advances, are we breaking more things than we’re building?' Microsoft CEO Satya Nadella calls for cybersecurity experts to get cheaper AI access to help fight back",
+      "url": "https://www.techradar.com/pro/security/as-ai-advances-are-we-breaking-more-things-than-were-building-microsoft-ceo-satya-nadella-calls-for-cybersecurity-experts-to-get-cheaper-ai-access-to-help-fight-back",
+      "source": "TechRadar",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-26T21:05:00Z"
+    },
+    {
+      "title": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+      "title_zh": "Just 56 neurons drive buffer overflow detection in Qwen3-32B",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "source": "Hacker News",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": false,
+      "ts": "2026-12-26T21:18:28Z"
+    },
+    {
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "title_zh": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
+      "tier": 5,
+      "ai": false,
+      "ts": "2026-12-26T21:18:28Z"
+    },
+    {
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "title_zh": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "url": "https://news.ycombinator.com/item?id=51066798",
+      "source": "hackernews",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": false,
+      "ts": "2026-12-26T21:18:28Z"
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "title_zh": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "source": "TechCrunch",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-26T21:30:32Z"
+    },
+    {
+      "title": "I let Gemini recap my 2026 from my Google apps, and it knew more than I did",
+      "title_zh": "I let Gemini recap my 2026 from my Google apps, and it knew more than I did",
+      "url": "https://www.androidpolice.com/forget-spotify-wrapped-gemini-build-2026-recap",
+      "source": "Android Police",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-26T22:00:10Z"
+    },
+    {
+      "title": "Can AI Do Your Taxes? Not Quite Yet",
+      "title_zh": "Can AI Do Your Taxes? Not Quite Yet",
+      "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
+      "source": "Hacker News",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-26T22:49:13Z"
+    },
+    {
+      "title": "Can AI Do Your Taxes? Not Quite Yet",
+      "title_zh": "Can AI Do Your Taxes? Not Quite Yet",
+      "url": "https://blog.colelabs.dev/posts/irs-solving-part1",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-26T22:49:13Z"
+    },
+    {
+      "title": "Can AI Do Your Taxes? Not Quite Yet",
+      "title_zh": "Can AI Do Your Taxes? Not Quite Yet",
+      "url": "https://news.ycombinator.com/item?id=51067754",
+      "source": "hackernews",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-26T22:49:13Z"
+    },
+    {
+      "title": "Quote of the day by Elon Musk: \"We might have AI that is smarter than any human by the end of this year\"",
+      "title_zh": "Quote of the day by Elon Musk: \"We might have AI that is smarter than any human by the end of this year\"",
+      "url": "https://www.techradar.com/pro/quote-of-the-day-by-elon-musk-we-might-have-ai-that-is-smarter-than-any-human-by-the-end-of-this-year-a-faulty-prediction-about-so-called-superintelligence",
+      "source": "TechRadar",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-26T23:00:00Z"
+    },
+    {
+      "title": "Qwen3-32B 的缓冲区溢出检测已经干净了吗？",
+      "title_zh": "Qwen3-32B 的缓冲区溢出检测已经干净了吗？",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "source": "www.lesswrong.com",
+      "_site": "Buzzing",
+      "tier": 5,
+      "ai": false,
+      "ts": "2026-12-27T00:15:47.869000Z"
+    },
+    {
+      "title": "China Eliminates Thousands of Higher Education Majors to Focus on AI",
+      "title_zh": "China Eliminates Thousands of Higher Education Majors to Focus on AI",
+      "url": "https://news.slashdot.org/story/26/12/27/0018234/china-eliminates-thousands-of-higher-education-majors-to-focus-on-ai",
+      "source": "Slashdot",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2026-12-27T00:52:00Z"
     }
   ]
 }
