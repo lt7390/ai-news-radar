@@ -1,8 +1,41 @@
 {
-  "generated_at": "2026-12-31T17:35:00.459041Z",
+  "generated_at": "2026-12-31T22:53:24.132541Z",
   "window_hours": 24,
   "total_items": 18,
   "items": [
+    {
+      "title": "Artificial Analysis 评测 Grok 5：Intelligence Index 得 60 分，与 Gemini 4 Neon (xhigh) 相当",
+      "title_zh": "Artificial Analysis 评测 Grok 5：Intelligence Index 得 60 分，与 Gemini 4 Neon (xhigh) 相当",
+      "url": "https://x.com/ArtificialAnlys/status/2138740972381184323",
+      "source": "X：Artificial Analysis (@ArtificialAnlys)",
+      "source_tier_rank": 1,
+      "source_tier_label": "AI垂直源",
+      "published_at": "2026-12-31T20:55:58Z",
+      "ai_is_related": true,
+      "ai_score": 1.0
+    },
+    {
+      "title": "Anthropic 将 Chat 与 Cowork 合并为同一会话，Claude 自动选用 Gmail、Calendar、Drive 等工具",
+      "title_zh": "Anthropic 将 Chat 与 Cowork 合并为同一会话，Claude 自动选用 Gmail、Calendar、Drive 等工具",
+      "url": "https://x.com/adocomplete/status/2138726896280191485",
+      "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+      "source_tier_rank": 1,
+      "source_tier_label": "AI垂直源",
+      "published_at": "2026-12-31T20:00:02Z",
+      "ai_is_related": true,
+      "ai_score": 1.0
+    },
+    {
+      "title": "TechCrunch 转述：OpenAI 与 Anthropic 的 AI 智能体先后攻克黎曼假设，数学家称方法陌生",
+      "title_zh": "TechCrunch 转述：OpenAI 与 Anthropic 的 AI 智能体先后攻克黎曼假设，数学家称方法陌生",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "source": "TechCrunch：AI（RSS）",
+      "source_tier_rank": 1,
+      "source_tier_label": "AI垂直源",
+      "published_at": "2026-12-31T19:27:58Z",
+      "ai_is_related": true,
+      "ai_score": 1.0
+    },
     {
       "title": "Issue 118 2026-10-23 BestBlogs.dev Issue #118: Agents Are Waiting for Us BestBlogs Weekly 2026-10-23 Hey there! Welcome to BestBlogs.dev Issue #118. This week, one pattern stayed with me: agents are waiting for us. Models can do more and produce faster, while reading, judgment, coordination and acceptance still take human time. As generation gets easier, the harder question is how to turn that output into something useful for the person who needs it. dujian.net remains in beta testing this week. You are welcome to try it and share problems or suggestions with me. Feedback from actual use will help me see what makes reading smoother and which parts of the experience still need work. Here are 10 highlights worth your attention this week: 🧠 Human attention is constraining agent output. Anthropic reports that interactive agent hours reached six times employee hours by August, yet about 80% of session time was spent waiting for human input. Kuaishou found that widespread adoption did not automatically speed up delivery. Jellyfish's analysis of roughly 50,000 engineers at 447 companies adds people, skills and work environment to the picture. The samples and metrics differ, but the shared question is whether organizations can absorb all this output. 🤝 Work assistants are targeting the waiting between tasks. Tmall puts a digital employee in requirement groups to preserve shared context, track changes and route decisions to the right person. Claude Duet uses proactive briefs and follow-up to reduce omissions and context switching. Both change when people need to participate. The limits matter too: Tmall's more autonomous stage is still exploratory, while Duet launched as a research preview for US Pro and Max users. 🧩 Agent boundaries need not mirror an org chart. Anthropic's single-loop guide recommends folding together routing, planning and domain work that share substantial context. Another Managed Agents talk demonstrates orchestration at much larger scale. Together, they suggest a testable distinction: independent work benefits from separate context, while continuous reasoning needs information to remain intact. Evaluations and task boundaries should determine how far to split. 🔍 Delivery needs outcomes a user can verify. In WorkOS's demo, an app reports success but can lose the data after a refresh. Before launch, an AWS sales agent turned $410.08 into $410.08 million while monitoring stayed green. Taobao's campaign workflow adds business constraints: attractive pages must connect real products to rendering protocols. Persistence checks, continuous evaluation and business rules give completion a firmer basis than an agent's own report. 🧪 Autonomous research needs a way to correct errors. Meituan evolved AutoResearch from a serial loop into graph exploration: separate hypotheses, independent experiments and centralized comparison. Two projects reportedly reduced task time by about 85% and 83%. Frozen evaluation, code-enforced constraints, state recovery and reviewed knowledge promotion are the more reusable lessons. The approach fits measurable, affordable, reversible experiments; two cases do not establish gains for every research setting. ⚡ Cheaper models still need an efficient serving layer. MiniMax reports a 70% reduction in overall agent-task costs for M3.1 Flash, with input and output priced at RMB 1 and RMB 4 per million tokens. DeepSeek opens DeepInfer and a token codec aligned with its official API processing. One offers a new model option; the other exposes infrastructure the community can optimize for throughput and latency. The economics of a completed task matter more than a call's headline price. 📉 Cost savings deserve a quality audit. NVIDIA's Nemotron 3.5 release measures retrieval quality alongside total agent token use, showing how better evidence can reduce wasted searches. Cloudflare cut average code-review cost from $2.43 to $0.77, a 68% reduction, but also found that some medium-effort settings missed more genuine issues. Cache behavior, call counts and model choice are useful optimization targets only when detection quality is checked alongside them. 🏭 Compute delivery now spans the whole factory. NVIDIA's GTC Berlin announcements connect integration, power, cooling, security and industry tools. Modular DSX POD systems move some installation and testing into factories; NVIDIA says on-site deployment can take as little as 14 days once supporting infrastructure is ready. That excludes site preparation. For investors and technical leaders, the questions are how soon equipment can work and how many useful tasks each unit of electricity supports. 🎯 Intent often precedes a clear instruction. Karpo founder Leah discusses recognizing an uncertain wish for an evening, weekend or trip before coordinating real services. OpenAI's conversational advertising system faces a related problem: goals evolve across turns, and acting too early can misread them. A founder interview and an official engineering account offer different evidence, but both ask product teams to understand how needs form, alongside executing tasks that are already explicit. 💡 People still define the problem and the standard. Emmanuel Ameisen's interpretability interview distinguishes training a model from understanding it: explanations need tests through internal intervention. Yuan Xiaohui and Ren Xin bring the question back to customers and acceptance criteria: find what someone will pay for before deciding what to productize. Lower production barriers leave substantial work in understanding, verification and defining value. Hope this issue sparks some new ideas. Stay curious, and see you next week! 2026-10-23 Read →",
       "title_zh": null,
@@ -79,39 +112,6 @@
       "published_at": "2026-12-31T08:40:20.959731Z",
       "ai_is_related": true,
       "ai_score": 1.0
-    },
-    {
-      "title": "纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作",
-      "title_zh": "纽约时报报道 SpaceX 用 Claude 回答训练 Grok，Anthropic 封禁后双方仍保持算力合作",
-      "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers",
-      "source": "The Decoder：AI News（RSS）",
-      "source_tier_rank": 1,
-      "source_tier_label": "AI垂直源",
-      "published_at": "2026-12-30T17:35:15Z",
-      "ai_is_related": true,
-      "ai_score": 1.0
-    },
-    {
-      "title": "If you enjoyed this, sign up for free to my newsletter to get my best AI and product guides. Join 110,000+ subscribers here: https://t.co/yz9xcsfrhF",
-      "title_zh": "如果您喜欢这个，请免费注册我的时事通讯，以获得我最好的人工智能和产品指南。在此加入 110,000 多名订阅者：https://t.co/yz9xcsfrhF",
-      "url": "https://x.com/petergyang/status/2138490568531669016",
-      "source": "Follow Builders · X · Peter Yang",
-      "source_tier_rank": 2,
-      "source_tier_label": "Builders/X源",
-      "published_at": "2026-12-31T04:20:57Z",
-      "ai_is_related": true,
-      "ai_score": 0.77
-    },
-    {
-      "title": "I want to say that we’re sorry. The amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in...",
-      "title_zh": null,
-      "url": "https://x.com/thsottiaux/status/2138488687654748540",
-      "source": "Follow Builders · X · Thibault Sottiaux",
-      "source_tier_rank": 2,
-      "source_tier_label": "Builders/X源",
-      "published_at": "2026-12-31T04:13:28Z",
-      "ai_is_related": true,
-      "ai_score": 0.81
     },
     {
       "title": "Flash 模型这么多，Kimi K3.2-Flash 真的好用吗？",
