@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T02:17:59.333442Z",
+  "generated_at": "2027-01-02T08:46:08.948932Z",
   "window_hours": 24,
-  "total_items": 14,
+  "total_items": 17,
   "items": [
     {
       "title": "Issue 127 2026-12-25 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly 2026-12-25 Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 2026-12-25 Read →",
@@ -48,6 +48,61 @@
       "ai_score": 1.0
     },
     {
+      "title": "I'm so excited that gaming is forever transformed by Grok 5 and whatever models are coming out next. I've always lamented that studios are now mostly willing to either make AAA games and sequels that take years and ar...",
+      "title_zh": null,
+      "url": "https://x.com/petergyang/status/2139216297150099637",
+      "source": "Follow Builders · X · Peter Yang",
+      "source_tier_rank": 2,
+      "source_tier_label": "Builders/X源",
+      "published_at": "2027-01-02T04:24:44Z",
+      "ai_is_related": true,
+      "ai_score": 0.81
+    },
+    {
+      "title": "Just incoherent ramblings of a madman and then Grok 5 just one shots it lol https://t.co/BmhGqwxM7p https://t.co/x1lbULIt94",
+      "title_zh": null,
+      "url": "https://x.com/petergyang/status/2139175902529605655",
+      "source": "Follow Builders · X · Peter Yang",
+      "source_tier_rank": 2,
+      "source_tier_label": "Builders/X源",
+      "published_at": "2027-01-02T01:44:13Z",
+      "ai_is_related": true,
+      "ai_score": 0.81
+    },
+    {
+      "title": "It can be easy to underestimate the value of the applied AI layer because we all have fun going deep on every single technical update, playing with the latest models and harnesses, staying current on every prompting a...",
+      "title_zh": null,
+      "url": "https://x.com/levie/status/2139173126785396990",
+      "source": "Follow Builders · X · Aaron Levie",
+      "source_tier_rank": 2,
+      "source_tier_label": "Builders/X源",
+      "published_at": "2027-01-02T01:33:11Z",
+      "ai_is_related": true,
+      "ai_score": 0.81
+    },
+    {
+      "title": "I asked Grok 5 to make a video of how life started and how we got here. It wrote the story, wrote the rendering code, reflected, critiqued, refined. Then I asked it how it all ends. Where we go from here. This *all* c...",
+      "title_zh": null,
+      "url": "https://x.com/rauchg/status/2139136403187630309",
+      "source": "Follow Builders · X · Guillermo Rauch",
+      "source_tier_rank": 2,
+      "source_tier_label": "Builders/X源",
+      "published_at": "2027-01-01T23:07:16Z",
+      "ai_is_related": true,
+      "ai_score": 0.81
+    },
+    {
+      "title": "Grok 5 explains GPUs, brainrot version https://t.co/2iQgZf2NwZ https://t.co/fv98vnO1YQ",
+      "title_zh": null,
+      "url": "https://x.com/swyx/status/2139112765365293434",
+      "source": "Follow Builders · X · Swyx",
+      "source_tier_rank": 2,
+      "source_tier_label": "Builders/X源",
+      "published_at": "2027-01-01T21:33:20Z",
+      "ai_is_related": true,
+      "ai_score": 0.84
+    },
+    {
       "title": "2026年AI大事记：这一年，比你记忆中更疯狂",
       "title_zh": "2026年AI大事记：这一年，比你记忆中更疯狂",
       "url": "https://waytoagi.feishu.cn/wiki/RpBqw9ka9iYLa7kEtPecov87nXg",
@@ -59,81 +114,48 @@
       "ai_score": 0.65
     },
     {
-      "title": "从 LLM-as-a-Judge 到 Agent-as-a-Judge：Agent 任务的验收方法",
-      "title_zh": "从 LLM-as-a-Judge 到 Agent-as-a-Judge：Agent 任务的验收方法",
-      "url": "https://waytoagi.feishu.cn/wiki/MA4KwWwO4iwQKEkb91bcA0Apnjc",
-      "source": "社区更新 · 2026-12-31",
-      "source_tier_rank": 2,
-      "source_tier_label": "社区更新",
-      "published_at": "2027-01-01T10:45:18.044880Z",
-      "ai_is_related": true,
-      "ai_score": 0.65
-    },
-    {
-      "title": "混合专家模型（MoE）：完整 LLM 架构详解",
-      "title_zh": "混合专家模型（MoE）：完整 LLM 架构详解",
-      "url": "https://waytoagi.feishu.cn/wiki/AX1uwQ5j4iiulCkzGG5cMd57nYd",
-      "source": "社区更新 · 2026-12-31",
-      "source_tier_rank": 2,
-      "source_tier_label": "社区更新",
-      "published_at": "2027-01-01T10:45:18.044880Z",
-      "ai_is_related": true,
-      "ai_score": 0.65
-    },
-    {
-      "title": "Spending New Year's Eve using @t3dotcodes to get three AIs (Grok, Neon, Opus all on high) to independently review my mom's CT scans, debate, and then give me a recommendation. I made some cool 3D demos too but this is...",
+      "title": "Work is basically trending to giving the agents some ridiculously ambitious tasks and the ability to measure its own progress, then stepping away for the day to touch grass and then coming back to some mind blowing sh...",
       "title_zh": null,
-      "url": "https://x.com/petergyang/status/2138860397189124410",
+      "url": "https://x.com/petergyang/status/2139162280231395544",
       "source": "Follow Builders · X · Peter Yang",
       "source_tier_rank": 2,
       "source_tier_label": "Builders/X源",
-      "published_at": "2027-01-01T04:50:31Z",
-      "ai_is_related": true,
-      "ai_score": 0.81
-    },
-    {
-      "title": "Grok 5 \"explain how a car works\" oneshot output @mntruell @amanrsanger cooked https://t.co/wZ1K132aAv https://t.co/7pqQM6GgrQ",
-      "title_zh": null,
-      "url": "https://x.com/swyx/status/2138852796338524384",
-      "source": "Follow Builders · X · Swyx",
-      "source_tier_rank": 2,
-      "source_tier_label": "Builders/X源",
-      "published_at": "2027-01-01T04:20:19Z",
-      "ai_is_related": true,
-      "ai_score": 0.81
-    },
-    {
-      "title": "Took two weeks for the world to find the compute multiples Anthropic was trying to hide. Bullish. https://t.co/0XV5SxvbvM https://t.co/8osFtxFsQa",
-      "title_zh": null,
-      "url": "https://x.com/amasad/status/2138832658750939422",
-      "source": "Follow Builders · X · Amjad Masad",
-      "source_tier_rank": 2,
-      "source_tier_label": "Builders/X源",
-      "published_at": "2027-01-01T03:00:18Z",
-      "ai_is_related": true,
-      "ai_score": 0.81
-    },
-    {
-      "title": "If you want to use my default software factory, I use Capy + OpenClaw plus GStack, which you can just paste to your agent to say \"use garry's software factory\" https://t.co/VPvWDzV5c0",
-      "title_zh": null,
-      "url": "https://x.com/garrytan/status/2138825052661711159",
-      "source": "Follow Builders · X · Garry Tan",
-      "source_tier_rank": 2,
-      "source_tier_label": "Builders/X源",
-      "published_at": "2027-01-01T02:30:04Z",
+      "published_at": "2027-01-02T00:50:05Z",
       "ai_is_related": false,
       "ai_score": 0.57
     },
     {
-      "title": "I've cut gstack down significantly in the last month and use evals to make sure we only keep context that improves the model outcomes over bare no-skill runs https://t.co/IgqP1nYw7K",
-      "title_zh": null,
-      "url": "https://x.com/garrytan/status/2138824894683271242",
-      "source": "Follow Builders · X · Garry Tan",
+      "title": "2026 年底，Agent 让我们再也回不到从前了",
+      "title_zh": "2026 年底，Agent 让我们再也回不到从前了",
+      "url": "https://waytoagi.feishu.cn/wiki/WqT1wCAOOixLUGkJFmcctkYNn3g",
+      "source": "社区更新 · 2026-12-31",
       "source_tier_rank": 2,
-      "source_tier_label": "Builders/X源",
-      "published_at": "2027-01-01T02:29:26Z",
+      "source_tier_label": "社区更新",
+      "published_at": "2027-01-01T10:45:18.044880Z",
       "ai_is_related": false,
-      "ai_score": 0.33
+      "ai_score": 0.32
+    },
+    {
+      "title": "Personal Agent的长期记忆该如何设计？",
+      "title_zh": "Personal Agent的长期记忆该如何设计？",
+      "url": "https://waytoagi.feishu.cn/wiki/DRSywMODZiIGQckRhulcn7WCnBg",
+      "source": "社区更新 · 2026-12-31",
+      "source_tier_rank": 2,
+      "source_tier_label": "社区更新",
+      "published_at": "2027-01-01T10:45:18.044880Z",
+      "ai_is_related": false,
+      "ai_score": 0.32
+    },
+    {
+      "title": "用了几天 Alma，我发现个人 Agent 的记忆还能这么做",
+      "title_zh": "用了几天 Alma，我发现个人 Agent 的记忆还能这么做",
+      "url": "https://juejin.cn/post/7725400936487354403",
+      "source": "juejin",
+      "source_tier_rank": 5,
+      "source_tier_label": "热议参考",
+      "published_at": "2027-01-02T08:45:57.122000Z",
+      "ai_is_related": false,
+      "ai_score": 0.32
     },
     {
       "title": "离线语音识别库 TinyASR 上手实测：30MB 模型本地转写 75 种语言，浏览器就能跑",
@@ -154,6 +176,17 @@
       "source_tier_rank": 5,
       "source_tier_label": "热议参考",
       "published_at": "2027-01-01T13:45:32.610000Z",
+      "ai_is_related": false,
+      "ai_score": 0.32
+    },
+    {
+      "title": "Agents Don't Hallucinate",
+      "title_zh": null,
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+      "source": "Hacker News · 24h最热",
+      "source_tier_rank": 5,
+      "source_tier_label": "热议参考",
+      "published_at": "2027-01-01T13:40:26Z",
       "ai_is_related": false,
       "ai_score": 0.32
     }

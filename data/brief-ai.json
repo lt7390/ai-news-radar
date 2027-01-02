@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-02T02:17:59.420073Z",
+  "generated_at": "2027-01-02T08:46:09.034559Z",
   "category": "ai",
-  "total": 185,
+  "total": 177,
   "items": [
     {
       "title": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! Yesterday Read full newsletter",
@@ -42,46 +42,6 @@
       "tier": 1,
       "ai": true,
       "ts": "2027-01-01T13:23:51Z"
-    },
-    {
-      "title": "If you want to use my default software factory, I use Capy + OpenClaw plus GStack, which you can just paste to your agent to say \"use garry's software factory\" https://t.co/VPvWDzV5c0",
-      "title_zh": "If you want to use my default software factory, I use Capy + OpenClaw plus GStack, which you can just paste to your agent to say \"use garry's software factory\" https://t.co/VPvWDzV5c0",
-      "url": "https://x.com/garrytan/status/2138825052661711159",
-      "source": "Follow Builders · X · Garry Tan",
-      "_site": "Follow Builders",
-      "tier": 2,
-      "ai": false,
-      "ts": "2027-01-01T02:30:04Z"
-    },
-    {
-      "title": "Took two weeks for the world to find the compute multiples Anthropic was trying to hide. Bullish. https://t.co/0XV5SxvbvM https://t.co/8osFtxFsQa",
-      "title_zh": "Took two weeks for the world to find the compute multiples Anthropic was trying to hide. Bullish. https://t.co/0XV5SxvbvM https://t.co/8osFtxFsQa",
-      "url": "https://x.com/amasad/status/2138832658750939422",
-      "source": "Follow Builders · X · Amjad Masad",
-      "_site": "Follow Builders",
-      "tier": 2,
-      "ai": true,
-      "ts": "2027-01-01T03:00:18Z"
-    },
-    {
-      "title": "Grok 5 \"explain how a car works\" oneshot output @mntruell @amanrsanger cooked https://t.co/wZ1K132aAv https://t.co/7pqQM6GgrQ",
-      "title_zh": "Grok 5 \"explain how a car works\" oneshot output @mntruell @amanrsanger cooked https://t.co/wZ1K132aAv https://t.co/7pqQM6GgrQ",
-      "url": "https://x.com/swyx/status/2138852796338524384",
-      "source": "Follow Builders · X · Swyx",
-      "_site": "Follow Builders",
-      "tier": 2,
-      "ai": true,
-      "ts": "2027-01-01T04:20:19Z"
-    },
-    {
-      "title": "Spending New Year's Eve using @t3dotcodes to get three AIs (Grok, Neon, Opus all on high) to independently review my mom's CT scans, debate, and then give me a recommendation. I made some cool 3D demos too but this is...",
-      "title_zh": "Spending New Year's Eve using @t3dotcodes to get three AIs (Grok, Neon, Opus all on high) to independently review my mom's CT scans, debate, and then give me a recommendation. I made some cool 3D demos too but this is...",
-      "url": "https://x.com/petergyang/status/2138860397189124410",
-      "source": "Follow Builders · X · Peter Yang",
-      "_site": "Follow Builders",
-      "tier": 2,
-      "ai": true,
-      "ts": "2027-01-01T04:50:31Z"
     },
     {
       "title": "混合专家模型（MoE）：完整 LLM 架构详解",
@@ -134,204 +94,74 @@
       "ts": "2027-01-01T10:45:18.044880Z"
     },
     {
-      "title": "乾隆、后视镜和AI",
-      "title_zh": "乾隆、后视镜和AI",
-      "url": "https://www.huxiu.com/article/4919031.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
+      "title": "Grok 5 explains GPUs, brainrot version https://t.co/2iQgZf2NwZ https://t.co/fv98vnO1YQ",
+      "title_zh": "Grok 5 explains GPUs, brainrot version https://t.co/2iQgZf2NwZ https://t.co/fv98vnO1YQ",
+      "url": "https://x.com/swyx/status/2139112765365293434",
+      "source": "Follow Builders · X · Swyx",
+      "_site": "Follow Builders",
+      "tier": 2,
       "ai": true,
-      "ts": "2027-01-01T02:26:23Z"
+      "ts": "2027-01-01T21:33:20Z"
     },
     {
-      "title": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
-      "title_zh": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
-      "url": "https://www.tmtpost.com/8259885.html",
-      "source": "钛媒体 TMTPost",
-      "_site": "OPML RSS",
-      "tier": 3,
+      "title": "I asked Grok 5 to make a video of how life started and how we got here. It wrote the story, wrote the rendering code, reflected, critiqued, refined. Then I asked it how it all ends. Where we go from here. This *all* c...",
+      "title_zh": "I asked Grok 5 to make a video of how life started and how we got here. It wrote the story, wrote the rendering code, reflected, critiqued, refined. Then I asked it how it all ends. Where we go from here. This *all* c...",
+      "url": "https://x.com/rauchg/status/2139136403187630309",
+      "source": "Follow Builders · X · Guillermo Rauch",
+      "_site": "Follow Builders",
+      "tier": 2,
       "ai": true,
-      "ts": "2027-01-01T02:34:06Z"
+      "ts": "2027-01-01T23:07:16Z"
     },
     {
-      "title": "AI时代抖音正面临困境——抖音的麻烦不是AI内容太多，是“认真”这个信号变廉价了",
-      "title_zh": "AI时代抖音正面临困境——抖音的麻烦不是AI内容太多，是“认真”这个信号变廉价了",
-      "url": "https://www.huxiu.com/article/4919035.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2027-01-01T03:00:38Z"
-    },
-    {
-      "title": "马斯克开年放大招，Grok5和第三代擎天柱实测亮相，继续力大飞砖",
-      "title_zh": "马斯克开年放大招，Grok5和第三代擎天柱实测亮相，继续力大飞砖",
-      "url": "https://www.huxiu.com/article/4919040.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2027-01-01T03:11:04Z"
-    },
-    {
-      "title": "马斯克开年放大招，Grok5和第三代擎天柱实测亮相",
-      "title_zh": "马斯克开年放大招，Grok5和第三代擎天柱实测亮相",
-      "url": "https://www.huxiu.com/article/4919040.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2027-01-01T03:11:07Z"
-    },
-    {
-      "title": "细胞疗法治疗实体瘤，AI进入物理世界，上海前沿科技加速落地",
-      "title_zh": "细胞疗法治疗实体瘤，AI进入物理世界，上海前沿科技加速落地",
-      "url": "https://m.thepaper.cn/newsDetail_forward_34827001",
-      "source": "澎湃新闻",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2027-01-01T03:13:23Z"
-    },
-    {
-      "title": "为什么独立AI 浏览器几乎全军覆没？从Arc12月关停、ChatGPT Atlas 下架与Comet 的安全泥潭说起",
-      "title_zh": "为什么独立AI 浏览器几乎全军覆没？从Arc12月关停、ChatGPT Atlas 下架与Comet 的安全泥潭说起",
-      "url": "https://www.huxiu.com/article/4919042.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2027-01-01T03:14:46Z"
-    },
-    {
-      "title": "AI 正在让政府变得越来越穷",
-      "title_zh": "AI 正在让政府变得越来越穷",
-      "url": "https://www.huxiu.com/article/4919045.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2027-01-01T03:30:05Z"
-    },
-    {
-      "title": "新年第一天，允许我们问12个关于AI的无用问题",
-      "title_zh": "新年第一天，允许我们问12个关于AI的无用问题",
-      "url": "https://www.huxiu.com/article/4919048.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2027-01-01T03:37:31Z"
-    },
-    {
-      "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
-      "title_zh": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
-      "source": "Al Jazeera English",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2027-01-01T05:17:12Z"
-    },
-    {
-      "title": "12 Big Calls for 2027: The Great Repricing  -- A New Year’s Letter from Jany Hejuan Zhao, Founder & CEO of NextFin.AI",
-      "title_zh": "12 Big Calls for 2027: The Great Repricing  -- A New Year’s Letter from Jany Hejuan Zhao, Founder & CEO of NextFin.AI",
-      "url": "https://www.tmtpost.com/8259994.html",
-      "source": "钛媒体 TMTPost",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2027-01-01T05:24:13Z"
-    },
-    {
-      "title": "让写星链和星舰软件的人重写AI 技术栈，马斯克用C/C++ 跑通22万卡Grok5",
-      "title_zh": "让写星链和星舰软件的人重写AI 技术栈，马斯克用C/C++ 跑通22万卡Grok5",
-      "url": "https://www.huxiu.com/article/4919069.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2027-01-01T05:31:08Z"
-    },
-    {
-      "title": "OpenAI、Anthropic隐私暴雷，Tibo打脸",
-      "title_zh": "OpenAI、Anthropic隐私暴雷，Tibo打脸",
-      "url": "https://www.huxiu.com/article/4919087.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2027-01-01T06:57:23Z"
-    },
-    {
-      "title": "密码学教父施奈尔深度专访：微软单月修漏洞增至1500个，AI 如何重构软件与安全底层",
-      "title_zh": "密码学教父施奈尔深度专访：微软单月修漏洞增至1500个，AI 如何重构软件与安全底层",
-      "url": "https://www.huxiu.com/article/4919076.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2027-01-01T07:00:00Z"
-    },
-    {
-      "title": "安徽卫视跨年晚会全员AI？平台制作，主持人演员观众均为AI生成",
-      "title_zh": "安徽卫视跨年晚会全员AI？平台制作，主持人演员观众均为AI生成",
-      "url": "https://m.thepaper.cn/newsDetail_forward_34833005",
-      "source": "澎湃新闻",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2027-01-01T07:12:43Z"
-    },
-    {
-      "title": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law - AP News",
-      "title_zh": "China calls for strict controls on AI to curb ‘extreme risks’ in new draft law - AP News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOX3NLbXJndnN0amRPa1poSF9CVDNNUHpJZmd1ZHdKRklza1NXTEJzZk1BWmhmS0s2VDRyRU02MjBRcmc3UUFTeXhaVDJPYms0MFJDTWgzRTEtZ0wzbDFVb2ZKb2tZb05hSm5wYWVmODZUSlRzWXhRQkhHVXJOaENOaGdWazdBdk9Ec28xdEt3N0NOVnRUaFQ0QUs2VUhpbWJkMTVnSQ?oc=5",
-      "source": "AP World News",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2027-01-01T07:12:45Z"
-    },
-    {
-      "title": "“人工智能可以写给你已知，却不能赋予你勇敢”，华东师大发布新年形象片",
-      "title_zh": "“人工智能可以写给你已知，却不能赋予你勇敢”，华东师大发布新年形象片",
-      "url": "https://m.thepaper.cn/newsDetail_forward_34832715",
-      "source": "澎湃新闻",
-      "_site": "OPML RSS",
-      "tier": 3,
-      "ai": true,
-      "ts": "2027-01-01T07:25:19Z"
-    },
-    {
-      "title": "Taiwan’s Lai calls for peace with China as Xi urges reunification - AP News",
-      "title_zh": "Taiwan’s Lai calls for peace with China as Xi urges reunification - AP News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWjE2YmpnZFBNNVdjX3dtYjU2SVJUUjF0WFJjbHZGMl9LNTEwZkJQMkNkcEFwNUlTSXlXcEhOOU1GWnljMTBFLTV5blhfVGhXd3ptWjJGS3h2bE9vTEV3S2o0NzhpcEdmTVNPUEtMQ3lJM2tsdjBpam9HemNrQlRoVlVIdThqQlZZaUxDTWFVdUd5ZG1PMG5yOURxV0Q2SDQ?oc=5",
-      "source": "AP World News",
-      "_site": "OPML RSS",
-      "tier": 3,
+      "title": "Work is basically trending to giving the agents some ridiculously ambitious tasks and the ability to measure its own progress, then stepping away for the day to touch grass and then coming back to some mind blowing sh...",
+      "title_zh": "Work is basically trending to giving the agents some ridiculously ambitious tasks and the ability to measure its own progress, then stepping away for the day to touch grass and then coming back to some mind blowing sh...",
+      "url": "https://x.com/petergyang/status/2139162280231395544",
+      "source": "Follow Builders · X · Peter Yang",
+      "_site": "Follow Builders",
+      "tier": 2,
       "ai": false,
-      "ts": "2027-01-01T07:42:00Z"
+      "ts": "2027-01-02T00:50:05Z"
     },
     {
-      "title": "Claude承认，他们把你和AI的聊天全扬了",
-      "title_zh": "Claude承认，他们把你和AI的聊天全扬了",
-      "url": "https://www.huxiu.com/article/4919096.html?f=rss",
-      "source": "虎嗅",
-      "_site": "OPML RSS",
-      "tier": 3,
+      "title": "It can be easy to underestimate the value of the applied AI layer because we all have fun going deep on every single technical update, playing with the latest models and harnesses, staying current on every prompting a...",
+      "title_zh": "It can be easy to underestimate the value of the applied AI layer because we all have fun going deep on every single technical update, playing with the latest models and harnesses, staying current on every prompting a...",
+      "url": "https://x.com/levie/status/2139173126785396990",
+      "source": "Follow Builders · X · Aaron Levie",
+      "_site": "Follow Builders",
+      "tier": 2,
       "ai": true,
-      "ts": "2027-01-01T07:45:07Z"
+      "ts": "2027-01-02T01:33:11Z"
     },
     {
-      "title": "习近平新年贺词谈AI和二十一大 政协茶会提经济增长4.6%",
-      "title_zh": "习近平新年贺词谈AI和二十一大 政协茶会提经济增长4.6%",
-      "url": "https://www.zaobao.com.sg/news/china/story20270101-10233578",
-      "source": "联合早报-中港台",
-      "_site": "OPML RSS",
-      "tier": 3,
+      "title": "Just incoherent ramblings of a madman and then Grok 5 just one shots it lol https://t.co/BmhGqwxM7p https://t.co/x1lbULIt94",
+      "title_zh": "Just incoherent ramblings of a madman and then Grok 5 just one shots it lol https://t.co/BmhGqwxM7p https://t.co/x1lbULIt94",
+      "url": "https://x.com/petergyang/status/2139175902529605655",
+      "source": "Follow Builders · X · Peter Yang",
+      "_site": "Follow Builders",
+      "tier": 2,
       "ai": true,
-      "ts": "2027-01-01T08:24:31Z"
+      "ts": "2027-01-02T01:44:13Z"
+    },
+    {
+      "title": "Alas, Dubai is not meant to be with the overnight news :( Hope everyone stays safe and we get to see you all another time!",
+      "title_zh": "Alas, Dubai is not meant to be with the overnight news :( Hope everyone stays safe and we get to see you all another time!",
+      "url": "https://x.com/nikunj/status/2139176326489833954",
+      "source": "Follow Builders · X · Nikunj Kothari",
+      "_site": "Follow Builders",
+      "tier": 2,
+      "ai": false,
+      "ts": "2027-01-02T01:45:54Z"
+    },
+    {
+      "title": "I'm so excited that gaming is forever transformed by Grok 5 and whatever models are coming out next. I've always lamented that studios are now mostly willing to either make AAA games and sequels that take years and ar...",
+      "title_zh": "I'm so excited that gaming is forever transformed by Grok 5 and whatever models are coming out next. I've always lamented that studios are now mostly willing to either make AAA games and sequels that take years and ar...",
+      "url": "https://x.com/petergyang/status/2139216297150099637",
+      "source": "Follow Builders · X · Peter Yang",
+      "_site": "Follow Builders",
+      "tier": 2,
+      "ai": true,
+      "ts": "2027-01-02T04:24:44Z"
     },
     {
       "title": "AI时代，不是所有人，都有资格睡大觉",
@@ -504,6 +334,16 @@
       "ts": "2027-01-02T00:52:55Z"
     },
     {
+      "title": "中国AI跨年晚会节目 主持人演员观众都是AI",
+      "title_zh": "中国AI跨年晚会节目 主持人演员观众都是AI",
+      "url": "https://www.zaobao.com.sg/news/china/story20270102-10236121",
+      "source": "联合早报-中港台",
+      "_site": "OPML RSS",
+      "tier": 3,
+      "ai": true,
+      "ts": "2027-01-02T00:56:00Z"
+    },
+    {
       "title": "2027开年，马斯克只用对手27%的成本把Grok 5推上牌桌",
       "title_zh": "2027开年，马斯克只用对手27%的成本把Grok 5推上牌桌",
       "url": "https://www.tmtpost.com/8260199.html",
@@ -534,284 +374,214 @@
       "ts": "2027-01-02T01:13:22Z"
     },
     {
-      "title": "Chat titles and location data erroneously shared with fraud prevention provider",
-      "title_zh": "Chat titles and location data erroneously shared with fraud prevention provider",
-      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
+      "title": "AI越来越\"全能\"，哈佛耶鲁们决定重做文科",
+      "title_zh": "AI越来越\"全能\"，哈佛耶鲁们决定重做文科",
+      "url": "https://www.huxiu.com/article/4919175.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T02:25:31Z"
+      "ts": "2027-01-02T02:17:00Z"
     },
     {
-      "title": "Chat titles and location data erroneously shared with fraud prevention provider",
-      "title_zh": "Chat titles and location data erroneously shared with fraud prevention provider",
-      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-      "source": "Hacker News",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "别急着给程序员判死刑，也别急着说AI 会毁灭人类：LinkedIn 联创复盘AI 这一年",
+      "title_zh": "别急着给程序员判死刑，也别急着说AI 会毁灭人类：LinkedIn 联创复盘AI 这一年",
+      "url": "https://www.huxiu.com/article/4919192.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T02:25:31Z"
+      "ts": "2027-01-02T02:38:34Z"
     },
     {
-      "title": "Anthropic CTO on recent privacy incidents: \"We didn't meet that bar\"",
-      "title_zh": "Anthropic CTO on recent privacy incidents: \"We didn't meet that bar\"",
-      "url": "https://twitter.com/anthropicai/status/2138823724597948788",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
+      "title": "国模算力收紧，先卡了老年大学的脖子",
+      "title_zh": "国模算力收紧，先卡了老年大学的脖子",
+      "url": "https://www.huxiu.com/article/4919195.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T02:25:45Z"
+      "ts": "2027-01-02T02:44:21Z"
     },
     {
-      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-      "title_zh": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-      "url": "https://pathguided.com/reports/workhorses",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
+      "title": "配套4.4吉瓦新增发电、一签二十年：AI“物理基建税”拟改记到云巨头账上",
+      "title_zh": "配套4.4吉瓦新增发电、一签二十年：AI“物理基建税”拟改记到云巨头账上",
+      "url": "https://www.huxiu.com/article/4919194.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T02:27:19Z"
+      "ts": "2027-01-02T02:46:50Z"
     },
     {
-      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-      "title_zh": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-      "url": "https://pathguided.com/reports/workhorses",
-      "source": "Hacker News",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "躲过了健身房跑路，没躲过AI 应用停服",
+      "title_zh": "躲过了健身房跑路，没躲过AI 应用停服",
+      "url": "https://www.huxiu.com/article/4919201.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T02:27:19Z"
+      "ts": "2027-01-02T03:12:54Z"
     },
     {
-      "title": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-      "title_zh": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
-      "url": "https://news.ycombinator.com/item?id=51141956",
-      "source": "hackernews",
-      "_site": "NewsNow",
-      "tier": 5,
+      "title": "韦神八年心血被迫提前交卷，只因AI疯狂“抽卡”",
+      "title_zh": "韦神八年心血被迫提前交卷，只因AI疯狂“抽卡”",
+      "url": "https://www.huxiu.com/article/4919203.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T02:27:19Z"
+      "ts": "2027-01-02T03:17:25Z"
     },
     {
-      "title": "FCC grants second approval for an orbital AI data center",
-      "title_zh": "FCC grants second approval for an orbital AI data center",
-      "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center",
-      "source": "Engadget",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "AI“狂卷”，人类真的能“大睡”吗？",
+      "title_zh": "AI“狂卷”，人类真的能“大睡”吗？",
+      "url": "https://www.huxiu.com/article/4919205.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T03:39:33Z"
+      "ts": "2027-01-02T03:48:33Z"
     },
     {
-      "title": "失控的不是 AI，而是它的 CEO 们",
-      "title_zh": "失控的不是 AI，而是它的 CEO 们",
-      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-      "source": "broligarchy.substack.com",
-      "_site": "Buzzing",
-      "tier": 5,
+      "title": "72小时上报落地，纽约州开启大模型强制监管时代",
+      "title_zh": "72小时上报落地，纽约州开启大模型强制监管时代",
+      "url": "https://www.huxiu.com/article/4919206.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T03:40:37.175000Z"
+      "ts": "2027-01-02T03:49:52Z"
     },
     {
-      "title": "Grok 5 和 River-1-Base",
-      "title_zh": "Grok 5 和 River-1-Base",
-      "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
-      "source": "simonwillison.net",
-      "_site": "Buzzing",
-      "tier": 5,
+      "title": "有人一年投60万，2026你为AI花了多少钱？",
+      "title_zh": "有人一年投60万，2026你为AI花了多少钱？",
+      "url": "https://www.huxiu.com/article/4919209.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T03:56:35.100000Z"
+      "ts": "2027-01-02T04:06:24Z"
     },
     {
-      "title": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-      "title_zh": "Ask HN: Anthropic最近一连串不受欢迎的决策是怎么回事？",
-      "url": "https://news.ycombinator.com/item?id=51140488",
-      "source": "news.ycombinator.com",
-      "_site": "Buzzing",
-      "tier": 5,
+      "title": "AI 倒查了100万篇论文，我支持学术打假，也害怕学术打假",
+      "title_zh": "AI 倒查了100万篇论文，我支持学术打假，也害怕学术打假",
+      "url": "https://www.huxiu.com/article/4919212.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T03:56:35.351000Z"
+      "ts": "2027-01-02T04:09:21Z"
     },
     {
-      "title": "TEA 架构与实践：用持久脚本运行时和 Markdown 图谱重构移动端 AI 测试",
-      "title_zh": "TEA 架构与实践：用持久脚本运行时和 Markdown 图谱重构移动端 AI 测试",
-      "url": "https://juejin.cn/post/7725032982894411810",
-      "source": "juejin",
-      "_site": "NewsNow",
-      "tier": 5,
+      "title": "8年心血险被AI截胡，韦神提前交卷422页论文",
+      "title_zh": "8年心血险被AI截胡，韦神提前交卷422页论文",
+      "url": "https://www.huxiu.com/article/4919217.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T03:58:10.240000Z"
+      "ts": "2027-01-02T04:24:44Z"
     },
     {
-      "title": "为什么 AI Code Review 的「通过率」不能当质量指标？两台 AI 裁判审 60 个 Diff 分歧过半（附双模型盲审实测）",
-      "title_zh": "为什么 AI Code Review 的「通过率」不能当质量指标？两台 AI 裁判审 60 个 Diff 分歧过半（附双模型盲审实测）",
-      "url": "https://juejin.cn/post/7724651946582114367",
-      "source": "juejin",
-      "_site": "NewsNow",
-      "tier": 5,
+      "title": "具身智能2027：热潮能否延续？",
+      "title_zh": "具身智能2027：热潮能否延续？",
+      "url": "https://www.huxiu.com/article/4919219.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T03:58:10.240000Z"
+      "ts": "2027-01-02T04:28:23Z"
     },
     {
-      "title": "Claude 之父教你用 Claude",
-      "title_zh": "Claude 之父教你用 Claude",
-      "url": "https://juejin.cn/post/7724614148994957363",
-      "source": "juejin",
-      "_site": "NewsNow",
-      "tier": 5,
+      "title": "AI文案的“顺滑悖论”：为什么越丝滑的策划文案，越难换来一次有效转化",
+      "title_zh": "AI文案的“顺滑悖论”：为什么越丝滑的策划文案，越难换来一次有效转化",
+      "url": "https://www.huxiu.com/article/4919223.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T03:58:10.240000Z"
+      "ts": "2027-01-02T05:04:24Z"
     },
     {
-      "title": "25 个官方 MCP 还没开口就烧 31 万 Token，乱截断反而贵 13.27%：Coding Agent 上下文与 KV 缓存避坑实测",
-      "title_zh": "25 个官方 MCP 还没开口就烧 31 万 Token，乱截断反而贵 13.27%：Coding Agent 上下文与 KV 缓存避坑实测",
-      "url": "https://juejin.cn/post/7724586589321773099",
-      "source": "juejin",
-      "_site": "NewsNow",
-      "tier": 5,
+      "title": "AI会让金融风险重新聚集吗？",
+      "title_zh": "AI会让金融风险重新聚集吗？",
+      "url": "https://www.huxiu.com/article/4919226.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T03:58:10.240000Z"
+      "ts": "2027-01-02T05:40:33Z"
     },
     {
-      "title": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
-      "title_zh": "Anthropic's Rahul Patil apologizes for \"two privacy incidents\" and lists privacy measures, including audits of vendors and Anthropic's data collection practices (@anthropicai)",
-      "url": "https://www.techmeme.com/261231/p27",
-      "source": "Techmeme",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "CES 2027 前瞻｜PC 厂商想让你给 AI 单配一台电脑",
+      "title_zh": "CES 2027 前瞻｜PC 厂商想让你给 AI 单配一台电脑",
+      "url": "https://www.huxiu.com/article/4919227.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T04:15:02Z"
+      "ts": "2027-01-02T06:02:57Z"
     },
     {
-      "title": "I, Robot – part 10: The Avoidable Conflict (2012)",
-      "title_zh": "I, Robot – part 10: The Avoidable Conflict (2012)",
-      "url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
-      "source": "Hacker News",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "中国公布AI法草案 拟防范失控等极端风险",
+      "title_zh": "中国公布AI法草案 拟防范失控等极端风险",
+      "url": "https://www.zaobao.com.sg/news/china/story20270102-10237204",
+      "source": "联合早报-中港台",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T04:39:29Z"
+      "ts": "2027-01-02T06:36:27Z"
     },
     {
-      "title": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
-      "title_zh": "Anthropic says it 'unintentionally' sent 2 years of user data to outside firm",
-      "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
-      "source": "Business Insider",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "当AI成为体育课上的“数字慧眼”——广西校园体育创新纪事之四",
+      "title_zh": "当AI成为体育课上的“数字慧眼”——广西校园体育创新纪事之四",
+      "url": "http://www.news.cn/20270102/e9a2beca21e54616bd9550a2badc0bac/c.html",
+      "source": "新华网 / 新华社新闻",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T04:53:16Z"
+      "ts": "2027-01-02T06:59:06Z"
     },
     {
-      "title": "Want to make sure your business listing doesn't get buried by AI? An AEO expert has 3 tips for you.",
-      "title_zh": "Want to make sure your business listing doesn't get buried by AI? An AEO expert has 3 tips for you.",
-      "url": "https://www.businessinsider.com/aeo-ai-recommend-small-business-3-tips-webflow-guy-yalif-2027-01",
-      "source": "Business Insider",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "OpenAI跨年夜最新研究：或许真的存在多元宇宙",
+      "title_zh": "OpenAI跨年夜最新研究：或许真的存在多元宇宙",
+      "url": "https://www.tmtpost.com/8260323.html",
+      "source": "钛媒体 TMTPost",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T05:00:01Z"
+      "ts": "2027-01-02T07:18:20Z"
     },
     {
-      "title": "Gemini Neon Nerfed",
-      "title_zh": "Gemini Neon Nerfed",
-      "url": "https://www.nerfcheck.com",
-      "source": "Hacker News",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "韦神八年心血被迫提前交卷，只因AI疯狂“抽卡”",
+      "title_zh": "韦神八年心血被迫提前交卷，只因AI疯狂“抽卡”",
+      "url": "https://www.tmtpost.com/8260324.html",
+      "source": "钛媒体 TMTPost",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T05:53:23Z"
+      "ts": "2027-01-02T07:19:13Z"
     },
     {
-      "title": "Gemini Neon Nerfed",
-      "title_zh": "Gemini Neon Nerfed",
-      "url": "https://www.nerfcheck.com",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
+      "title": "讲座预告｜人工智能时代的技术哲学",
+      "title_zh": "讲座预告｜人工智能时代的技术哲学",
+      "url": "https://m.thepaper.cn/newsDetail_forward_34839559",
+      "source": "澎湃新闻",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T05:53:23Z"
+      "ts": "2027-01-02T07:46:47Z"
     },
     {
-      "title": "For smart home tinkerers, Tuya's OTTO is a talking robot you build",
-      "title_zh": "For smart home tinkerers, Tuya's OTTO is a talking robot you build",
-      "url": "https://www.androidpolice.com/for-smart-home-tinkerers-tuyas-otto-is-a-talking-robot-you-build",
-      "source": "Android Police",
-      "_site": "TechURLs",
-      "tier": 5,
+      "title": "马斯克看好固态变压器：中美企业竞逐AI机房供电升级",
+      "title_zh": "马斯克看好固态变压器：中美企业竞逐AI机房供电升级",
+      "url": "https://www.huxiu.com/article/4919241.html?f=rss",
+      "source": "虎嗅",
+      "_site": "OPML RSS",
+      "tier": 3,
       "ai": true,
-      "ts": "2027-01-01T06:05:17Z"
-    },
-    {
-      "title": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-      "title_zh": "Anthropic Says It Sent 2 Years of User Data to Outside Firm",
-      "url": "https://www.businessinsider.com/anthropic-collected-sent-user-data-to-vendor-for-2-years-2026-12",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
-      "ai": true,
-      "ts": "2027-01-01T06:52:09Z"
-    },
-    {
-      "title": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
-      "title_zh": "Trump signs a bill banning imports, production, and sales of cars and automotive tech like AI tied to China, Russia, Iran, or North Korea, for at least 15 years (Collin Binkley/Associated Press)",
-      "url": "https://www.techmeme.com/270101/p3",
-      "source": "Techmeme",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2027-01-01T06:55:04Z"
-    },
-    {
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "title_zh": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
-      "tier": 5,
-      "ai": true,
-      "ts": "2027-01-01T07:21:10Z"
-    },
-    {
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "title_zh": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://github.com/openai/codex/issues/71902",
-      "source": "Hacker News",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2027-01-01T07:21:10Z"
-    },
-    {
-      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "title_zh": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "url": "https://news.ycombinator.com/item?id=51143884",
-      "source": "hackernews",
-      "_site": "NewsNow",
-      "tier": 5,
-      "ai": true,
-      "ts": "2027-01-01T07:21:10Z"
-    },
-    {
-      "title": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)",
-      "title_zh": "Many longtime skeptics now say AI can create new ideas, like \"tensor geometry\", which OpenAI's agents used to solve the Riemann hypothesis and other problems (Cade Metz/New York Times)",
-      "url": "https://www.techmeme.com/270101/p4",
-      "source": "Techmeme",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2027-01-01T07:30:01Z"
-    },
-    {
-      "title": "The fourth employee of the defunct Humane AI pin startup says its launch was a 'sobering lesson in hubris'",
-      "title_zh": "The fourth employee of the defunct Humane AI pin startup says its launch was a 'sobering lesson in hubris'",
-      "url": "https://www.businessinsider.com/humane-early-employee-hardware-challenges-sobering-lesson-hubris-2026-12",
-      "source": "Business Insider",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2027-01-01T08:15:01Z"
+      "ts": "2027-01-02T08:10:38Z"
     },
     {
       "title": "禁用分析功能后，Codex Desktop 仍会将原始 Git 差异发送到分析系统",
@@ -1114,6 +884,16 @@
       "ts": "2027-01-01T13:04:49Z"
     },
     {
+      "title": "Agents Don't Hallucinate",
+      "title_zh": "Agents Don't Hallucinate",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
+      "tier": 5,
+      "ai": false,
+      "ts": "2027-01-01T13:40:26Z"
+    },
+    {
       "title": "Claude Live Translation",
       "title_zh": "Claude Live Translation",
       "url": "https://www.producthunt.com/products/claude",
@@ -1247,8 +1027,8 @@
       "title": "Crusader Kings III and AI Use",
       "title_zh": "Crusader Kings III and AI Use",
       "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-      "source": "Hacker News",
-      "_site": "TechURLs",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
       "tier": 5,
       "ai": true,
       "ts": "2027-01-01T16:24:32Z"
@@ -1257,8 +1037,8 @@
       "title": "Crusader Kings III and AI Use",
       "title_zh": "Crusader Kings III and AI Use",
       "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
+      "source": "Hacker News",
+      "_site": "TechURLs",
       "tier": 5,
       "ai": true,
       "ts": "2027-01-01T16:24:32Z"
@@ -1287,16 +1067,6 @@
       "title": "Newer Claude seems more willing to implement user tracking",
       "title_zh": "Newer Claude seems more willing to implement user tracking",
       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "source": "Hacker News",
-      "_site": "TechURLs",
-      "tier": 5,
-      "ai": true,
-      "ts": "2027-01-01T16:38:30Z"
-    },
-    {
-      "title": "Newer Claude seems more willing to implement user tracking",
-      "title_zh": "Newer Claude seems more willing to implement user tracking",
-      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "source": "Hacker News · 24h最热",
       "_site": "Zeli",
       "tier": 5,
@@ -1309,6 +1079,16 @@
       "url": "https://news.ycombinator.com/item?id=51148557",
       "source": "hackernews",
       "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2027-01-01T16:38:30Z"
+    },
+    {
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "title_zh": "Newer Claude seems more willing to implement user tracking",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source": "Hacker News",
+      "_site": "TechURLs",
       "tier": 5,
       "ai": true,
       "ts": "2027-01-01T16:38:30Z"
@@ -1407,8 +1187,8 @@
       "title": "SpaceX takes ownership of all inputs to Grok",
       "title_zh": "SpaceX takes ownership of all inputs to Grok",
       "url": "https://twitter.com/Senerman/status/2138786177440219534",
-      "source": "Hacker News",
-      "_site": "TechURLs",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
       "tier": 5,
       "ai": true,
       "ts": "2027-01-01T17:37:41Z"
@@ -1417,8 +1197,8 @@
       "title": "SpaceX takes ownership of all inputs to Grok",
       "title_zh": "SpaceX takes ownership of all inputs to Grok",
       "url": "https://twitter.com/Senerman/status/2138786177440219534",
-      "source": "Hacker News · 24h最热",
-      "_site": "Zeli",
+      "source": "Hacker News",
+      "_site": "TechURLs",
       "tier": 5,
       "ai": true,
       "ts": "2027-01-01T17:37:41Z"
@@ -1834,6 +1614,26 @@
       "ts": "2027-01-02T01:14:47Z"
     },
     {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "title_zh": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
+      "tier": 5,
+      "ai": true,
+      "ts": "2027-01-02T01:14:47Z"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "title_zh": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://news.ycombinator.com/item?id=51154827",
+      "source": "hackernews",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2027-01-02T01:14:47Z"
+    },
+    {
       "title": "Gemini 4 Neon is in a sustained nerf",
       "title_zh": "Gemini 4 Neon is in a sustained nerf",
       "url": "https://www.nerfcheck.com",
@@ -1852,6 +1652,126 @@
       "tier": 5,
       "ai": true,
       "ts": "2027-01-02T01:40:01Z"
+    },
+    {
+      "title": "Will the AI Bubble Pop in 2027?",
+      "title_zh": "Will the AI Bubble Pop in 2027?",
+      "url": "https://slashdot.org/story/26/12/31/0350209/will-the-ai-bubble-pop-in-2027",
+      "source": "Slashdot",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2027-01-02T03:30:00Z"
+    },
+    {
+      "title": "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more (Dan Wang)",
+      "title_zh": "Tech analyst Dan Wang reflects on becoming \"illegible\" to AI, resisting the handover of power to AI, China's tech boom amid a weak economy, US dynamism, more (Dan Wang)",
+      "url": "https://www.techmeme.com/270101/p17",
+      "source": "Techmeme",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2027-01-02T03:40:01Z"
+    },
+    {
+      "title": "Anthropic shared chat titles and location data with Sift for 18 months",
+      "title_zh": "Anthropic shared chat titles and location data with Sift for 18 months",
+      "url": "https://www.engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+      "source": "Hacker News · 24h最热",
+      "_site": "Zeli",
+      "tier": 5,
+      "ai": true,
+      "ts": "2027-01-02T04:25:13Z"
+    },
+    {
+      "title": "LLM 的 2026 年：工具循环之年",
+      "title_zh": "LLM 的 2026 年：工具循环之年",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms",
+      "source": "simonwillison.net",
+      "_site": "Buzzing",
+      "tier": 5,
+      "ai": true,
+      "ts": "2027-01-02T04:43:52.633000Z"
+    },
+    {
+      "title": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data (Barbara Moens/Financial Times)",
+      "title_zh": "EU officials say they are seeking ways to adapt copyright laws to strengthen rights holders' bargaining power in negotiations with AI labs over training data (Barbara Moens/Financial Times)",
+      "url": "https://www.techmeme.com/270102/p2",
+      "source": "Techmeme",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2027-01-02T06:01:35Z"
+    },
+    {
+      "title": "A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more (South China Morning Post)",
+      "title_zh": "A look at RedNote's quiet AI push, as the Chinese lifestyle app maker consolidates its internal AI teams, releases open-weight models like dots3-note, and more (South China Morning Post)",
+      "url": "https://www.techmeme.com/270102/p3",
+      "source": "Techmeme",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2027-01-02T06:35:00Z"
+    },
+    {
+      "title": "Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats (Joshua Franklin/Financial Times)",
+      "title_zh": "Surveys, recruiters, and security execs say pay for top CISOs has risen up to 50% over the past three years as firms seek help fighting AI-related cyber threats (Joshua Franklin/Financial Times)",
+      "url": "https://www.techmeme.com/270102/p4",
+      "source": "Techmeme",
+      "_site": "TechURLs",
+      "tier": 5,
+      "ai": true,
+      "ts": "2027-01-02T07:31:09Z"
+    },
+    {
+      "title": "失业在家写了半年开源，AI 给我写了封信，把我说得挺不好意思",
+      "title_zh": "失业在家写了半年开源，AI 给我写了封信，把我说得挺不好意思",
+      "url": "https://juejin.cn/post/7725400523684429874",
+      "source": "juejin",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2027-01-02T08:45:57.122000Z"
+    },
+    {
+      "title": "一个 AI Builder 的 2026 年终总结：用了近 400 亿 Token，我做了多少个项目？",
+      "title_zh": "一个 AI Builder 的 2026 年终总结：用了近 400 亿 Token，我做了多少个项目？",
+      "url": "https://juejin.cn/post/7725285847298932736",
+      "source": "juejin",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2027-01-02T08:45:57.122000Z"
+    },
+    {
+      "title": "读完 167 个仓库的 228 份 AGENTS.md/CLAUDE.md：7079 条规则里，只有 3.5% 写了「什么时候不适用」",
+      "title_zh": "读完 167 个仓库的 228 份 AGENTS.md/CLAUDE.md：7079 条规则里，只有 3.5% 写了「什么时候不适用」",
+      "url": "https://juejin.cn/post/7724927875980148755",
+      "source": "juejin",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2027-01-02T08:45:57.122000Z"
+    },
+    {
+      "title": "用了几天 Alma，我发现个人 Agent 的记忆还能这么做",
+      "title_zh": "用了几天 Alma，我发现个人 Agent 的记忆还能这么做",
+      "url": "https://juejin.cn/post/7725400936487354403",
+      "source": "juejin",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": false,
+      "ts": "2027-01-02T08:45:57.122000Z"
+    },
+    {
+      "title": "礼貌请求比验证码更能拦住 AI 智能体",
+      "title_zh": "礼貌请求比验证码更能拦住 AI 智能体",
+      "url": "https://juejin.cn/post/7725269968950181942",
+      "source": "juejin",
+      "_site": "NewsNow",
+      "tier": 5,
+      "ai": true,
+      "ts": "2027-01-02T08:45:57.122000Z"
     }
   ]
 }
