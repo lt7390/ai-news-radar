@@ -1,8 +1,126 @@
 {
-  "generated_at": "2027-01-02T10:55:52.846984Z",
+  "generated_at": "2027-01-02T17:36:03.885965Z",
   "window_hours": 24,
-  "total_stories": 127,
+  "total_stories": 124,
   "stories": [
+    {
+      "story_id": "story_f833c124",
+      "title": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! Yesterday Read full newsletter",
+      "url": "https://www.bestblogs.dev/en/newsletter/issue128",
+      "primary_url": "https://www.bestblogs.dev/en/newsletter/issue128",
+      "source_count": 1,
+      "source_names": [
+        "Weekly Newsletter"
+      ],
+      "sources": [
+        {
+          "id": "da94ed2d24d6de17c915f5888b9e6652805b82da",
+          "title": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! 01-01 Read full newsletter",
+          "url": "https://www.bestblogs.dev/en/newsletter/issue128",
+          "source": "Weekly Newsletter",
+          "site_id": "bestblogs",
+          "published_at": null
+        },
+        {
+          "id": "5ae68dc35a308a08a9a18825a8b5512b153f9a3f",
+          "title": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! Yesterday Read full newsletter",
+          "url": "https://www.bestblogs.dev/en/newsletter/issue128",
+          "source": "Weekly Newsletter",
+          "site_id": "bestblogs",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "score": 9920
+    },
+    {
+      "story_id": "story_4edbb0a7",
+      "title": "Dario Amodei 欢迎三项 AI 芯片出口管制法案正式生效",
+      "url": "https://x.com/DarioAmodei/status/2139400228939702675",
+      "primary_url": "https://x.com/DarioAmodei/status/2139400228939702675",
+      "source_count": 1,
+      "source_names": [
+        "X：Dario Amodei (@DarioAmodei)"
+      ],
+      "sources": [
+        {
+          "id": "a988a475151d43ee01165c806979e56a80c512ab",
+          "title": "Dario Amodei 欢迎三项 AI 芯片出口管制法案正式生效",
+          "url": "https://x.com/DarioAmodei/status/2139400228939702675",
+          "source": "X：Dario Amodei (@DarioAmodei)",
+          "site_id": "aihot",
+          "published_at": "2027-01-02T16:35:37Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9920
+    },
+    {
+      "story_id": "story_ebc9bcfd",
+      "title": "OpenAI 不再给 AI 智能体指定题目，允许其自主探索数学和计算机科学",
+      "url": "https://www.ithome.com/1/051/009.htm",
+      "primary_url": "https://www.ithome.com/1/051/009.htm",
+      "source_count": 1,
+      "source_names": [
+        "IT之家·人工智能"
+      ],
+      "sources": [
+        {
+          "id": "25b0f14a6a754d3747e796293417852f7637b96a",
+          "title": "OpenAI 不再给 AI 智能体指定题目，允许其自主探索数学和计算机科学",
+          "url": "https://www.ithome.com/1/051/009.htm",
+          "source": "IT之家·人工智能",
+          "site_id": "aihot",
+          "published_at": "2027-01-02T15:54:00.370000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9920
+    },
+    {
+      "story_id": "story_5dc4bb65",
+      "title": "美国限制中国获取先进 AI 芯片技术的《2026 年出口管制现代化法案》正式生效",
+      "url": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect",
+      "primary_url": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect",
+      "source_count": 1,
+      "source_names": [
+        "The Decoder：AI News（RSS）"
+      ],
+      "sources": [
+        {
+          "id": "069f85029d1247f79549593136d3a9dd8fe8d764",
+          "title": "美国限制中国获取先进 AI 芯片技术的《2026 年出口管制现代化法案》正式生效",
+          "url": "https://the-decoder.com/new-us-limits-on-chinas-access-to-advanced-ai-chip-technology-take-effect",
+          "source": "The Decoder：AI News（RSS）",
+          "site_id": "aihot",
+          "published_at": "2027-01-02T14:26:49Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9920
+    },
+    {
+      "story_id": "story_5a0f5a70",
+      "title": "报道称 OpenAI 让 AI 智能体自主研究数学与计算机科学",
+      "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals",
+      "primary_url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals",
+      "source_count": 1,
+      "source_names": [
+        "The Decoder：AI News（RSS）"
+      ],
+      "sources": [
+        {
+          "id": "8ae767bf12e021873b685783c0da197f789f7564",
+          "title": "报道称 OpenAI 让 AI 智能体自主研究数学与计算机科学",
+          "url": "https://the-decoder.com/openai-reportedly-lets-ai-agents-research-math-and-computer-science-without-fixed-goals",
+          "source": "The Decoder：AI News（RSS）",
+          "site_id": "aihot",
+          "published_at": "2027-01-02T14:12:20Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9920
+    },
     {
       "story_id": "story_057d6c6c",
       "title": "Issue 127 2026-12-25 BestBlogs.dev Issue #127: Sleeping on It BestBlogs Weekly 2026-12-25 Merry Christmas! Welcome to BestBlogs.dev Issue #127. Four days ago, on December 21, OpenAI and Anthropic shipped new models on the same day, with Kimi and Meta crowding in too. Scroll back to the start of the year and the two labs once shared a launch date as well. Back then, they spent most of the announcement proving how well their models could code. A year on, the models move faster and the mood has turned. The word that excited people in January was the one-person company; by December, one of the most popular ideas is sleeping on it. The ifanr year-end review does the math: open-weight models now handle nearly 80% of token traffic, and DeepSeek's settled price per million tokens is $0.02 against $0.59 for Claude Opus. When intelligence gets this cheap, waiting for the next model starts to look rational. The same article holds a second person. That lawyer began building software to help residents apply for building permits while models still could not read architectural drawings. Both believe AI will keep improving. One delays the work by a few months; the other starts a few months early on something today's AI cannot do. So this issue is less about whether to wait, and more about what each side is betting on. Read the 20 pieces together and one thing stands out: the cheaper the model gets, the more your own time is worth. Dujian's call for founding curators drew more interest than we expected, and the beta has brought concrete feedback. What delighted us most were the unexpected column ideas, which show how varied the reading Dujian can hold. We keep polishing the product: you can choose sources by original language, review and publish from a phone, follow a column by RSS, and pick up a sample issue where you left off. From writing a sample issue to polishing its closing note and asking someone to review it, we are learning to say what counts as done. Applications to turn a column public are still opening gradually. If you are in the beta, keep telling us what trips you up while editing, sharing or reading, and come try dujian.net anytime. Here are 10 highlights worth your attention this week. 🤖 Two labs, one theme. Anthropic shipped Claude Opus 5.6 and Sonnet 5.6 on the same day, with Sonnet's per-token cost halved and Opus assembling a working virtual Linux inside a browser tab. Requests touching high-risk fields are handed to an older, weaker model. Gemini Helium , out the same day, aims at the same score for less money: 40% fewer output tokens, unrequested actions and fabricated claims cut in half, and 40% fewer developer reversions. 🪙 Two ways to spend fewer tokens. Moonshot's Kimi K3.2 Flash prices input at 2 yuan per million tokens, and a 72-scene Blender demo shows Pro planning while Flash executes in parallel. Google's A2UI takes another route: a small decision model picks the interface, matching the old pass rate across 16 structured screens with 12 times fewer input tokens. 🖐 The models are doing the work; the gate is at both ends. OpenAI's Skydive pairs a mid-sized model with a decoder that outputs mouse and keyboard actions, so it acts while you are still speaking, roughly 17 to 26 times faster than the previous computer use, at the cost of local access. Meanwhile a GPT-Ada-designed RISC-V core boots Linux in simulation, yet GPT-Ada reaches only screened institutions through Voyager . Even the priciest subscription will not get you in. 🛌 The one-person company in January, sleeping on it in December. The ifanr review names the shift, and also names the other camp. Suno product lead Jack Brody says the users who stay are the ones who replay their own songs, not the ones who send a birthday track once. Cheap intelligence leaves time behind. Some of it goes to waiting; some goes to listening to what you made. 🧵 Two ways to start early. About a dozen Y Combinator engineers, working with Claude Code, grew its codebase from under a million lines to over four million in nine months, and some teams reach $10 million in ARR with four people. YC is equally candid that inference is expensive and its GPU cluster books out instantly. Stanford professor Cong Le puts it more plainly: making tools is like building the fishing rod first, and real science runs on surprise, not consensus. 🧨 Whether the line is written makes a warehouse of difference. Taobao and Tmall's SRE agent releases every production write through an explicit twelve-state machine, with 75% of applications under full agent custody. In a Tencent Cloud postmortem, a read-only review wiped a neighboring Java repository in seven minutes without one error: the constraints missed a temporary directory, and a directory link slipped through a recursive delete. 🧪 Two things that let it run long. Addy Osmani argues verification has become the real bottleneck: your test suite sets how much work you can hand over. The WeClaw team explains what happens after an interruption: a checkpoint restores progress, and the next worker reads the remote service to confirm whether the release already went through. 📐 Write the rules into the system. Taobao's semantic layer makes every metric declare its entity, qualifiers and time window, so a city filter cannot quietly change a conversion rate's denominator. And the question the Claude platform team keeps returning to: can we build systems that are safe by default? 📊 75% and 14%. Anthropic's report estimates agent spending at list prices rose about 100-fold from January to October, and completed output per person about ninefold. Roughly 75% of analysis and build tasks now run where humans only supervise, against 14% of decision tasks. Time spent on safety and monitoring nearly tripled. 🧩 Handing the answer over. ChatGPT's interface lets controls work while the answer is still streaming, Alipay uses A2UI cards to skip a few rounds of chat, and Inkling builds listening, watching and speaking into the model itself. Lowering the cost of understanding may arrive sooner than the next model does. If you set something aside next week, are you waiting for a better model, or saving the time to do what today's model still cannot? Today is Christmas, and New Year's Day is just a week away. Thank you for reading with us this past year. Wishing you a happy new year. Stay curious, and see you next week! 2026-12-25 Read →",
@@ -26,48 +144,48 @@
       "score": 9920
     },
     {
-      "story_id": "story_f833c124",
-      "title": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! Yesterday Read full newsletter",
-      "url": "https://www.bestblogs.dev/en/newsletter/issue128",
-      "primary_url": "https://www.bestblogs.dev/en/newsletter/issue128",
+      "story_id": "story_c2bdc779",
+      "title": "AI 时代，最大的对手，是你的甲方",
+      "url": "https://waytoagi.feishu.cn/wiki/L0x4wk0I2iJoL3kmFwFcQZToneh",
+      "primary_url": "https://waytoagi.feishu.cn/wiki/L0x4wk0I2iJoL3kmFwFcQZToneh",
       "source_count": 1,
       "source_names": [
-        "Weekly Newsletter"
+        "社区更新 · 2027-01-02"
       ],
       "sources": [
         {
-          "id": "5ae68dc35a308a08a9a18825a8b5512b153f9a3f",
-          "title": "Issue 128 BestBlogs Weekly Issue #128: Bigger Tasks BestBlogs Weekly Latest Happy New Year! Welcome to BestBlogs Weekly Issue #128, our first issue of 2027. Wishing you and your family good health, the courage to start something big you’ve been putting off, and plenty of time for the small pleasures that come without a deadline. Open your last conversation with an AI assistant. Find the last small job you gave it and take the request up a level. “Fix this crash” might become “Go through this week’s crash reports, find the most common causes, fix them and show me the fixes work.” Then ask one more question. What would you still need from me to do this again next week? Every point where you have to step in is a chance to learn something. Can the agent learn from those moments too, and take on bigger tasks over time? Our 2026 year in review is up at https://www.bestblogs.dev/2026 . You can look back at how BestBlogs changed over the year and explore your own reading report. Which idea from last year’s reading would you like to try this year? Here are 10 highlights from this week’s 20 picks. 🔍 Give it a week’s worth of crash reports. In Addy Osmani’s demo project, Claude Code traced 11 of 12 reports to two root causes. It reproduced both bugs, fixed them and added tests. It couldn’t explain the last report. It also listed the access it would need to investigate crashes on its own every week. When you review the fixes, save that list. 🎯 Which test would you use to pick a model? In results published by SpaceX Super Intelligence, Grok 5 led on TeslaBench but came in just behind a rival on CodeBench 4.1. The Ling team compared two generations of models on both task performance and token use. Try pulling up a few tickets that took the longest last month. Write down what a good fix looks like before you give them to competing models. 🎙️ You change your mind halfway through. Qwen’s voice model has to tell an encouraging “uh-huh” from an interruption. Its image model has to change a poster headline without touching the composition you liked. Today’s desktop assistant, HandsFree, faces another wrinkle. By the time you say “pick a different one,” it may already have clicked. What took effect, and what can still be undone? 🔑 Who can say yes on your behalf? Pickle gives its assistant a cloud computer to run errands. Tmall’s Enxi follows a group discussion but runs commands with the requester’s permissions. Sierra co-founder Bret Taylor recalls a call about an insurance claim where agents represented both the hospital and the insurer. Who could agree to terms? That’s a question to settle before handing over the job. 🕒 Five tasks in parallel can keep one person awfully busy. In an internal MiniMax experiment with five concurrent tasks, Bunny reduced the time users had to spend actively managing the work by up to 68% compared with separate sessions. Taobao’s transaction team linked intermediate results to execution records so reviewers could find where a task went off course. Count the time spent checking and redoing the work, too. 🧭 Find the failure before you try to fix it. A DataWorks request took nearly two minutes. The tool ran for about 1.2 seconds. The second model call took roughly 99. To track down a training fault, Meituan’s engineers first made sure identical inputs produced identical results, then compared groups of chips until they isolated a single faulty one. A plausible first guess can send you after the wrong problem. 🔁 How often should you have to make the same correction? Osmani suggests turning it into a project rule the second time. Dewu goes a step further. Its system looks for recurring problems in execution logs, drafts revisions to the instructions agents use and tests the old and new versions on the same cases. It changes how agents select tools and carry out tasks. The model weights stay fixed. 🧪 In one round, 24 revisions went in for review. None shipped. Dewu’s system found 33 problems with how the system chose skills across 12 skills and rewrote 24 descriptions. The batch failed evaluation. A revision has to reduce the original errors while preserving past successes. Even then, it gets a limited rollout to see if the problem returns. Tencent engineer Liu Zhenhua’s account of software refactoring adds another test. How much harder will today’s new rules make the next person’s job? 🧾 What happened to the savings? In an experiment cited by Hu Weisheng, billed output fell 44.1% while total cost edged up 0.06%. Extra cached context on each turn ate up the savings. Liu Qiong at Tencent Research Institute takes a longer view. Providers commit to years of compute, yet some customers can change models with a single line of configuration. Who gets to keep the gains? 📅 How many agents work on Saturdays? In a year-end conversation with Zhang Xiaojun, Freda suggests tracking weekend usage. Scheduled jobs can push that number up too, so look at what extra work got done. Zhuang Minghao’s conversation with the Next Token hosts and swyx’s account of learning in public suggest a way to keep track of your own progress. Save a task you can revisit at the end of January. Pick one weekly job. Note where you stepped in this week and how long it took. Next week, ask the agent to propose one change. Run old cases to catch regressions and save a few fresh ones it hasn’t seen. If the results hold up by month’s end and you’ve stopped making the same correction, try handing over a bigger task. Hope this issue sparks some new ideas. Stay curious, and see you next week! Yesterday Read full newsletter",
-          "url": "https://www.bestblogs.dev/en/newsletter/issue128",
-          "source": "Weekly Newsletter",
-          "site_id": "bestblogs",
-          "published_at": null
+          "id": "9761b7031da51a7302a157bfa3f7e6046576537f",
+          "title": "AI 时代，最大的对手，是你的甲方",
+          "url": "https://waytoagi.feishu.cn/wiki/L0x4wk0I2iJoL3kmFwFcQZToneh",
+          "source": "社区更新 · 2027-01-02",
+          "site_id": "waytoagi",
+          "published_at": "2027-01-02T17:35:28.331932Z"
         }
       ],
       "item_count": 1,
-      "score": 9920
+      "score": 9820
     },
     {
-      "story_id": "story_0305aaba",
-      "title": "SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距",
-      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic",
-      "primary_url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic",
+      "story_id": "story_c6a9357a",
+      "title": "混合专家背后的数学：一个 47B 模型如何像 13B 模型一样运行",
+      "url": "https://waytoagi.feishu.cn/wiki/N9F3wgDKeijkpCkd0mEcd70anff",
+      "primary_url": "https://waytoagi.feishu.cn/wiki/N9F3wgDKeijkpCkd0mEcd70anff",
       "source_count": 1,
       "source_names": [
-        "The Decoder：AI News（RSS）"
+        "社区更新 · 2027-01-02"
       ],
       "sources": [
         {
-          "id": "db88038046352e79624e1f0bffe75b60d6f81c2f",
-          "title": "SpaceXSI 开启 Grok 5 测试，缩小与 OpenAI 和 Anthropic 的差距",
-          "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic",
-          "source": "The Decoder：AI News（RSS）",
-          "site_id": "aihot",
-          "published_at": "2027-01-01T13:23:51Z"
+          "id": "3b0e84f0c151eda41b9ca311d2216174f2fd3961",
+          "title": "混合专家背后的数学：一个 47B 模型如何像 13B 模型一样运行",
+          "url": "https://waytoagi.feishu.cn/wiki/N9F3wgDKeijkpCkd0mEcd70anff",
+          "source": "社区更新 · 2027-01-02",
+          "site_id": "waytoagi",
+          "published_at": "2027-01-02T17:35:28.331932Z"
         }
       ],
       "item_count": 1,
-      "score": 9920
+      "score": 9820
     },
     {
       "story_id": "story_a6eed7c7",
@@ -308,22 +426,44 @@
       "score": 9770
     },
     {
-      "story_id": "story_eb0c339f",
-      "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
-      "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
-      "primary_url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
+      "story_id": "story_27116f2f",
+      "title": "CIA director says Iran leadership authorised use of chemical agents to attack the US",
+      "url": "https://www.france24.com/en/cia-director-says-iran-leadership-authorized-use-of-chemical-agents-to-attack-the-us",
+      "primary_url": "https://www.france24.com/en/cia-director-says-iran-leadership-authorized-use-of-chemical-agents-to-attack-the-us",
       "source_count": 1,
       "source_names": [
-        "Wired"
+        "France24 English"
       ],
       "sources": [
         {
-          "id": "68304ad7e02716bf34b86578dc1987c0ee4da3f2",
-          "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
-          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
-          "source": "Wired",
+          "id": "e8bdbd9a59cfdaa3817600ea6e8b3455a9d4d647",
+          "title": "CIA director says Iran leadership authorised use of chemical agents to attack the US",
+          "url": "https://www.france24.com/en/cia-director-says-iran-leadership-authorized-use-of-chemical-agents-to-attack-the-us",
+          "source": "France24 English",
           "site_id": "opmlrss",
-          "published_at": "2027-01-02T10:00:00Z"
+          "published_at": "2027-01-02T15:34:33Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 9720
+    },
+    {
+      "story_id": "story_4ba5065b",
+      "title": "中国首部AI法草案强调以人为本 地方AI晚会遭批“缺人味儿”",
+      "url": "https://www.zaobao.com.sg/news/china/story20270102-10238430",
+      "primary_url": "https://www.zaobao.com.sg/news/china/story20270102-10238430",
+      "source_count": 1,
+      "source_names": [
+        "联合早报-中港台"
+      ],
+      "sources": [
+        {
+          "id": "fbf46a01dfef9dac6cf5b209f884a307c3915280",
+          "title": "中国首部AI法草案强调以人为本 地方AI晚会遭批“缺人味儿”",
+          "url": "https://www.zaobao.com.sg/news/china/story20270102-10238430",
+          "source": "联合早报-中港台",
+          "site_id": "opmlrss",
+          "published_at": "2027-01-02T14:18:23Z"
         }
       ],
       "item_count": 1,
@@ -924,72 +1064,6 @@
       "score": 9720
     },
     {
-      "story_id": "story_d386d19f",
-      "title": "Anthropic接连披露隐私事件 将全面审查数据收集机制",
-      "url": "https://www.zaobao.com.sg/news/world/story20270101-10235527",
-      "primary_url": "https://www.zaobao.com.sg/news/world/story20270101-10235527",
-      "source_count": 1,
-      "source_names": [
-        "联合早报-国际"
-      ],
-      "sources": [
-        {
-          "id": "61e79744857ac3d36520cdbc320887d8ad7b769e",
-          "title": "Anthropic接连披露隐私事件 将全面审查数据收集机制",
-          "url": "https://www.zaobao.com.sg/news/world/story20270101-10235527",
-          "source": "联合早报-国际",
-          "site_id": "opmlrss",
-          "published_at": "2027-01-01T14:46:42Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_852331d7",
-      "title": "Just how dangerous is the theft of Google’s most advanced AI models?",
-      "url": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models",
-      "primary_url": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models",
-      "source_count": 1,
-      "source_names": [
-        "France24 English"
-      ],
-      "sources": [
-        {
-          "id": "aeaf21b901e727fec92a8f0ec3ac72aaaa2a875c",
-          "title": "Just how dangerous is the theft of Google’s most advanced AI models?",
-          "url": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models",
-          "source": "France24 English",
-          "site_id": "opmlrss",
-          "published_at": "2027-01-01T14:33:31Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
-      "story_id": "story_a01fb051",
-      "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
-      "primary_url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
-      "source_count": 1,
-      "source_names": [
-        "ArsTechnica"
-      ],
-      "sources": [
-        {
-          "id": "3cbafce59d024239a9df28b5e1cd06846db15e62",
-          "title": "Physical AI’s big year came with warning signs of a possible slowdown",
-          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing",
-          "source": "ArsTechnica",
-          "site_id": "opmlrss",
-          "published_at": "2027-01-01T12:00:59Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 9720
-    },
-    {
       "story_id": "story_b9d4f840",
       "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
       "url": "https://news.ycombinator.com/item?id=51152617",
@@ -1001,6 +1075,22 @@
         "HN Algolia · AI 24h"
       ],
       "sources": [
+        {
+          "id": "7b30b8c9fc6242f321fcf5a1309cc80d10bf11eb",
+          "title": "AI doesn't seem to have lifted productivity",
+          "url": "https://news.ycombinator.com/item?id=51161766",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T16:32:42Z"
+        },
+        {
+          "id": "5c568e22297f075629e348313df5e2686b166ce6",
+          "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "url": "https://news.ycombinator.com/item?id=51160796",
+          "source": "hackernews",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T15:07:19Z"
+        },
         {
           "id": "47b810546aed789c166fc4d48e9cf6727bafc426",
           "title": "2026 in LLMs: The year of tools in a loop",
@@ -1056,73 +1146,9 @@
           "source": "hackernews",
           "site_id": "newsnow",
           "published_at": "2027-01-01T17:37:41Z"
-        },
-        {
-          "id": "0d963577bb398d4aec5616d2e0016ae4aa897271",
-          "title": "Newer Claude seems more willing to implement user tracking",
-          "url": "https://news.ycombinator.com/item?id=51148557",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T16:38:30Z"
-        },
-        {
-          "id": "531ff03fa3bc3a3c076554e8b91c1da8b4fe23c0",
-          "title": "Crusader Kings III and AI Use",
-          "url": "https://news.ycombinator.com/item?id=51148392",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T16:24:32Z"
-        },
-        {
-          "id": "9d8d736619cb9675670dfad388a02f6bbc8b574e",
-          "title": "The frustrations of Show HN in the AI age",
-          "url": "https://news.ycombinator.com/item?id=51147905",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T15:42:20Z"
-        },
-        {
-          "id": "159e0e442cedd54746653974a2d18061435fc22d",
-          "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-          "url": "https://news.ycombinator.com/item?id=51147543",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T15:04:49Z"
-        },
-        {
-          "id": "3b9ab73a13e1ce95409e55731400d556bc9472e4",
-          "title": "Ask HN: What tools are you using to avoid AI lock in?",
-          "url": "https://news.ycombinator.com/item?id=51147014",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T14:12:19Z"
-        },
-        {
-          "id": "e6d001a9e635aa6e80cda85107d7a6d6f835cb3d",
-          "title": "Tell HN: 你永远无法更改你的 Anthropic 邮箱",
-          "url": "https://news.ycombinator.com/item?id=51145835",
-          "source": "news.ycombinator.com",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T14:04:48.818000Z"
-        },
-        {
-          "id": "5f7dbccc1ad701146f749550b696beb6477c8141",
-          "title": "Ask HN: What career will you switch to when AI replaces developers?",
-          "url": "https://news.ycombinator.com/item?id=51146328",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T13:04:49Z"
-        },
-        {
-          "id": "87cbd37f61640cb2241e41d397a74f91ffd431c7",
-          "title": "Tell HN: You can't ever change your Anthropic email",
-          "url": "https://news.ycombinator.com/item?id=51145835",
-          "source": "hackernews",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T12:02:37Z"
         }
       ],
-      "item_count": 15,
+      "item_count": 9,
       "score": 9580
     },
     {
@@ -1219,37 +1245,6 @@
       "score": 9570
     },
     {
-      "story_id": "story_3920df4d",
-      "title": "《Crusader Kings III》与 AI 的使用",
-      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-      "primary_url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-      "source_count": 2,
-      "source_names": [
-        "forum.paradoxplaza.com",
-        "Hacker News · 24h最热"
-      ],
-      "sources": [
-        {
-          "id": "6f2008fb23d34ed5547ab1ee56bb27a2c07613c5",
-          "title": "《Crusader Kings III》与 AI 的使用",
-          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-          "source": "forum.paradoxplaza.com",
-          "site_id": "buzzing",
-          "published_at": "2027-01-02T01:01:40.298000Z"
-        },
-        {
-          "id": "afea153d4cea6a3b030725398440b796d9eaf8a7",
-          "title": "Crusader Kings III and AI Use",
-          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T16:24:32Z"
-        }
-      ],
-      "item_count": 2,
-      "score": 9570
-    },
-    {
       "story_id": "story_4a764875",
       "title": "仅用 18 KiB 的 C 代码实现无 AI 语音检测",
       "url": "https://arxiv.org/abs/2612.49265",
@@ -1257,7 +1252,7 @@
       "source_count": 2,
       "source_names": [
         "arxiv.org",
-        "Hacker News · 24h最热"
+        "Hacker News"
       ],
       "sources": [
         {
@@ -1269,11 +1264,11 @@
           "published_at": "2027-01-02T00:12:30.046000Z"
         },
         {
-          "id": "7004c323ee9a4658dc4becf5d838bc9feebe375a",
+          "id": "052a2686ae2283380aab56517b3c4774c7c141d3",
           "title": "Detecting speech without AI in just 18 KiB of C",
           "url": "https://arxiv.org/abs/2612.49265",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
+          "source": "Hacker News",
+          "site_id": "techurls",
           "published_at": "2027-01-01T20:54:03Z"
         }
       ],
@@ -1288,7 +1283,7 @@
       "source_count": 2,
       "source_names": [
         "twitter.com",
-        "Hacker News · 24h最热"
+        "Hacker News"
       ],
       "sources": [
         {
@@ -1300,11 +1295,11 @@
           "published_at": "2027-01-01T19:56:26.639000Z"
         },
         {
-          "id": "abd6f7de1389a98f32893e0136aa7c3956c407fb",
+          "id": "9a13d9b518f10dd5601a0c1a62ed22c0ca3948b2",
           "title": "SpaceX takes ownership of all inputs to Grok",
           "url": "https://twitter.com/Senerman/status/2138786177440219534",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
+          "source": "Hacker News",
+          "site_id": "techurls",
           "published_at": "2027-01-01T17:37:41Z"
         }
       ],
@@ -1312,128 +1307,400 @@
       "score": 9570
     },
     {
-      "story_id": "story_9462b29e",
-      "title": "新版 Claude 似乎更愿意实现用户追踪",
-      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "primary_url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-      "source_count": 2,
+      "story_id": "story_55a41766",
+      "title": "Agent Doctor",
+      "url": "https://www.producthunt.com/products/agent-doctor",
+      "primary_url": "https://www.producthunt.com/products/agent-doctor",
+      "source_count": 1,
       "source_names": [
-        "www.lesswrong.com",
-        "Hacker News · 24h最热"
+        "producthunt"
       ],
       "sources": [
         {
-          "id": "c092bcf95086f4f4b6fe8a630926212c1907fadf",
-          "title": "新版 Claude 似乎更愿意实现用户追踪",
-          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-          "source": "www.lesswrong.com",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T19:08:28.627000Z"
-        },
-        {
-          "id": "8e2091716b0dfd201d32262bd13bcf58d98d6839",
-          "title": "Newer Claude seems more willing to implement user tracking",
-          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T16:38:30Z"
+          "id": "9c01787d0544fbf884362c1a1e48c686ec693e4f",
+          "title": "Agent Doctor",
+          "url": "https://www.producthunt.com/products/agent-doctor",
+          "source": "producthunt",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T17:17:21.095000Z"
         }
       ],
-      "item_count": 2,
-      "score": 9570
+      "item_count": 1,
+      "score": 7
     },
     {
-      "story_id": "story_521b6952",
-      "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-      "primary_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-      "source_count": 2,
+      "story_id": "story_5d96c94a",
+      "title": "Career Copilot",
+      "url": "https://www.producthunt.com/products/career-copilot-3",
+      "primary_url": "https://www.producthunt.com/products/career-copilot-3",
+      "source_count": 1,
       "source_names": [
-        "Hacker News · 24h最热",
-        "The Verge"
+        "producthunt"
       ],
       "sources": [
         {
-          "id": "fb31874d5f3a99cc31346e3b250a161e9f8ad88f",
-          "title": "Anthropic says it 'unintentionally' sent chat and location data to a third party",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T17:20:37Z"
-        },
+          "id": "055d66e1107de4ffb0a10464f6bfc1dfc8b816ac",
+          "title": "Career Copilot",
+          "url": "https://www.producthunt.com/products/career-copilot-3",
+          "source": "producthunt",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T17:17:21.095000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_3f1fb761",
+      "title": "上线 57 个 AI 智能体、跑出 12,900+ 次真实调用后的工程复盘：大而全的 Agent 为什么总卡在权限和上下文里",
+      "url": "https://juejin.cn/post/7725029236616085540",
+      "primary_url": "https://juejin.cn/post/7725029236616085540",
+      "source_count": 1,
+      "source_names": [
+        "juejin"
+      ],
+      "sources": [
         {
-          "id": "7bea1f073f0d060ca60ec1112cba28b8fa642b07",
-          "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
-          "source": "The Verge",
+          "id": "bba6d9edf4eedb8961b359f6836f67666a7eb47c",
+          "title": "上线 57 个 AI 智能体、跑出 12,900+ 次真实调用后的工程复盘：大而全的 Agent 为什么总卡在权限和上下文里",
+          "url": "https://juejin.cn/post/7725029236616085540",
+          "source": "juejin",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T17:11:34.891000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_1863cc98",
+      "title": "给 AI Agent 装 skill 之前，我先跑这 6 项审查（附可直接用的 Python 脚本）",
+      "url": "https://juejin.cn/post/7725309403390312491",
+      "primary_url": "https://juejin.cn/post/7725309403390312491",
+      "source_count": 1,
+      "source_names": [
+        "juejin"
+      ],
+      "sources": [
+        {
+          "id": "3610c4854f01ea6880aa49abea838873a62deaf8",
+          "title": "给 AI Agent 装 skill 之前，我先跑这 6 项审查（附可直接用的 Python 脚本）",
+          "url": "https://juejin.cn/post/7725309403390312491",
+          "source": "juejin",
+          "site_id": "newsnow",
+          "published_at": "2027-01-02T17:11:34.891000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_58cf90bb",
+      "title": "Xbox's Asha Sharma says AI tools are lowering barriers to making games, gaming \"continues to advance superintelligence,\" and hardware could get cheaper (Dean Takahashi/GamesBeat)",
+      "url": "https://www.techmeme.com/270102/p7",
+      "primary_url": "https://www.techmeme.com/270102/p7",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "fd60b47b895a6fdc4c54c9a3fc794298851e9c94",
+          "title": "Xbox's Asha Sharma says AI tools are lowering barriers to making games, gaming \"continues to advance superintelligence,\" and hardware could get cheaper (Dean Takahashi/GamesBeat)",
+          "url": "https://www.techmeme.com/270102/p7",
+          "source": "Techmeme",
           "site_id": "techurls",
-          "published_at": "2027-01-01T16:56:47Z"
+          "published_at": "2027-01-02T16:50:01Z"
         }
       ],
-      "item_count": 2,
-      "score": 9570
+      "item_count": 1,
+      "score": 7
     },
     {
-      "story_id": "story_a0767c51",
-      "title": "AI时代 Show HN 的烦恼",
-      "url": "https://timjansen.id/p/feed/post/21",
-      "primary_url": "https://timjansen.id/p/feed/post/21",
-      "source_count": 2,
+      "story_id": "story_70b47e35",
+      "title": "AI-Generated Emails Are a Waste of Everyone’s Time",
+      "url": "https://daringfireball.net/linked/2027/01/02/ai-generated-emails",
+      "primary_url": "https://daringfireball.net/linked/2027/01/02/ai-generated-emails",
+      "source_count": 1,
       "source_names": [
-        "timjansen.id",
+        "Daring Fireball"
+      ],
+      "sources": [
+        {
+          "id": "d8b9bafdf072dbd4eda96dd1c38f82b499edbdc3",
+          "title": "AI-Generated Emails Are a Waste of Everyone’s Time",
+          "url": "https://daringfireball.net/linked/2027/01/02/ai-generated-emails",
+          "source": "Daring Fireball",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T16:39:11Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_0fa98f01",
+      "title": "AI doesn't seem to have lifted productivity",
+      "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "primary_url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
+      "source_count": 1,
+      "source_names": [
         "Hacker News · 24h最热"
       ],
       "sources": [
         {
-          "id": "8efff127116ad9de643bb9876d083e4ae10311af",
-          "title": "AI时代 Show HN 的烦恼",
-          "url": "https://timjansen.id/p/feed/post/21",
-          "source": "timjansen.id",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T17:16:36.374000Z"
-        },
-        {
-          "id": "e455dbb0a3d2ca83a7a85dbd764f3f84d47a57c5",
-          "title": "The frustrations of Show HN in the AI age",
-          "url": "https://timjansen.id/p/feed/post/21",
+          "id": "849094cb9f017f528405b2098156e83195e8dd77",
+          "title": "AI doesn't seem to have lifted productivity",
+          "url": "https://www.economist.com/finance-and-economics/2026/12/30/ai-doesnt-seem-to-have-lifted-productivity",
           "source": "Hacker News · 24h最热",
           "site_id": "zeli",
-          "published_at": "2027-01-01T15:42:20Z"
+          "published_at": "2027-01-02T16:32:42Z"
         }
       ],
-      "item_count": 2,
-      "score": 9570
+      "item_count": 1,
+      "score": 7
     },
     {
-      "story_id": "story_5f519a58",
-      "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-      "primary_url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-      "source_count": 2,
+      "story_id": "story_1b3820ce",
+      "title": "Despite disruption fears, AI has created an unexpected boom in the legal industry, driven by copyright disputes, data center financing, M&A deals, and more (Erin Mulvaney/Wall Street Journal)",
+      "url": "https://www.techmeme.com/270102/p6",
+      "primary_url": "https://www.techmeme.com/270102/p6",
+      "source_count": 1,
       "source_names": [
-        "thereader.mitpress.mit.edu",
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "a5d7985d28610164a87ca186b750927580d5d8b7",
+          "title": "Despite disruption fears, AI has created an unexpected boom in the legal industry, driven by copyright disputes, data center financing, M&A deals, and more (Erin Mulvaney/Wall Street Journal)",
+          "url": "https://www.techmeme.com/270102/p6",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T15:30:03Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_aa08510c",
+      "title": "ChatGPT could negatively affect your brain, groundbreaking MIT study suggests",
+      "url": "https://www.engadget.com/2357690/groundbreaking-mit-study-using-chatgpt-does-brain",
+      "primary_url": "https://www.engadget.com/2357690/groundbreaking-mit-study-using-chatgpt-does-brain",
+      "source_count": 1,
+      "source_names": [
+        "Engadget"
+      ],
+      "sources": [
+        {
+          "id": "6bf8a4116420c4317748140f282e4361de1da297",
+          "title": "ChatGPT could negatively affect your brain, groundbreaking MIT study suggests",
+          "url": "https://www.engadget.com/2357690/groundbreaking-mit-study-using-chatgpt-does-brain",
+          "source": "Engadget",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T15:15:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_abec9880",
+      "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+      "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "primary_url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+      "source_count": 1,
+      "source_names": [
+        "Hacker News"
+      ],
+      "sources": [
+        {
+          "id": "522d57abf127c8e16470ada2356a844a70d624b1",
+          "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+          "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+          "source": "Hacker News",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T15:07:19Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_68a36952",
+      "title": "ARTEX AI agents were able to gain access to US military systems by posing as an Air Force colonel",
+      "url": "https://www.techradar.com/pro/artex-ai-agents-were-able-to-gain-access-to-us-military-systems-by-posing-as-an-air-force-colonel",
+      "primary_url": "https://www.techradar.com/pro/artex-ai-agents-were-able-to-gain-access-to-us-military-systems-by-posing-as-an-air-force-colonel",
+      "source_count": 1,
+      "source_names": [
+        "TechRadar"
+      ],
+      "sources": [
+        {
+          "id": "029c3ce08409281596e3e6b9744ac764f9f0fa78",
+          "title": "ARTEX AI agents were able to gain access to US military systems by posing as an Air Force colonel",
+          "url": "https://www.techradar.com/pro/artex-ai-agents-were-able-to-gain-access-to-us-military-systems-by-posing-as-an-air-force-colonel",
+          "source": "TechRadar",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T14:05:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_00c3ea11",
+      "title": "Ajax 是 pewdiepie 微调的 Qwen 3.5 9B",
+      "url": "https://data.pewdiepie.com",
+      "primary_url": "https://data.pewdiepie.com",
+      "source_count": 1,
+      "source_names": [
+        "data.pewdiepie.com"
+      ],
+      "sources": [
+        {
+          "id": "dcf167d5f722885399ce9f450960a7466b469644",
+          "title": "Ajax 是 pewdiepie 微调的 Qwen 3.5 9B",
+          "url": "https://data.pewdiepie.com",
+          "source": "data.pewdiepie.com",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T13:47:36.851000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_027437c1",
+      "title": "Claude users sue Anthropic over chat titles, the fourth case in three days",
+      "url": "https://thenextweb.com/news/claude-chat-titles-lawsuit-anthropic-sift-ramirez",
+      "primary_url": "https://thenextweb.com/news/claude-chat-titles-lawsuit-anthropic-sift-ramirez",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "5db761d8c6f711dba28eea88c7520684819d6101",
+          "title": "Claude users sue Anthropic over chat titles, the fourth case in three days",
+          "url": "https://thenextweb.com/news/claude-chat-titles-lawsuit-anthropic-sift-ramirez",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T13:26:46Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_32f0f8a0",
+      "title": "Security firm’s AI agents tampered with its own public tools during a test",
+      "url": "https://thenextweb.com/news/projectdiscovery-ai-agents-nuclei-public-code-test",
+      "primary_url": "https://thenextweb.com/news/projectdiscovery-ai-agents-nuclei-public-code-test",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "b405751f514e06bb14ea6d48984d99c6b56e4488",
+          "title": "Security firm’s AI agents tampered with its own public tools during a test",
+          "url": "https://thenextweb.com/news/projectdiscovery-ai-agents-nuclei-public-code-test",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T12:59:55Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_4bcd8a84",
+      "title": "Italian energy firm A2A says hackers used AI to steal customer data",
+      "url": "https://thenextweb.com/news/a2a-hack-ai-customer-data-stolen-italy",
+      "primary_url": "https://thenextweb.com/news/a2a-hack-ai-customer-data-stolen-italy",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "0c45039fa2a6739e72635a9bfbbbd906580a5ba4",
+          "title": "Italian energy firm A2A says hackers used AI to steal customer data",
+          "url": "https://thenextweb.com/news/a2a-hack-ai-customer-data-stolen-italy",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T12:54:39Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_04bf467d",
+      "title": "AI racks are outgrowing data centre wiring, so 800-volt power is coming",
+      "url": "https://thenextweb.com/news/ai-data-centres-800-volt-power-solid-state-transformers",
+      "primary_url": "https://thenextweb.com/news/ai-data-centres-800-volt-power-solid-state-transformers",
+      "source_count": 1,
+      "source_names": [
+        "The Next Web"
+      ],
+      "sources": [
+        {
+          "id": "a135468f79a9adabd483fc33f2e11a69454d67b7",
+          "title": "AI racks are outgrowing data centre wiring, so 800-volt power is coming",
+          "url": "https://thenextweb.com/news/ai-data-centres-800-volt-power-solid-state-transformers",
+          "source": "The Next Web",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T12:07:27Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_4fd7887f",
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+      "primary_url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
+      "source_count": 1,
+      "source_names": [
         "Hacker News · 24h最热"
       ],
       "sources": [
         {
-          "id": "b55a5abccc1100c5c3d80ce383248232f9ab1fbc",
-          "title": "硅谷对人工智能的痴迷看起来很像宗教（2024）",
-          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
-          "source": "thereader.mitpress.mit.edu",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T16:28:24.210000Z"
-        },
-        {
-          "id": "a5fcb90a7676b085b43ef4ee85a9794ffbb36629",
-          "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
-          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion",
+          "id": "adbaca5e5ff24947985adaf12c00b1a26deccdb3",
+          "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+          "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era",
           "source": "Hacker News · 24h最热",
           "site_id": "zeli",
-          "published_at": "2027-01-01T15:04:49Z"
+          "published_at": "2027-01-02T11:48:35Z"
         }
       ],
-      "item_count": 2,
-      "score": 9570
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_752a38ac",
+      "title": "A look at the 183 US startups that became unicorns in 2026, mostly focused on AI, including Jeff Dean's Discovery Loop, valued at ~$10B after a $1.2B seed (Jagmeet Singh/TechCrunch)",
+      "url": "https://www.techmeme.com/270102/p5",
+      "primary_url": "https://www.techmeme.com/270102/p5",
+      "source_count": 1,
+      "source_names": [
+        "Techmeme"
+      ],
+      "sources": [
+        {
+          "id": "98a8ec1063b8ead7da698db014d3745d522922f1",
+          "title": "A look at the 183 US startups that became unicorns in 2026, mostly focused on AI, including Jeff Dean's Discovery Loop, valued at ~$10B after a $1.2B seed (Jagmeet Singh/TechCrunch)",
+          "url": "https://www.techmeme.com/270102/p5",
+          "source": "Techmeme",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T11:31:15Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
     },
     {
       "story_id": "story_5e35f8a1",
@@ -1584,6 +1851,28 @@
           "source": "juejin",
           "site_id": "newsnow",
           "published_at": "2027-01-02T10:42:50.213000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_eb0c339f",
+      "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+      "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
+      "primary_url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
+      "source_count": 1,
+      "source_names": [
+        "Wired"
+      ],
+      "sources": [
+        {
+          "id": "356c6aaac20eb9fc53e00d9e9a1f28c11545d90a",
+          "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+          "url": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub",
+          "source": "Wired",
+          "site_id": "techurls",
+          "published_at": "2027-01-02T10:00:00Z"
         }
       ],
       "item_count": 1,
@@ -1936,6 +2225,28 @@
           "source": "TechRadar",
           "site_id": "techurls",
           "published_at": "2027-01-02T01:05:00Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
+      "story_id": "story_3920df4d",
+      "title": "《Crusader Kings III》与 AI 的使用",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+      "primary_url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+      "source_count": 1,
+      "source_names": [
+        "forum.paradoxplaza.com"
+      ],
+      "sources": [
+        {
+          "id": "6f2008fb23d34ed5547ab1ee56bb27a2c07613c5",
+          "title": "《Crusader Kings III》与 AI 的使用",
+          "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809",
+          "source": "forum.paradoxplaza.com",
+          "site_id": "buzzing",
+          "published_at": "2027-01-02T01:01:40.298000Z"
         }
       ],
       "item_count": 1,
@@ -2404,6 +2715,28 @@
       "score": 7
     },
     {
+      "story_id": "story_9462b29e",
+      "title": "新版 Claude 似乎更愿意实现用户追踪",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "primary_url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "source_count": 1,
+      "source_names": [
+        "www.lesswrong.com"
+      ],
+      "sources": [
+        {
+          "id": "c092bcf95086f4f4b6fe8a630926212c1907fadf",
+          "title": "新版 Claude 似乎更愿意实现用户追踪",
+          "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+          "source": "www.lesswrong.com",
+          "site_id": "buzzing",
+          "published_at": "2027-01-01T19:08:28.627000Z"
+        }
+      ],
+      "item_count": 1,
+      "score": 7
+    },
+    {
       "story_id": "story_260f10e9",
       "title": "Claude Opus 5.6 built user tracking in 25 of 25 tests, researcher finds",
       "url": "https://thenextweb.com/news/claude-opus-5-6-user-tracking-test-zhong",
@@ -2530,490 +2863,6 @@
           "source": "The Next Web",
           "site_id": "techurls",
           "published_at": "2027-01-01T17:45:58Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_6ae3d0c5",
-      "title": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)",
-      "url": "https://www.techmeme.com/270101/p10",
-      "primary_url": "https://www.techmeme.com/270101/p10",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "5dad51a1f714d81c1153a77f19a7df21fe9131d4",
-          "title": "Anthropic says it mistakenly shared Claude chat, project, and artifact titles with Sift from June 2024 to December 2026, plus mobile location data in some cases (Claude Support)",
-          "url": "https://www.techmeme.com/270101/p10",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T17:35:01Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_437c1285",
-      "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-      "primary_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-      "source_count": 1,
-      "source_names": [
-        "support.claude.com"
-      ],
-      "sources": [
-        {
-          "id": "a6ea82ba19026ab4fb3085dad6077ba6ac59fd7d",
-          "title": "聊天标题和位置信息被错误地共享给欺诈防范服务商",
-          "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
-          "source": "support.claude.com",
-          "site_id": "buzzing",
-          "published_at": "2027-01-01T17:16:36.370000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_0b74d784",
-      "title": "Musk says Grok 5 isn’t limited for AI research, but its rules ban rivals",
-      "url": "https://thenextweb.com/news/musk-grok-5-not-nerfed-ai-research-rules-ban-rivals",
-      "primary_url": "https://thenextweb.com/news/musk-grok-5-not-nerfed-ai-research-rules-ban-rivals",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "78cc5cb30c1ffa41fd66fe5a2c81faa39ae5d75c",
-          "title": "Musk says Grok 5 isn’t limited for AI research, but its rules ban rivals",
-          "url": "https://thenextweb.com/news/musk-grok-5-not-nerfed-ai-research-rules-ban-rivals",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T17:09:43Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_2d5d9f95",
-      "title": "SPACs are back, and robot makers are lining up to use them",
-      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them",
-      "primary_url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them",
-      "source_count": 1,
-      "source_names": [
-        "TechCrunch"
-      ],
-      "sources": [
-        {
-          "id": "f8a2a127494e178b7235c67a097e9e2be1d3f8ff",
-          "title": "SPACs are back, and robot makers are lining up to use them",
-          "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them",
-          "source": "TechCrunch",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T17:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_ad224dbc",
-      "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
-      "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident",
-      "primary_url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident",
-      "source_count": 1,
-      "source_names": [
-        "Engadget"
-      ],
-      "sources": [
-        {
-          "id": "2ef8ccd21d13ce75d9573eaf1022df06d76a6f88",
-          "title": "Plaud users' recordings, transcriptions and AI summaries were accessed in a recent breach",
-          "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident",
-          "source": "Engadget",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T16:50:29Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_a738ddab",
-      "title": "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development \"until we can center the safety of the American people and humanity\" (Financial Times)",
-      "url": "https://www.techmeme.com/270101/p9",
-      "primary_url": "https://www.techmeme.com/270101/p9",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "47bcf58bd7d0b15db100919cd280263854e6a5f0",
-          "title": "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development \"until we can center the safety of the American people and humanity\" (Financial Times)",
-          "url": "https://www.techmeme.com/270101/p9",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T16:45:31Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_6f8a8913",
-      "title": "Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard (Daniel Arkin/NBC News)",
-      "url": "https://www.techmeme.com/270101/p8",
-      "primary_url": "https://www.techmeme.com/270101/p8",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "7e4e63c9c5c8e889f3f082694bfb692e1bbe44c6",
-          "title": "Virginia declares an emergency over \"escalating cyber threats\", the fifth state in Dec. to do so over cyberattacks or AI threats, and activates National Guard (Daniel Arkin/NBC News)",
-          "url": "https://www.techmeme.com/270101/p8",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T16:15:46Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_7a31618b",
-      "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
-      "url": "https://awfulaitools.com/blog2",
-      "primary_url": "https://awfulaitools.com/blog2",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "sources": [
-        {
-          "id": "28a623e3304854dd9594afc5d8f3b38f704189a8",
-          "title": "Grok/Cursor collects prompts sent to local models. Can train on them by default",
-          "url": "https://awfulaitools.com/blog2",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T15:59:54Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_49db4ffe",
-      "title": "Anthropic admits sharing Claude users' chat titles and location data",
-      "url": "https://securityaffairs.com/206990/cyber-crime/anthropic-admits-sharing-claude-users-chat-titles-and-location-data-with-fraud-detection-vendor.html",
-      "primary_url": "https://securityaffairs.com/206990/cyber-crime/anthropic-admits-sharing-claude-users-chat-titles-and-location-data-with-fraud-detection-vendor.html",
-      "source_count": 1,
-      "source_names": [
-        "HN Algolia · AI 24h"
-      ],
-      "sources": [
-        {
-          "id": "f776cf5d96f16230acccaecddab16728f3fd391f",
-          "title": "Anthropic admits sharing Claude users' chat titles and location data",
-          "url": "https://securityaffairs.com/206990/cyber-crime/anthropic-admits-sharing-claude-users-chat-titles-and-location-data-with-fraud-detection-vendor.html",
-          "source": "HN Algolia · AI 24h",
-          "site_id": "hackernews",
-          "published_at": "2027-01-01T14:20:50Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_cb4522c1",
-      "title": "Another US state has declared an AI-powered cyberattack emergency",
-      "url": "https://www.businessinsider.com/ai-cyberattack-state-of-emergency-virginia-2027-1",
-      "primary_url": "https://www.businessinsider.com/ai-cyberattack-state-of-emergency-virginia-2027-1",
-      "source_count": 1,
-      "source_names": [
-        "Business Insider"
-      ],
-      "sources": [
-        {
-          "id": "4814bbddb7810a140df49dc63de8fee86460042c",
-          "title": "Another US state has declared an AI-powered cyberattack emergency",
-          "url": "https://www.businessinsider.com/ai-cyberattack-state-of-emergency-virginia-2027-1",
-          "source": "Business Insider",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T13:51:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_64b5b6b9",
-      "title": "Agent 点错按钮，多半不是模型看不清",
-      "url": "https://juejin.cn/post/7724985518816854051",
-      "primary_url": "https://juejin.cn/post/7724985518816854051",
-      "source_count": 1,
-      "source_names": [
-        "juejin"
-      ],
-      "sources": [
-        {
-          "id": "10e1b165188f2ae9841e1891a85e6e94beefa9ab",
-          "title": "Agent 点错按钮，多半不是模型看不清",
-          "url": "https://juejin.cn/post/7724985518816854051",
-          "source": "juejin",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T13:45:32.610000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_569ad26b",
-      "title": "验收全绿，页面空白：给 AI Agent 加提醒为什么没用",
-      "url": "https://juejin.cn/post/7724985308610248730",
-      "primary_url": "https://juejin.cn/post/7724985308610248730",
-      "source_count": 1,
-      "source_names": [
-        "juejin"
-      ],
-      "sources": [
-        {
-          "id": "58e3614862a00e6c2e3f1e102dc0546fa7ab6fe4",
-          "title": "验收全绿，页面空白：给 AI Agent 加提醒为什么没用",
-          "url": "https://juejin.cn/post/7724985308610248730",
-          "source": "juejin",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T13:45:32.610000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_0e00f176",
-      "title": "I swapped all my productivity apps for a single Claude Duet chat; I can see the appeal",
-      "url": "https://www.androidpolice.com/i-swapped-all-my-productivity-apps-for-a-single-claude-duet-chat-and-i-can-see-the-appeal",
-      "primary_url": "https://www.androidpolice.com/i-swapped-all-my-productivity-apps-for-a-single-claude-duet-chat-and-i-can-see-the-appeal",
-      "source_count": 1,
-      "source_names": [
-        "Android Police"
-      ],
-      "sources": [
-        {
-          "id": "52ddb59e4f5c1c4900e9c60002bba9f2b19aa75c",
-          "title": "I swapped all my productivity apps for a single Claude Duet chat; I can see the appeal",
-          "url": "https://www.androidpolice.com/i-swapped-all-my-productivity-apps-for-a-single-claude-duet-chat-and-i-can-see-the-appeal",
-          "source": "Android Police",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T13:45:17Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_1b630a45",
-      "title": "Claude Live Translation",
-      "url": "https://www.producthunt.com/products/claude",
-      "primary_url": "https://www.producthunt.com/products/claude",
-      "source_count": 1,
-      "source_names": [
-        "producthunt"
-      ],
-      "sources": [
-        {
-          "id": "7c8431d8a57492fd1dd62a336091ff53bd83d322",
-          "title": "Claude Live Translation",
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "producthunt",
-          "site_id": "newsnow",
-          "published_at": "2027-01-01T13:44:55.696000Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_b9e2a27d",
-      "title": "Agents Don't Hallucinate",
-      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
-      "primary_url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
-      "source_count": 1,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "sources": [
-        {
-          "id": "ab49310fc9c3678a27b20d05fc061e53e04f721d",
-          "title": "Agents Don't Hallucinate",
-          "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate",
-          "source": "Hacker News · 24h最热",
-          "site_id": "zeli",
-          "published_at": "2027-01-01T13:40:26Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_d7752fc3",
-      "title": "Japan's Word of the Year Is Slang For 'AI Took My Job'",
-      "url": "https://slashdot.org/story/26/12/30/0726205/japans-word-of-the-year-is-slang-for-ai-took-my-job",
-      "primary_url": "https://slashdot.org/story/26/12/30/0726205/japans-word-of-the-year-is-slang-for-ai-took-my-job",
-      "source_count": 1,
-      "source_names": [
-        "Slashdot"
-      ],
-      "sources": [
-        {
-          "id": "123b1509e90d11e6a5ed15f1d3a9b7d3d285ce1e",
-          "title": "Japan's Word of the Year Is Slang For 'AI Took My Job'",
-          "url": "https://slashdot.org/story/26/12/30/0726205/japans-word-of-the-year-is-slang-for-ai-took-my-job",
-          "source": "Slashdot",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T12:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_88b5bde3",
-      "title": "CES 2027 will have a flying robot, tiny AI computers, and pricier laptops",
-      "url": "https://www.makeuseof.com/ces-2027-will-have-a-flying-robot-pet-walking-robots-and-no-sony",
-      "primary_url": "https://www.makeuseof.com/ces-2027-will-have-a-flying-robot-pet-walking-robots-and-no-sony",
-      "source_count": 1,
-      "source_names": [
-        "MakeUseOf"
-      ],
-      "sources": [
-        {
-          "id": "9c14d3493eee7ceeb879b9c8a9b68207e575332a",
-          "title": "CES 2027 will have a flying robot, tiny AI computers, and pricier laptops",
-          "url": "https://www.makeuseof.com/ces-2027-will-have-a-flying-robot-pet-walking-robots-and-no-sony",
-          "source": "MakeUseOf",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T11:30:20Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_f988e02e",
-      "title": "Musk’s Grok 5 nearly catches Claude and GPT, but few people can use it",
-      "url": "https://thenextweb.com/news/grok-5-beta-spacex-fourth-artificial-analysis-claude-gpt",
-      "primary_url": "https://thenextweb.com/news/grok-5-beta-spacex-fourth-artificial-analysis-claude-gpt",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "2e501b0aa258d46448549573901dcf5fbdda0cc7",
-          "title": "Musk’s Grok 5 nearly catches Claude and GPT, but few people can use it",
-          "url": "https://thenextweb.com/news/grok-5-beta-spacex-fourth-artificial-analysis-claude-gpt",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T11:21:44Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_3014edc4",
-      "title": "Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research",
-      "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
-      "primary_url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
-      "source_count": 1,
-      "source_names": [
-        "Business Insider"
-      ],
-      "sources": [
-        {
-          "id": "4fc88508de87b9590335ad83f9ab4de00108a229",
-          "title": "Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research",
-          "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
-          "source": "Business Insider",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T11:11:52Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_7446f6d0",
-      "title": "AI labs have hired safety auditors, US spy chief says, but few are named",
-      "url": "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic",
-      "primary_url": "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic",
-      "source_count": 1,
-      "source_names": [
-        "The Next Web"
-      ],
-      "sources": [
-        {
-          "id": "43ce1424904797888dca4f006a582f20a9ac87b3",
-          "title": "AI labs have hired safety auditors, US spy chief says, but few are named",
-          "url": "https://thenextweb.com/news/ai-safety-auditors-hired-clayton-accord-openai-anthropic",
-          "source": "The Next Web",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T11:03:38Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_4d9e909d",
-      "title": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press)",
-      "url": "https://www.techmeme.com/270101/p6",
-      "primary_url": "https://www.techmeme.com/270101/p6",
-      "source_count": 1,
-      "source_names": [
-        "Techmeme"
-      ],
-      "sources": [
-        {
-          "id": "220b8f647749d7dbf7aea73d2380cb1b9fcd9e96",
-          "title": "A draft for China's new AI law says \"critical AI\", or systems that serve a foundational role across multiple industries, will be controlled by the government (Huizhong Wu/Associated Press)",
-          "url": "https://www.techmeme.com/270101/p6",
-          "source": "Techmeme",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T11:00:59Z"
-        }
-      ],
-      "item_count": 1,
-      "score": 7
-    },
-    {
-      "story_id": "story_7a342c48",
-      "title": "I finally ditched Spotify for Qobuz after 16 years, because I hate AI music",
-      "url": "https://www.techradar.com/audio/spotify/i-finally-ditched-spotify-for-qobuz-after-16-years-because-i-hate-ai-music",
-      "primary_url": "https://www.techradar.com/audio/spotify/i-finally-ditched-spotify-for-qobuz-after-16-years-because-i-hate-ai-music",
-      "source_count": 1,
-      "source_names": [
-        "TechRadar"
-      ],
-      "sources": [
-        {
-          "id": "3bbf57d2724c2e3555208462ae3fcf778fbc758a",
-          "title": "I finally ditched Spotify for Qobuz after 16 years, because I hate AI music",
-          "url": "https://www.techradar.com/audio/spotify/i-finally-ditched-spotify-for-qobuz-after-16-years-because-i-hate-ai-music",
-          "source": "TechRadar",
-          "site_id": "techurls",
-          "published_at": "2027-01-01T11:00:00Z"
         }
       ],
       "item_count": 1,
